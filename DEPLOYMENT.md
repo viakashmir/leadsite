@@ -114,3 +114,49 @@ Once you have a live URL:
 - Razorpay Key ID + Key Secret (test mode is fine to start)
 
 Everything else in this doc is ready to execute the moment those are provided.
+
+## Netlify
+
+The site also deploys on Netlify with no code changes. `netlify.toml` holds
+the build settings; Netlify detects Next.js and adds its OpenNext adapter
+(`@netlify/plugin-nextjs`, supports Next.js 13.5 and later) on its own, so
+server pages run as Netlify Functions, `revalidatePath()` and ISR use
+Netlify's cache, `after()` emails run as background work, and `next/image`
+uses the Netlify Image CDN. Prisma 7's client needs no native engine, so
+nothing platform-specific is needed for the database.
+
+1. Netlify -> Add new site -> Import an existing project -> GitHub ->
+   `viakashmir/leadsite`, branch `main`. Leave base directory empty; build
+   command and publish directory come from `netlify.toml`
+   (`npm run build`, `.next`, Node 22).
+2. Site configuration -> Environment variables: add every variable from
+   section 3. `DATABASE_URL` (Supabase **transaction pooler**, port 6543),
+   `SITE_URL` and `JWT_SECRET` must be available to **Builds and
+   Functions**: the build reads the database to export photos and prerender
+   the sitemap pages. Mark secrets as secret.
+3. Functions region: Site configuration -> Build & deploy -> Functions ->
+   region, choose **EU (Ireland, eu-west-1)** if your plan offers it, next
+   to the Supabase database. The default US region adds a transatlantic
+   round trip to every database query made at request time.
+4. Deploy. Check the build log for `Generating static pages ... (N/N)` and
+   that no page reports "Export encountered an error". If the build runs out
+   of time while prerendering, set `SKIP_PRERENDER=1` for builds: pages then
+   render on their first visit and are cached.
+5. Domain: Domain management -> add `www.tavelpackage.in` (and the apex),
+   then update DNS at the registrar as Netlify shows. Keep `SITE_URL`
+   pointing at the live domain.
+6. Point the outside services at the new host if the domain changes:
+   Google OAuth redirect URI `{SITE_URL}/api/auth/google/callback`, Razorpay
+   webhook `{SITE_URL}/api/razorpay/webhook`.
+7. Only one host should deploy `main`. Once Netlify serves the domain,
+   disconnect the Git repository in the Vercel project (or delete it), or
+   every push builds twice.
+
+Deploy previews and branch deploys use the same environment variables, so
+they talk to the **production** database. Turn them off (Site configuration
+-> Build & deploy -> Branches and deploy contexts) or give those contexts a
+separate database.
+
+The usage rules in `AGENTS.md` still apply on Netlify: batch work into about
+one deploy a day, keep public pages prerendered (`revalidate = false`), and
+send only changed URLs to IndexNow.

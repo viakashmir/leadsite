@@ -54,3 +54,6 @@ next-env.d.ts
 
 # photos exported from the database at build (scripts/export-media.ts)
 /public/media/
+
+# Netlify local build output
+.netlify
