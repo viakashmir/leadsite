@@ -19,13 +19,18 @@ import { PrismaPg } from "@prisma/adapter-pg";
 
 const OUT = join(process.cwd(), "public", "media");
 const BATCH = 25; // photos are up to ~400 KB each; keep each query small
+// A database that does not answer must not hang the deploy: on 2026-12-11 a
+// Hostinger build sat silently in this step until the host killed it at 16
+// minutes. Connections time out, and the whole export gives up after
+// DEADLINE_MS; the /media route serves whatever was not written.
+const DEADLINE_MS = 4 * 60 * 1000;
 
 async function main() {
   if (!process.env.DATABASE_URL || process.env.SKIP_MEDIA_EXPORT === "1") {
     console.log("[export-media] skipped (no DATABASE_URL or SKIP_MEDIA_EXPORT=1)");
     return;
   }
-  const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL, max: 1 }) });
+  const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL, max: 1, connectionTimeoutMillis: 20000, query_timeout: 60000 }) });
   try {
     mkdirSync(OUT, { recursive: true });
     let cursor: string | undefined;
@@ -57,4 +62,8 @@ async function main() {
   }
 }
 
-main();
+const deadline = setTimeout(() => {
+  console.warn(`[export-media] gave up after ${DEADLINE_MS / 60000} min, /media will be served by the route`);
+  process.exit(0);
+}, DEADLINE_MS);
+main().finally(() => clearTimeout(deadline));

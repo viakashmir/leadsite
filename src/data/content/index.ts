@@ -35,6 +35,8 @@ import { KASHMIR_DEPTH_2_DESTINATIONS, KASHMIR_DEPTH_2_CITIES, KASHMIR_DEPTH_2_P
 import { KASHMIR_PLACES_BATCH_2 } from "./kashmir-places";
 import { KASHMIR_BATCH_3_CITIES, KASHMIR_BATCH_3_DESTINATIONS } from "./kashmir-batch-3";
 import { mergeEach } from "@/lib/content-merge";
+import { MONEY_HUBS_1 } from "./money-hubs-1";
+import { MONEY_HUBS_2 } from "./money-hubs-2";
 
 // Supplements add FAQs, blocks and section copy on top of base content:
 // lists are appended, sections and packages are merged one level deep.
@@ -117,9 +119,29 @@ const PLACE_CONTENT_BASE: Record<string, GuideContent> = mergeAll(
 // Keyword passes merged additively (src/lib/content-merge.ts): they only add
 // FAQs, blocks, months, routes and missing text, the same way
 // scripts/push-kashmir-keywords.ts adds them to the live database.
-export const DESTINATION_CONTENT: Record<string, GuideContent> = mergeEach(
-  mergeEach(mergeEach(mergeEach(DESTINATION_CONTENT_BASE, KASHMIR_KW_DESTINATION), KASHMIR_DEPTH_DESTINATIONS), KASHMIR_DEPTH_2_DESTINATIONS),
-  KASHMIR_BATCH_3_DESTINATIONS,
+// Money-hub package copy (2026-12-11 keyword gap study). Its intro replaces
+// the shorter one-paragraph intro these pages had, as in
+// scripts/push-money-hubs.ts; everything else is added.
+export const MONEY_HUBS: Record<string, GuideContent> = { ...MONEY_HUBS_1, ...MONEY_HUBS_2 };
+function withHubIntros(content: Record<string, GuideContent>): Record<string, GuideContent> {
+  const out = { ...content };
+  for (const [slug, hub] of Object.entries(MONEY_HUBS)) {
+    const intro = hub.packages?.intro;
+    const cur = out[slug];
+    if (intro && cur?.packages && (cur.packages.intro ?? "").length < intro.length)
+      out[slug] = { ...cur, packages: { ...cur.packages, intro } };
+  }
+  return out;
+}
+
+export const DESTINATION_CONTENT: Record<string, GuideContent> = withHubIntros(
+  mergeEach(
+    mergeEach(
+      mergeEach(mergeEach(mergeEach(DESTINATION_CONTENT_BASE, KASHMIR_KW_DESTINATION), KASHMIR_DEPTH_DESTINATIONS), KASHMIR_DEPTH_2_DESTINATIONS),
+      KASHMIR_BATCH_3_DESTINATIONS,
+    ),
+    MONEY_HUBS,
+  ),
 );
 export const CITY_CONTENT: Record<string, GuideContent> = mergeEach(
   mergeEach(mergeEach(mergeEach(CITY_CONTENT_BASE, KASHMIR_KW_CITIES), KASHMIR_DEPTH_CITIES), KASHMIR_DEPTH_2_CITIES),
