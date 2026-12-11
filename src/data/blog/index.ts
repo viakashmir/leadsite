@@ -85,6 +85,8 @@ import { PUREWAVE_EXTRAS_2 } from "./purewave-gaps-extras-2";
 import { PUREWAVE_EXTRAS_3 } from "./purewave-gaps-extras-3";
 import { PUREWAVE_EXTRAS_4 } from "./purewave-gaps-extras-4";
 import { PUREWAVE_EXTRAS_5 } from "./purewave-gaps-extras-5";
+import { KEYWORD_GAPS_1 } from "./keyword-gaps-1";
+import { KASHMIR_RANK_ADDITIONS, KASHMIR_RANK_POST_EXTRAS, KASHMIR_RANK_POSTS } from "./kashmir-rank-1";
 import { KASHMIR_STAYS } from "./kashmir-stays";
 import { KASHMIR_ACTIVITIES } from "./kashmir-activities";
 import { KASHMIR_PLANS } from "./kashmir-plans";
@@ -149,6 +151,8 @@ const ALL_POSTS: BlogPost[] = [
   ...withGapExtras([...KASHMIR_GAPS_1, ...KASHMIR_GAPS_2, ...LADAKH_GAPS_1, ...KASHMIR_GAPS_3]),
   ...PACKAGE_KEYWORD_POSTS,
   ...withPurewaveExtras([...PUREWAVE_GAPS_1, ...PUREWAVE_GAPS_2], PUREWAVE_EXTRAS_1, PUREWAVE_EXTRAS_2, PUREWAVE_EXTRAS_3, PUREWAVE_EXTRAS_4, PUREWAVE_EXTRAS_5),
+  ...KEYWORD_GAPS_1,
+  ...withPurewaveExtras(KASHMIR_RANK_POSTS, KASHMIR_RANK_POST_EXTRAS),
 ];
 
 // Full rewrites keep the published slug, title and description and replace
@@ -199,6 +203,7 @@ const ADDITION_BATCHES: [Record<string, Partial<Pick<BlogPost, "sections" | "faq
   [TDI_DEPTH_9_ADDITIONS, "2026-11-25"],
   [TDI_DEPTH_10_ADDITIONS, "2026-11-25"],
   [TDI_DEPTH_11_ADDITIONS, "2026-11-25"],
+  [KASHMIR_RANK_ADDITIONS, "2026-12-11"],
 ];
 
 function withAdditions(p: BlogPost): BlogPost {

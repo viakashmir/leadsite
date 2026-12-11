@@ -37,6 +37,7 @@ import { KASHMIR_BATCH_3_CITIES, KASHMIR_BATCH_3_DESTINATIONS } from "./kashmir-
 import { mergeEach } from "@/lib/content-merge";
 import { MONEY_HUBS_1 } from "./money-hubs-1";
 import { MONEY_HUBS_2 } from "./money-hubs-2";
+import { MONEY_HUBS_3 } from "./money-hubs-3";
 
 // Supplements add FAQs, blocks and section copy on top of base content:
 // lists are appended, sections and packages are merged one level deep.
@@ -122,7 +123,7 @@ const PLACE_CONTENT_BASE: Record<string, GuideContent> = mergeAll(
 // Money-hub package copy (2026-12-11 keyword gap study). Its intro replaces
 // the shorter one-paragraph intro these pages had, as in
 // scripts/push-money-hubs.ts; everything else is added.
-export const MONEY_HUBS: Record<string, GuideContent> = { ...MONEY_HUBS_1, ...MONEY_HUBS_2 };
+export const MONEY_HUBS: Record<string, GuideContent> = { ...MONEY_HUBS_1, ...MONEY_HUBS_2, ...MONEY_HUBS_3 };
 function withHubIntros(content: Record<string, GuideContent>): Record<string, GuideContent> {
   const out = { ...content };
   for (const [slug, hub] of Object.entries(MONEY_HUBS)) {
