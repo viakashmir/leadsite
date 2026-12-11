@@ -78,6 +78,13 @@ import { TDI_DEPTH_10_ADDITIONS } from "./tdi-depth-10";
 import { TDI_DEPTH_11_ADDITIONS } from "./tdi-depth-11";
 
 import { KASHMIR_ROUTES } from "./kashmir-routes";
+import { PUREWAVE_GAPS_1 } from "./purewave-gaps-1";
+import { PUREWAVE_GAPS_2 } from "./purewave-gaps-2";
+import { PUREWAVE_EXTRAS_1, withPurewaveExtras } from "./purewave-gaps-extras-1";
+import { PUREWAVE_EXTRAS_2 } from "./purewave-gaps-extras-2";
+import { PUREWAVE_EXTRAS_3 } from "./purewave-gaps-extras-3";
+import { PUREWAVE_EXTRAS_4 } from "./purewave-gaps-extras-4";
+import { PUREWAVE_EXTRAS_5 } from "./purewave-gaps-extras-5";
 import { KASHMIR_STAYS } from "./kashmir-stays";
 import { KASHMIR_ACTIVITIES } from "./kashmir-activities";
 import { KASHMIR_PLANS } from "./kashmir-plans";
@@ -141,6 +148,7 @@ const ALL_POSTS: BlogPost[] = [
   ...KASHMIR_WORLD,
   ...withGapExtras([...KASHMIR_GAPS_1, ...KASHMIR_GAPS_2, ...LADAKH_GAPS_1, ...KASHMIR_GAPS_3]),
   ...PACKAGE_KEYWORD_POSTS,
+  ...withPurewaveExtras([...PUREWAVE_GAPS_1, ...PUREWAVE_GAPS_2], PUREWAVE_EXTRAS_1, PUREWAVE_EXTRAS_2, PUREWAVE_EXTRAS_3, PUREWAVE_EXTRAS_4, PUREWAVE_EXTRAS_5),
 ];
 
 // Full rewrites keep the published slug, title and description and replace
