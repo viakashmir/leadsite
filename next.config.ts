@@ -18,8 +18,20 @@ const PRIVATE_HEADERS = [
   { key: "Cache-Control", value: "private, no-store" },
 ];
 
+// Set by scripts/next-build.sh on hosts with a tight process cap (Hostinger):
+// one build worker instead of one per visible CPU (64 there).
+const LOW_PROC_BUILD = process.env.NEXT_LOW_PROC_BUILD === "1";
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  ...(LOW_PROC_BUILD
+    ? {
+        experimental: { cpus: 1, workerThreads: false, webpackBuildWorker: false },
+        // The type check alone tips the account over its ~4 GB memory
+        // ceiling. Types are still checked by `tsc` locally and on other hosts.
+        typescript: { ignoreBuildErrors: true },
+      }
+    : {}),
   // Every sitemap page is prerendered at build (src/lib/prerender.ts). A page
   // that times out three times fails the whole deploy, so allow more than the
   // 60 s default for slow database round trips.

@@ -31,6 +31,8 @@ async function getPackage(slug: string) {
 }
 
 export async function generateStaticParams() {
+  // Same switch as lib/prerender.ts: render on first visit instead of at build.
+  if (process.env.SKIP_PRERENDER === "1") return [];
   const packages = await prisma.package.findMany({ where: { published: true }, select: { slug: true } });
   return packages.map((p) => ({ slug: p.slug }));
 }
