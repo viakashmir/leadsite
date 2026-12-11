@@ -38,6 +38,7 @@ import { mergeEach } from "@/lib/content-merge";
 import { MONEY_HUBS_1 } from "./money-hubs-1";
 import { MONEY_HUBS_2 } from "./money-hubs-2";
 import { MONEY_HUBS_3 } from "./money-hubs-3";
+import { KASHMIR_RANK_PLACES_CITIES, KASHMIR_RANK_PLACES_DESTINATIONS } from "./kashmir-rank-places";
 
 // Supplements add FAQs, blocks and section copy on top of base content:
 // lists are appended, sections and packages are merged one level deep.
@@ -141,12 +142,15 @@ export const DESTINATION_CONTENT: Record<string, GuideContent> = withHubIntros(
       mergeEach(mergeEach(mergeEach(DESTINATION_CONTENT_BASE, KASHMIR_KW_DESTINATION), KASHMIR_DEPTH_DESTINATIONS), KASHMIR_DEPTH_2_DESTINATIONS),
       KASHMIR_BATCH_3_DESTINATIONS,
     ),
-    MONEY_HUBS,
+    { ...MONEY_HUBS, kashmir: mergeEach({ k: MONEY_HUBS.kashmir }, { k: KASHMIR_RANK_PLACES_DESTINATIONS.kashmir }).k },
   ),
 );
 export const CITY_CONTENT: Record<string, GuideContent> = mergeEach(
-  mergeEach(mergeEach(mergeEach(CITY_CONTENT_BASE, KASHMIR_KW_CITIES), KASHMIR_DEPTH_CITIES), KASHMIR_DEPTH_2_CITIES),
-  KASHMIR_BATCH_3_CITIES,
+  mergeEach(
+    mergeEach(mergeEach(mergeEach(CITY_CONTENT_BASE, KASHMIR_KW_CITIES), KASHMIR_DEPTH_CITIES), KASHMIR_DEPTH_2_CITIES),
+    KASHMIR_BATCH_3_CITIES,
+  ),
+  KASHMIR_RANK_PLACES_CITIES,
 );
 export const PLACE_CONTENT: Record<string, GuideContent> = mergeEach(
   mergeEach(mergeEach(mergeEach(PLACE_CONTENT_BASE, KASHMIR_KW_PLACES), KASHMIR_DEPTH_PLACES), KASHMIR_DEPTH_2_PLACES),
