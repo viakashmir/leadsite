@@ -186,12 +186,37 @@ export default async function Home() {
   }
   const [leadRow, ...moreRows] = rows;
 
+  // Budget hook: the cheapest real Kashmir trips, cheapest first.
+  const BUDGET_CAP = 15000;
+  const budgetPicks = (byDestination.get(destinations.find((d) => d.slug === "kashmir")?.id ?? "") ?? [])
+    .filter((p) => p.price < BUDGET_CAP && !leadRow?.items.some((x) => x.id === p.id))
+    .sort((a, b) => a.price - b.price);
+  const budgetRow: Row | undefined =
+    budgetPicks.length >= 4
+      ? {
+          key: "kashmir-budget",
+          title: `Kashmir trips under ${formatINR(BUDGET_CAP)}`,
+          subtitle: "Cheapest first. Per-person starting prices, tailored to your dates.",
+          href: themeUrl("budget-tour-packages", "kashmir"),
+          items: budgetPicks.slice(0, 10),
+        }
+      : undefined;
+
+  // Snow-season hook: real starting price of Kashmir winter trips.
+  const winterPrices = packages.filter((p) => p.destination.slug === "kashmir" && hasTag(p, "Winter")).map((p) => p.price);
+  const winterFrom = winterPrices.length ? Math.min(...winterPrices) : undefined;
+
   const moods = MOODS.flatMap((m) => {
     const theme = THEMES.find((t) => t.tag === m.tag);
     const photo = photoOf(m.photo);
-    const prices = packages.filter((p) => hasTag(p, m.tag)).map((p) => p.price);
-    const from = prices.length ? Math.min(...prices) : undefined;
-    return theme && photo ? [{ ...m, name: theme.name, href: themeUrl(theme.prefix), photo, from }] : [];
+    // Cheapest real package with this mood. If it is not in the place the
+    // photo shows, the label names its destination, so a Kashmir price never
+    // reads as a Maldives one.
+    const cheapest = packages.filter((p) => hasTag(p, m.tag)).sort((a, b) => a.price - b.price)[0];
+    const photoSlug = m.photo === "kashmir-winter" ? "kashmir" : m.photo;
+    const from = cheapest?.price;
+    const fromWhere = cheapest && cheapest.destination.slug !== photoSlug ? cheapest.destination.name : undefined;
+    return theme && photo ? [{ ...m, name: theme.name, href: themeUrl(theme.prefix), photo, from, fromWhere }] : [];
   });
 
   const stories = STORIES.flatMap((s) => {
@@ -318,6 +343,20 @@ export default async function Home() {
           )}
           <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/55 via-black/25 to-black/55" />
           <div className="flex min-h-[380px] flex-col items-center justify-center px-4 py-10 text-center sm:min-h-[420px] sm:py-12">
+            {snowSeason && winterFrom && (
+              <Link
+                href={themeUrl("winter-tour-packages", "kashmir")}
+                className="mb-4 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[12px] font-semibold text-ink shadow-lg shadow-black/20 transition hover:bg-brand-tint sm:text-[13px]"
+              >
+                <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0 text-brand" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                  <path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2" />
+                </svg>
+                <span>
+                  Kashmir snow season: trips from <span className="font-extrabold text-brand">{formatINR(winterFrom)}</span>
+                </span>
+                <span aria-hidden="true" className="text-brand">&rarr;</span>
+              </Link>
+            )}
             <h1 className="[text-shadow:0_2px_20px_rgb(0_0_0/0.35)]">
               <span className="block text-[11px] font-semibold uppercase tracking-[0.25em] text-white/85 sm:text-xs">
                 Holiday packages for India and abroad
@@ -342,6 +381,16 @@ export default async function Home() {
                 ))}
               </div>
             )}
+            <ul className="mt-5 flex flex-wrap justify-center gap-x-4 gap-y-1.5 text-[12px] font-medium sm:text-[13px]">
+              {["Free trip plan from a local expert", "Full price before you pay", "Change any day you like"].map((t) => (
+                <li key={t} className="flex items-center gap-1.5 [text-shadow:0_1px_6px_rgb(0_0_0/0.6)]">
+                  <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="m6 12.5 4 4 8-9" />
+                  </svg>
+                  {t}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -375,7 +424,7 @@ export default async function Home() {
                   <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
                   {m.from && (
                     <span className="absolute left-3 top-3 rounded-md bg-white px-2 py-0.5 text-[11px] font-bold text-ink shadow-sm">
-                      From {formatINR(m.from)}
+                      {m.fromWhere ? `${m.fromWhere} from` : "From"} {formatINR(m.from)}
                     </span>
                   )}
                   <p className="text-lg font-bold leading-tight sm:text-xl">{m.name}</p>
@@ -388,6 +437,7 @@ export default async function Home() {
 
         {/* 4. LEAD PACKAGES: real trips with real prices. */}
         {leadRow && <div>{packageRow(leadRow)}</div>}
+        {budgetRow && <div>{packageRow(budgetRow)}</div>}
 
         {/* 5. ABOUT: who plans the trip, kept short. */}
         <section className="grid items-center gap-4 rounded-3xl bg-brand-tint p-4 sm:grid-cols-[1fr_1.3fr] sm:gap-6 sm:p-6">
