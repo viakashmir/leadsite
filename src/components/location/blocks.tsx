@@ -198,7 +198,7 @@ export async function CardLinks({
           <>
             <div className="flex items-baseline justify-between gap-2">
               <h3 className="font-bold text-ink group-hover:text-brand">
-                <span className="mr-1.5 text-zinc-400">{i + 1}.</span>
+                <span className="mr-1.5 text-zinc-500">{i + 1}.</span>
                 {item.title}
               </h3>
               {item.meta && <span className="shrink-0 text-xs text-ink-soft">{item.meta}</span>}

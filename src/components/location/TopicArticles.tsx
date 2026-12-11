@@ -14,7 +14,7 @@ function ArticleGrid({ posts }: { posts: TopicPost[] }) {
             href={p.href}
             className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white px-3.5 py-3 transition hover:border-brand/30 hover:shadow-sm"
           >
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-gold">{p.category}</span>
+            <span className="text-[11px] font-semibold uppercase tracking-wide text-gold-deep">{p.category}</span>
             <span className="mt-0.5 font-semibold leading-snug text-ink group-hover:text-brand">{p.title}</span>
           </Link>
         </li>

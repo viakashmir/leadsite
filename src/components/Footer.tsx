@@ -60,7 +60,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <nav aria-label="Company" className="mx-auto flex max-w-6xl flex-wrap gap-x-5 gap-y-1 px-4 pb-6 text-xs text-white/70">
+      <nav aria-label="Company" className="mx-auto flex max-w-6xl flex-wrap gap-x-5 px-4 pb-6 text-xs text-white/70 *:py-1.5">
         <Link href="/about-us" className="hover:text-white">About Us</Link>
         <Link href="/contact-us" className="hover:text-white">Contact Us</Link>
         <Link href="/editorial-policy" className="hover:text-white">Editorial Policy</Link>

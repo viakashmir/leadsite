@@ -10,7 +10,7 @@ import { createPortal } from "react-dom";
 
 // Base look without padding/background, so tight fields don't fight overrides.
 const fieldCore =
-  "h-9 w-full border border-gold-soft text-[13px] text-ink outline-none transition placeholder:text-ink-soft/60 hover:border-gold focus:border-brand focus:bg-white focus:ring-2 focus:ring-brand/15";
+  "h-9 w-full border border-gold-soft text-[13px] text-ink outline-none transition placeholder:text-ink-soft/90 hover:border-gold focus:border-brand focus:bg-white focus:ring-2 focus:ring-brand/15";
 export const fieldClass = `${fieldCore} rounded-lg bg-ivory px-2.5`;
 
 const popoverClass =
@@ -173,7 +173,7 @@ export function BrandSelect({
           joinedRight ? "rounded-l-lg border-r-0" : "rounded-lg"
         } ${open ? "border-brand bg-white ring-2 ring-brand/15" : joinedRight ? "bg-panel" : "bg-ivory"}`}
       >
-        <span className={`truncate ${selected ? "" : "text-ink-soft/60"}`}>
+        <span className={`truncate ${selected ? "" : "text-ink-soft/90"}`}>
           {selected ? (display ? display(selected) : selected.label) : placeholder}
         </span>
         <Chevron open={open} small={tight} />
@@ -287,7 +287,7 @@ export function BrandDatePicker({
         onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
         className={`${fieldCore} flex items-center justify-between gap-1 rounded-lg px-2.5 text-left ${open ? "border-brand bg-white ring-2 ring-brand/15" : "bg-ivory"}`}
       >
-        <span className={`truncate ${value ? "" : "text-ink-soft/60"}`}>{label}</span>
+        <span className={`truncate ${value ? "" : "text-ink-soft/90"}`}>{label}</span>
         <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4 shrink-0 text-gold" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <path d="M8 2v3M16 2v3M3.5 9h17M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V6A1.5 1.5 0 0 1 5 4.5Z" />
         </svg>
@@ -326,7 +326,7 @@ export function BrandDatePicker({
             </div>
             <div className="mt-2 grid grid-cols-7 gap-0.5 text-center">
               {WEEKDAYS.map((w) => (
-                <span key={w} className="py-1 text-[11px] font-semibold text-gold">
+                <span key={w} className="py-1 text-[11px] font-semibold text-gold-deep">
                   {w}
                 </span>
               ))}
@@ -403,7 +403,7 @@ export function BrandSuggestInput({
       {open &&
         createPortal(
           <div ref={popRef} className={`${popoverClass} overflow-y-auto p-1`} style={style}>
-            <p className="px-2.5 pb-1 pt-1.5 text-[11px] font-semibold text-gold">Per person, or type your own</p>
+            <p className="px-2.5 pb-1 pt-1.5 text-[11px] font-semibold text-gold-deep">Per person, or type your own</p>
             {suggestions.map((s) => (
               <button
                 key={s.value}

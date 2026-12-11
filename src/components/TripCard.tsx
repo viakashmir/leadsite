@@ -59,7 +59,7 @@ export default function TripCard({
         )}
         <span className="absolute left-2.5 top-2.5 flex gap-1.5">
           {style && <span className="rounded-md bg-brand px-2 py-1 text-[11px] font-semibold text-white shadow-sm">{style}</span>}
-          {valuePick && <span className="rounded-md bg-gold px-2 py-1 text-[11px] font-semibold text-white shadow-sm">Value pick</span>}
+          {valuePick && <span className="rounded-md bg-gold-deep px-2 py-1 text-[11px] font-semibold text-white shadow-sm">Value pick</span>}
         </span>
       </Link>
 
