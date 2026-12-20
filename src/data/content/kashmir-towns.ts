@@ -9,6 +9,13 @@ import type { GuideContent } from "@/lib/locations";
 
 export const KASHMIR_TOWNS_CITIES: Record<string, GuideContent> = {
   yusmarg: {
+    routes: [
+      { from: "Srinagar", to: "Yusmarg", distanceKm: "about 47 km by road", time: "1.5 to 2 hours", how: "Via Budgam and Charar-e-Sharief; hire a taxi for the day with waiting time." },
+      { from: "Srinagar airport", to: "Yusmarg", distanceKm: "about 50 km", time: "about 2 hours", how: "Drive via Budgam; most visitors check in to Srinagar first and visit the next day." },
+      { from: "Doodhpathri", to: "Yusmarg", distanceKm: "about 40 km", time: "1.5 to 2 hours", how: "Back down through Budgam district; possible on one long day with an early start." },
+      { from: "Gulmarg", to: "Yusmarg", distanceKm: "about 90 km", time: "3 to 3.5 hours", how: "Via Magam and Budgam; better done from Srinagar on separate days." },
+      { from: "Pahalgam", to: "Yusmarg", distanceKm: "roughly 110 to 120 km", time: "about 3.5 hours", how: "Via Anantnag and Pulwama towards Charar-e-Sharief." },
+    ],
     intro:
       "Yusmarg is a high meadow in Budgam district, about 47 km south-west of Srinagar, at roughly 2,400 m on the slopes of the Pir Panjal. Pine and fir forest rings an open grassland, the Doodh Ganga river runs below it, and short walks lead to Nilnag lake and the forest beyond. Local tradition links the name to Yus, a form of Jesus, so it is often called the meadow of Jesus.\n\nYusmarg is quieter than Gulmarg or Pahalgam and is usually seen as a day trip from Srinagar, about 1.5 to 2 hours each way via the shrine town of Charar-e-Sharief. April to October is the season; in winter the meadow is under snow and most facilities close.",
     bestMonths: "April to October",
@@ -144,6 +151,14 @@ export const KASHMIR_TOWNS_CITIES: Record<string, GuideContent> = {
   },
 
   patnitop: {
+    routes: [
+      { from: "Jammu", to: "Patnitop", distanceKm: "about 110 km by road", time: "3 to 3.5 hours", how: "NH 44 via Udhampur; leave the highway at Chenani for the old road via Kud." },
+      { from: "Katra", to: "Patnitop", distanceKm: "about 90 to 100 km", time: "about 3 hours", how: "Via Udhampur and Chenani; often done after the Vaishno Devi darshan." },
+      { from: "Srinagar", to: "Patnitop", distanceKm: "roughly 160 to 170 km", time: "about 5 hours", how: "South on NH 44 through the Banihal tunnels and Ramban; turn off for the old road before the Chenani-Nashri tunnel." },
+      { from: "Udhampur", to: "Patnitop", distanceKm: "about 50 to 55 km", time: "1.5 hours", how: "The nearest railway station; taxis and buses run up via Chenani and Kud." },
+      { from: "Patnitop", to: "Sanasar", distanceKm: "about 20 km", time: "under an hour", how: "A narrow hill road through forest to the meadow." },
+      { from: "Delhi", to: "Patnitop", distanceKm: "roughly 700 km", time: "13 to 15 hours by road", how: "Most travellers fly or take a train to Jammu and drive the last 110 km." },
+    ],
     intro:
       "Patnitop is a hill station at about 2,000 m in Udhampur district of the Jammu region, about 110 km from Jammu on the old Jammu to Srinagar road. Deodar forests and open slopes give views over the Chenab valley, and in winter it is the nearest snow for travellers coming from Jammu. Nathatop and Sanasar nearby add snow slopes, meadows and paragliding.\n\nSince the Chenani-Nashri tunnel opened in 2017, the highway bypasses Patnitop, so the town is quieter and reached by the old road via Kud. It suits families and couples for a night or two, or as a break on the drive between Jammu and Srinagar.",
     bestMonths: "March to June; December to February for snow",
@@ -276,6 +291,12 @@ export const KASHMIR_TOWNS_CITIES: Record<string, GuideContent> = {
   },
 
   doodhpathri: {
+    routes: [
+      { from: "Srinagar", to: "Doodhpathri", distanceKm: "about 42 km by road", time: "1.5 to 2 hours", how: "Via Budgam and Khansahib; hire a taxi for the day." },
+      { from: "Srinagar airport", to: "Doodhpathri", distanceKm: "about 35 to 40 km", time: "about 1.5 hours", how: "The airport is on the Budgam side of Srinagar, so it is a short drive." },
+      { from: "Gulmarg", to: "Doodhpathri", distanceKm: "about 75 km", time: "2.5 to 3 hours", how: "Via Magam and Budgam; possible but long for one day." },
+      { from: "Doodhpathri", to: "Yusmarg", distanceKm: "about 40 km", time: "1.5 to 2 hours", how: "Through Budgam district; combine only with an early start." },
+    ],
     intro:
       "Doodhpathri is a high meadow in Budgam district, about 42 km from Srinagar, at roughly 2,700 m. The Shaliganga river froths white across the grassland, which is why it is called the valley of milk, and pine forest climbs the slopes around it. Local tradition credits the name to Sheikh Noor-ud-din Noorani, who is said to have struck the ground here and drawn milk.\n\nDoodhpathri is an easy day trip from Srinagar, about 1.5 to 2 hours each way via Budgam and Khansahib. It is open from about April to November, at its greenest in summer and golden in autumn.",
     bestMonths: "April to October",
@@ -375,6 +396,14 @@ export const KASHMIR_TOWNS_CITIES: Record<string, GuideContent> = {
   },
 
   jammu: {
+    routes: [
+      { from: "Delhi", to: "Jammu", distanceKm: "roughly 600 km by road", time: "10 to 12 hours", how: "NH 44 via Ambala, Jalandhar and Pathankot; also about 1 hour 20 minutes by air and overnight or day trains to Jammu Tawi." },
+      { from: "Jammu", to: "Katra", distanceKm: "about 50 km", time: "1 to 1.5 hours", how: "Taxis and buses from the bus stand and Jammu Tawi station, or trains on the Katra line." },
+      { from: "Jammu", to: "Srinagar", distanceKm: "roughly 250 km by road", time: "6 to 8 hours", how: "NH 44 through the Chenani-Nashri and Banihal tunnels, or go to Katra and take the Vande Bharat." },
+      { from: "Jammu", to: "Patnitop", distanceKm: "about 110 km", time: "3 to 3.5 hours", how: "NH 44 via Udhampur, then the old road via Kud." },
+      { from: "Amritsar", to: "Jammu", distanceKm: "roughly 210 km", time: "4 to 5 hours", how: "Via Pathankot on NH 44." },
+      { from: "Jammu", to: "Mansar lake", distanceKm: "about 60 km", time: "1.5 to 2 hours", how: "Via Samba; often combined with Surinsar." },
+    ],
     intro:
       "Jammu is the largest city of the Jammu region and the main gateway to Kashmir and Vaishno Devi, on the Tawi river at about 330 m. Known as the city of temples, it has the Raghunath and Ranbireshwar temples, the Bahu Fort above the river, the Mubarak Mandi and Amar Mahal palaces of the Dogra rulers, and lakes such as Mansar and Surinsar within a short drive.\n\nMost travellers pass through Jammu by air, rail or road on the way to Katra or Srinagar. It is worth a day for its temples, palaces and Dogra food, best from October to March, as summers are hot.",
     bestMonths: "October to March",
@@ -501,6 +530,14 @@ export const KASHMIR_TOWNS_CITIES: Record<string, GuideContent> = {
   },
 
   katra: {
+    routes: [
+      { from: "Jammu", to: "Katra", distanceKm: "about 50 km", time: "1 to 1.5 hours", how: "By taxi or bus, or by train to Shri Mata Vaishno Devi Katra station." },
+      { from: "Jammu airport", to: "Katra", distanceKm: "about 50 km", time: "1 to 1.5 hours", how: "Prepaid and app taxis from the airport." },
+      { from: "Srinagar", to: "Katra", distanceKm: "roughly 240 km by road", time: "about 3 hours by train, 6 to 7 hours by road", how: "The Vande Bharat on the Kashmir line is the quickest way; by road, NH 44 via Banihal and Udhampur." },
+      { from: "Delhi", to: "Katra", distanceKm: "roughly 650 km by road", time: "about 8 hours by Vande Bharat, 11 to 13 hours by road", how: "Direct trains including Vande Bharat to Katra station; check current trains on the Indian Railways site." },
+      { from: "Katra", to: "Vaishno Devi Bhawan", distanceKm: "about 12 to 13 km on foot", time: "5 to 7 hours up", how: "Via Banganga and Ardhkuwari, or by pony, palki, battery car on the new track, or helicopter to Sanjichhat." },
+      { from: "Katra", to: "Shiv Khori", distanceKm: "about 80 km", time: "about 3 hours", how: "Via Reasi and Ransoo, then a walk to the cave." },
+    ],
     sections: {
       "places-to-visit": {
         intro:
@@ -557,6 +594,12 @@ export const KASHMIR_TOWNS_CITIES: Record<string, GuideContent> = {
   },
 
   gurez: {
+    routes: [
+      { from: "Srinagar", to: "Gurez (Dawar)", distanceKm: "about 125 to 130 km", time: "6 to 7 hours", how: "Via Bandipora and the Razdan Pass; open about late May to November." },
+      { from: "Bandipora", to: "Gurez (Dawar)", distanceKm: "about 70 km", time: "4 to 5 hours", how: "Over the Razdan Pass; shared vehicles run in season." },
+      { from: "Dawar", to: "Tulail", distanceKm: "about 35 km", time: "1.5 to 2 hours", how: "Further up the Kishanganga valley, where access is allowed." },
+      { from: "Srinagar airport", to: "Gurez", distanceKm: "about 135 km", time: "about 7 hours", how: "Most travellers spend a night in Srinagar first and leave early." },
+    ],
     packages: {
       intro:
         "Gurez packages run from late May to October, when the Razdan Pass is open: usually three or four nights with two in Gurez and one or two in Srinagar, or added to a Kashmir tour for travellers who want a remote valley. Stays in Gurez are guesthouses, homestays and camps, and the road needs a full day each way from Srinagar.",
