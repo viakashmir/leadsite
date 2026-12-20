@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import Image from "next/image";
 import { packagePhoto } from "@/lib/media";
@@ -48,7 +49,7 @@ export async function generateMetadata({
   if (!pkg) return {};
 
   return {
-    title: pkg.title,
+    title: { absolute: fitTitle(pkg.title) },
     description: pkg.summary,
     alternates: { canonical: `/packages/${pkg.slug}` },
     openGraph: { title: pkg.title, description: pkg.summary, url: `/packages/${pkg.slug}`, images: ogImages(pkg.title, pkg.heroImage) },

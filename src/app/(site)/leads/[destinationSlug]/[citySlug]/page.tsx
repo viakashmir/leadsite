@@ -48,7 +48,7 @@ export async function generateMetadata({
   const data = await getData(destinationSlug, citySlug);
   if (!data) return {};
 
-  const title = `${data.city.name} Travel Leads — Verified Traveler Enquiries`;
+  const title = `${data.city.name} Travel Leads: Verified Traveler Enquiries`;
   const description = `Browse verified travel leads for ${data.city.name}, ${data.destination.name}. Real trip requirements from travelers, updated daily.`;
   return {
     title,

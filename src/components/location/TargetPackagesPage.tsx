@@ -1,4 +1,5 @@
 import PageDepth from "@/components/location/PageDepth";
+import { fitTitle } from "@/lib/seo-title";
 import { withDepthFaqs } from "@/data/page-depth";
 import type { Metadata } from "next";
 import { postsForPlace, THEME_CATEGORIES } from "@/lib/topicLinks";
@@ -91,7 +92,8 @@ function sliceContent(c: GuideContent, v: PackagesPageVariant) {
 }
 
 export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): Promise<Metadata> {
-  const title = `${packagesPageTitle(t, v)} ${year()}: Customise & Compare Quotes`;
+  const base = `${packagesPageTitle(t, v)} ${year()}`;
+  const title = fitTitle([`${base}: Customise & Compare Quotes`, `${base}: Compare Quotes`, base]);
   const isSlice = Boolean(v.theme || v.origin);
   const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
   const sliceCopy = sliceContent(own, v);
@@ -109,7 +111,7 @@ export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): P
   const description = (!isSlice && own.packagesDescription) || fallbackDescription;
   const path = packagesPagePath(t, v);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: path },
     openGraph: { title, description, url: path, images: ogImages(title, t.type === "city" ? t.city.heroImage : null, t.destination.heroImage) },

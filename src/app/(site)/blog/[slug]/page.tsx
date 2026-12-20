@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -58,7 +59,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const post = getPost(slug);
   if (!post) return {};
   const path = postUrl(post.slug);
-  const title = metaTitle(post);
+  const title = fitTitle(metaTitle(post));
   const { destination, city } = await placeFor(post.destination, post.city);
   return {
     // Absolute: the keyword-led title uses the full width Google shows, without the site suffix.

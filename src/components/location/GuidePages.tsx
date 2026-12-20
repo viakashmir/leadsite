@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
@@ -177,7 +178,7 @@ export async function guideMetadata(r: GuideRoute): Promise<Metadata> {
     const t = `${routeTitle(r.route)} Distance, Route, Bus, Train & Flight`;
     const desc = routeDescription(r.route);
     return {
-      title: t,
+      title: { absolute: fitTitle(t) },
       description: desc,
       alternates: { canonical: pathOf(r) },
       openGraph: { title: t, description: desc, url: pathOf(r), images: ogImages(t, r.city.heroImage, r.destination.heroImage) },
@@ -192,7 +193,7 @@ export async function guideMetadata(r: GuideRoute): Promise<Metadata> {
         : own.guideDescription ||
           `${title}: places to visit, best time to go, how to reach and travel tips for ${where}, plus customised packages from verified local agents.`;
   return {
-    title: `${title} ${new Date().getFullYear()}`,
+    title: { absolute: fitTitle(`${title} ${new Date().getFullYear()}`) },
     description,
     alternates: { canonical: pathOf(r) },
     openGraph: {
