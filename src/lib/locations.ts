@@ -87,6 +87,16 @@ export async function getPackagesFor(t: Target, opts: { themeTag?: string; take?
   });
 }
 
+// Distinct lengths (nights) of the published packages in scope.
+export async function packageNightsFor(t: Target): Promise<number[]> {
+  const rows = await prisma.package.findMany({
+    where: { published: true, ...packageScope(t) },
+    select: { durationNights: true },
+    distinct: ["durationNights"],
+  });
+  return rows.map((r) => r.durationNights);
+}
+
 // Live count and lowest price of published packages of one length, for the
 // answer line on duration pages (the grid itself shows only the newest 24).
 export async function durationStats(t: Target, nights: number) {

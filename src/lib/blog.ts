@@ -44,9 +44,23 @@ export function readMinutes(post: BlogPost) {
 }
 
 // Same place first, then same category.
+// Topic pillars: the one guide each cluster should rank with. Every post of the
+// same destination whose slug matches the cluster lists the pillar first in its
+// related links, so internal links concentrate on the page meant to rank
+// (Kashmir site study, 2026-12-20: the pillars had 1 to 9 internal links).
+const PILLARS: { destination: string; pillar: string; match: RegExp }[] = [
+  { destination: "kashmir", pillar: "kashmir-in-winter-snow-trip-guide", match: /snow|winter|december|january|february|chillai|ski|christmas|new-year|gulmarg/ },
+];
+
 export function relatedPosts(post: BlogPost, n = 3) {
+  const pillars = new Set(
+    PILLARS.filter((c) => c.destination === post.destination && c.pillar !== post.slug && c.match.test(post.slug)).map((c) => c.pillar),
+  );
   const score = (p: BlogPost) =>
-    (p.city && p.city === post.city ? 4 : 0) + (p.destination === post.destination ? 2 : 0) + (p.category === post.category ? 1 : 0);
+    (pillars.has(p.slug) ? 10 : 0) +
+    (p.city && p.city === post.city ? 4 : 0) +
+    (p.destination === post.destination ? 2 : 0) +
+    (p.category === post.category ? 1 : 0);
   return allPosts()
     .filter((p) => p.slug !== post.slug)
     .map((p) => ({ p, s: score(p) }))

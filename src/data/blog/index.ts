@@ -99,6 +99,7 @@ import { LADAKH_GAPS_1 } from "./ladakh-gaps-1";
 import { KASHMIR_GAPS_3 } from "./kashmir-gaps-3";
 import { PACKAGE_KEYWORD_ADDITIONS, PACKAGE_KEYWORD_ADDITIONS_2, PACKAGE_KEYWORD_ADDITIONS_3, PACKAGE_KEYWORD_ADDITIONS_4, PACKAGE_KEYWORD_POSTS } from "./package-keywords";
 
+import { KASHMIR_SNOW_PILLAR_ADDITIONS } from "./kashmir-snow-pillar";
 import { SUPERSEDED_POSTS } from "./superseded";
 export { SUPERSEDED_POSTS };
 
@@ -204,6 +205,7 @@ const ADDITION_BATCHES: [Record<string, Partial<Pick<BlogPost, "sections" | "faq
   [TDI_DEPTH_10_ADDITIONS, "2026-11-25"],
   [TDI_DEPTH_11_ADDITIONS, "2026-11-25"],
   [KASHMIR_RANK_ADDITIONS, "2026-12-11"],
+  [KASHMIR_SNOW_PILLAR_ADDITIONS, "2026-12-20"],
 ];
 
 function withAdditions(p: BlogPost): BlogPost {

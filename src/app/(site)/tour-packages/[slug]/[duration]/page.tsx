@@ -4,8 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { Blocks, ChipLinks, Faqs, PackageGrid, PageHero, Prose, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
-import { durationStats, getPackagesFor, readContent, resolveTarget, robotsFor, targetName, type Target } from "@/lib/locations";
-import { durationBySlug, durationsFor, type Duration } from "@/lib/durations";
+import { durationStats, getPackagesFor, packageNightsFor, readContent, resolveTarget, robotsFor, targetName, type Target } from "@/lib/locations";
+import { durationBySlug, durationsFor, indexableDurations, type Duration } from "@/lib/durations";
 import { webPageSchema } from "@/lib/schema";
 import { guideUrl, tourPackagesUrl } from "@/lib/urls";
 import { ogImages } from "@/lib/og";
@@ -45,6 +45,7 @@ export async function generateMetadata({ params }: PageProps<"/tour-packages/[sl
   const t = `${title(r.target, r.duration)} (${r.duration.label})`;
   const description = `Plan a ${r.duration.nights} nights ${r.duration.days} days ${targetName(r.target)} trip: how to split the days, what a ${r.duration.label} package includes, and up to 3 quotes from verified local agents.`;
   const status = r.target.type === "city" ? r.target.city.contentStatus : r.target.destination.contentStatus;
+  const indexable = indexableDurations(r.content, await packageNightsFor(r.target)).some((d) => d.slug === r.duration.slug);
   return {
     title: t,
     description,
@@ -55,7 +56,7 @@ export async function generateMetadata({ params }: PageProps<"/tour-packages/[sl
       url: path(r.target, r.duration),
       images: ogImages(t, r.target.type === "city" ? r.target.city.heroImage : null, r.target.destination.heroImage),
     },
-    robots: robotsFor(status),
+    robots: indexable ? robotsFor(status) : { index: false, follow: true },
   };
 }
 
@@ -71,7 +72,7 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
   const itinerary = content.packages?.itineraries?.find((it) => it.title.startsWith(`${d.days}-day`));
   const places =
     t.type === "city" ? t.city.places.filter((p) => p.kind === "PLACE").map((p) => p.name) : dest.cities.map((c) => c.name);
-  const others = durationsFor(content).filter((o) => o.slug !== d.slug);
+  const others = indexableDurations(content, await packageNightsFor(t)).filter((o) => o.slug !== d.slug);
   const updated = t.type === "city" ? t.city.updatedAt : dest.updatedAt;
 
   // Kashmir duration pages open with a direct answer from live listings and

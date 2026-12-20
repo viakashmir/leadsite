@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { packagePhoto } from "@/lib/media";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { getEnquiryOptions } from "@/lib/locations";
 import EnquiryForm from "@/components/EnquiryForm";
@@ -15,6 +15,7 @@ import { Faqs, QuickFacts } from "@/components/location/blocks";
 import { buildPackageDepth, packageLabel } from "@/lib/package-depth";
 import { titleCase } from "@/lib/text";
 import { ogImages } from "@/lib/og";
+import { tourPackagesUrl } from "@/lib/urls";
 
 // No timed rebuilds: every timed ISR rebuild is a billed ISR write, and
 // crawlers hitting thousands of pages hourly blocked the Vercel account.
@@ -61,7 +62,17 @@ export default async function PackagePage({
 }) {
   const { slug } = await params;
   const pkg = await getPackage(slug);
-  if (!pkg) notFound();
+  if (!pkg) {
+    // A package taken off sale keeps its URL alive: 301 to the packages page
+    // of its town or state instead of a 404 (Search Console "Not found").
+    const gone = await prisma.package.findFirst({
+      where: { slug, published: false },
+      select: { destination: { select: { slug: true } }, city: { select: { slug: true, contentStatus: true } } },
+    });
+    if (gone)
+      permanentRedirect(tourPackagesUrl(gone.city?.contentStatus === "READY" ? gone.city.slug : gone.destination.slug));
+    notFound();
+  }
 
   const options = await getEnquiryOptions();
   // Circuit destinations are left out of the form list; keep this package's own.

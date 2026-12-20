@@ -366,9 +366,9 @@ export const KASHMIR_CORE: BlogPost[] = [
   },
   {
     slug: "best-time-to-visit-kashmir",
-    title: "Best Time to Visit Kashmir: Month by Month Guide",
+    title: "Kashmir Weather Month by Month: Temperature, Snow, Rain and the Best Time to Go",
     description:
-      "When to visit Kashmir: tulips in spring, meadows in summer, chinar colours in autumn and snow in winter, with what each month is like and who it suits.",
+      "Kashmir weather month by month: temperatures in Srinagar, Gulmarg and Pahalgam, when it snows and rains, and which months suit tulips, meadows and snow.",
     category: "Planning",
     destination: "kashmir",
     city: "srinagar",

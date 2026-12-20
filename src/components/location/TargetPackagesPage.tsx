@@ -6,7 +6,7 @@ import { TopicArticles } from "@/components/location/TopicArticles";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
-import { durationsFor } from "@/lib/durations";
+import { indexableDurations } from "@/lib/durations";
 import type { GuideContent, Itinerary } from "@/lib/locations";
 import {
   CardLinks,
@@ -35,6 +35,7 @@ import {
   getMorePackageLinks,
   getPackagesFor,
   getPriceGuide,
+  packageNightsFor,
   readContent,
   scopeStats,
   robotsFor,
@@ -127,12 +128,14 @@ export default async function TargetPackagesPage({
   const slug = targetSlug(t);
   const dest = t.destination;
   const content = readContent(t.type === "city" ? t.city.content : dest.content);
-  const [packages, priceGuide, morePackages] = await Promise.all([
+  const [packages, priceGuide, morePackages, packageNights] = await Promise.all([
     getPackagesFor(t, { themeTag: v.theme?.tag }),
     getPriceGuide(t, { themeTag: v.theme?.tag }),
     // Origin pages show the same packages as the hub; list the rest only there.
     v.origin ? Promise.resolve([]) : getMorePackageLinks(t, { themeTag: v.theme?.tag }),
+    v.theme || v.origin ? Promise.resolve([] as number[]) : packageNightsFor(t),
   ]);
+  const durationChips = v.theme || v.origin ? [] : indexableDurations(content, packageNights);
   // State hubs link every major departure city; city and circuit hubs link the
   // departure cities they have their own copy for (other origin pages 404 there).
   const originLinks = ORIGIN_CITIES.filter(
@@ -151,10 +154,14 @@ export default async function TargetPackagesPage({
     priceGuide && !v.origin ? [...priceFaqs(v.theme ? `${name} ${v.theme.name}` : name, priceGuide), ...(baseFaqs ?? [])] : baseFaqs,
   );
   const isCircuit = t.type === "circuit";
-  const fromPrice = packages.length > 0 ? Math.min(...packages.map((p) => p.price)) : null;
+  // Totals over every published package in scope, not only the newest 24 in
+  // the grid, so the badges and the answer line never disagree.
+  const totals = packages.length > 0 ? await scopeStats(t, v.theme?.tag) : null;
+  const packageCount = totals?.count ?? packages.length;
+  const fromPrice = totals?.fromPrice ?? (packages.length > 0 ? Math.min(...packages.map((p) => p.price)) : null);
   // Kashmir hubs open with a direct answer built from live listings (the
   // five-competitor study, 2026-11-15): how many packages, how long, from what price.
-  const stats = dest.slug === "kashmir" && !v.origin && packages.length > 0 ? await scopeStats(t, v.theme?.tag) : null;
+  const stats = dest.slug === "kashmir" && !v.origin ? totals : null;
   const answer = stats
     ? [
         `${stats.count} ready ${name} ${v.theme ? `${v.theme.name.toLowerCase()} packages` : "tour packages"}${
@@ -284,7 +291,7 @@ export default async function TargetPackagesPage({
         badges={[
           dest.isInternational ? "International" : "India",
           ...(dest.premium ? ["Premium destination"] : []),
-          ...(packages.length > 0 ? [`${packages.length} ready packages`] : []),
+          ...(packageCount > 0 ? [`${packageCount} ready packages`] : []),
           ...(fromPrice ? [`From ${formatINR(fromPrice)}`] : []),
         ]}
       >
@@ -292,11 +299,11 @@ export default async function TargetPackagesPage({
         {!isCircuit && (
           <div className="mt-5">
             <ChipLinks links={[{ label: "All", href: tourPackagesUrl(slug), active: !v.theme }, ...themeLinks]} scroll />
-            {!v.theme && !v.origin && durationsFor(content).length > 0 && (
+            {durationChips.length > 0 && (
               <div className="mt-2">
                 <ChipLinks
                   scroll
-                  links={durationsFor(content).map((d) => ({ label: `${d.nights} Nights ${d.days} Days`, href: `${tourPackagesUrl(slug)}/${d.slug}` }))}
+                  links={durationChips.map((d) => ({ label: `${d.nights} Nights ${d.days} Days`, href: `${tourPackagesUrl(slug)}/${d.slug}` }))}
                 />
               </div>
             )}

@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
 import { isPhoto, packagePhoto } from "@/lib/media";
 import { allRoutes } from "@/data/routes";
-import { durationsFor } from "@/lib/durations";
+import { indexableDurations } from "@/lib/durations";
 import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { readContent } from "@/lib/locations";
@@ -48,6 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         updatedAt: true,
         heroImage: true,
         theme: true,
+        durationNights: true,
         city: { select: { slug: true, heroImage: true } },
         destination: { select: { slug: true, heroImage: true } },
       },
@@ -120,11 +121,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const MIN_SLICE = 3;
   const pkgCount = new Map<string, number>();
   const bump = (key: string) => pkgCount.set(key, (pkgCount.get(key) ?? 0) + 1);
+  // Package lengths per scope, for the length pages that are real pages.
+  const nightsIn = new Map<string, Set<number>>();
   for (const p of packages) {
     // "d:" and "c:" keys: a destination and a city can share a slug.
     const scopes = [p.destination?.slug && `d:${p.destination.slug}`, p.city?.slug && `c:${p.city.slug}`].filter(Boolean) as string[];
     for (const scope of scopes) {
       bump(scope);
+      if (!nightsIn.has(scope)) nightsIn.set(scope, new Set());
+      nightsIn.get(scope)!.add(p.durationNights);
       for (const t of THEMES) if (p.theme?.toLowerCase().includes(t.tag.toLowerCase())) bump(`${scope}|${t.tag}`);
     }
   }
@@ -142,7 +147,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return [
       ...[...origins].map((o) => fromToUrl(o, slug)),
       ...[...themes].map((t) => themeUrl(t, slug)),
-      ...durationsFor(readContent(content)).map((d) => `${tourPackagesUrl(slug)}/${d.slug}`),
+      ...indexableDurations(readContent(content), nightsIn.get(key) ?? []).map((d) => `${tourPackagesUrl(slug)}/${d.slug}`),
     ].map((path) => ({ url: url(path), lastModified, changeFrequency: "weekly" as const, priority: 0.7 }));
   };
 
