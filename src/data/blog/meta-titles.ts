@@ -24,6 +24,7 @@ export const META_TITLES: Record<string, string> = {
   "gulmarg-vs-pahalgam-vs-sonamarg": "Gulmarg vs Pahalgam vs Sonamarg: Where to Stay in Kashmir",
   "vaishno-devi-yatra-plan": "Vaishno Devi Tour Package {year}: Katra Yatra Plan & Tips",
   "best-time-to-visit-kashmir": "Kashmir Weather by Month {year}: Temperature, Snow & Rain",
+  "jammu-to-srinagar-taxi": "Jammu to Srinagar {year}: Distance, Taxi Time & Route",
   "kashmir-trip-cost-guide": "Kashmir Trip Cost {year}: What Your Package Price Includes",
   "kashmir-itinerary-4-and-5-days": "Kashmir Itinerary 4 & 5 Days {year}: Best Short Tour Plan",
   "srinagar-houseboat-guide": "Srinagar Houseboat Booking Guide: Dal vs Nigeen Lake",

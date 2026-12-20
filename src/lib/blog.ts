@@ -50,6 +50,15 @@ export function readMinutes(post: BlogPost) {
 // (Kashmir site study, 2026-12-20: the pillars had 1 to 9 internal links).
 const PILLARS: { destination: string; pillar: string; match: RegExp }[] = [
   { destination: "kashmir", pillar: "kashmir-in-winter-snow-trip-guide", match: /snow|winter|december|january|february|chillai|ski|christmas|new-year|gulmarg/ },
+  { destination: "kashmir", pillar: "gulmarg-gondola-guide", match: /gondola|gulmarg|apharwat|kongdori|cable-car/ },
+  { destination: "kashmir", pillar: "best-time-to-visit-kashmir", match: /kashmir-in-|weather|temperature|season|best-time|packing/ },
+  { destination: "kashmir", pillar: "shikara-ride-dal-lake-guide", match: /shikara|dal-lake|floating|boulevard|char-chinar/ },
+  { destination: "kashmir", pillar: "srinagar-houseboat-guide", match: /houseboat|nigeen|where-to-stay|hotels?-in-srinagar|stay-in-srinagar/ },
+  { destination: "kashmir", pillar: "kashmir-trip-cost-guide", match: /cost|budget|cheap|price|value|under-|package-checklist/ },
+  { destination: "kashmir", pillar: "is-kashmir-safe-to-visit", match: /safe|documents|sim-card|travel-updates|international|solo|from-(usa|uk|uae|singapore|sri-lanka)|drone/ },
+  { destination: "kashmir", pillar: "kashmir-taxi-guide", match: /taxi|cab|tempo|car-rental|self-drive|bike-rental/ },
+  { destination: "kashmir", pillar: "tulip-garden-srinagar-guide", match: /tulip|spring|march|april|blossom|badamwari/ },
+  { destination: "kashmir", pillar: "kashmir-shopping-handicrafts-guide", match: /shopping|pashmina|saffron|carpet|craft|papier|souvenir/ },
 ];
 
 export function relatedPosts(post: BlogPost, n = 3) {
@@ -61,13 +70,22 @@ export function relatedPosts(post: BlogPost, n = 3) {
     (p.city && p.city === post.city ? 4 : 0) +
     (p.destination === post.destination ? 2 : 0) +
     (p.category === post.category ? 1 : 0);
+  // Equal scores are ordered by a stable hash of the pair, not list order, so
+  // each post shows a different set of equally related guides and every guide
+  // gets linked (list order left 65 of 155 Kashmir guides with no links).
   return allPosts()
     .filter((p) => p.slug !== post.slug)
-    .map((p) => ({ p, s: score(p) }))
+    .map((p) => ({ p, s: score(p), h: pairHash(post.slug, p.slug) }))
     .filter((x) => x.s > 0)
-    .sort((a, b) => b.s - a.s)
+    .sort((a, b) => b.s - a.s || a.h - b.h)
     .slice(0, n)
     .map((x) => x.p);
+}
+
+function pairHash(a: string, b: string): number {
+  let h = 2166136261;
+  for (const ch of `${a}|${b}`) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  return h >>> 0;
 }
 
 // Theme package page that matches a post's category, where one exists.
