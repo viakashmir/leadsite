@@ -30,7 +30,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Gulmarg essentials",
-      intro: "Gulmarg is a wide meadow at about 2,650 m, ringed by pine forest, with the Gondola rising to Kongdori and Apharwat. In winter it is India's best-known ski resort; in summer, a flower meadow with walks and pony rides. Your Srinagar cab drives up to Gulmarg and parks; inside, you walk or ride.",
+      intro: "Gulmarg is a wide meadow at about 2,650 m, ringed by pine forest, with the Gondola rising to Kongdori and Apharwat. In winter it is India's best-known ski resort; in summer, a flower meadow with walks and pony rides. Your Srinagar cab drives up to Gulmarg and parks; inside, you walk or ride. Gulmarg changes completely with the seasons, so decide what you want from it: skiing and snow play in winter, a flower meadow and walks in summer, golden grass and clear skies in autumn. The Gondola is worth riding in every season.",
       faqs: [
         { q: "What is Gulmarg known for?", a: "Its meadow, the Gulmarg Gondola, skiing in winter, St Mary's Church and views of the Pir Panjal and, on clear days, Nanga Parbat from Apharwat.", href: "/kashmir-tourism/gulmarg", more: "Gulmarg travel guide" },
         { q: "What does the name Gulmarg mean?", a: "Meadow of flowers, from the spring and summer wildflowers that cover it." },
@@ -62,7 +62,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Pahalgam essentials",
-      intro: "Pahalgam is a town in the Lidder valley at about 2,200 m, surrounded by pine forest and meadows. It is the base for Aru, Betaab and Chandanwari, the start of the southern Amarnath route, and the best place in Kashmir to stay two nights by a river. Your Srinagar cab parks in town; union taxis run the valleys.",
+      intro: "Pahalgam is a town in the Lidder valley at about 2,200 m, surrounded by pine forest and meadows. It is the base for Aru, Betaab and Chandanwari, the start of the southern Amarnath route, and the best place in Kashmir to stay two nights by a river. Your Srinagar cab parks in town; union taxis run the valleys. Pahalgam rewards slow travel: walk by the river in the morning, take the valleys by union taxi in the middle of the day, and spend the evening by the Lidder. It is the hill station where a second night makes the most difference.",
       faqs: [
         { q: "What is Pahalgam known for?", a: "The Lidder river, Aru and Betaab valleys, Chandanwari, pony rides, rafting, treks and its role as a base for the Amarnath Yatra.", href: "/kashmir-tourism/pahalgam", more: "Pahalgam travel guide" },
         { q: "What does the name Pahalgam mean?", a: "Village of shepherds, a reminder of the valley's pastoral past." },
@@ -78,7 +78,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Sonamarg essentials",
-      intro: "Sonamarg, the meadow of gold, lies about 80 km from Srinagar on the Sindh river at about 2,800 m. It is the gateway to Thajiwas glacier, Zoji La and the road to Ladakh, and the start of the Kashmir Great Lakes trek. Most visitors come for a day; union taxis run to Zero Point and Fish Point.",
+      intro: "Sonamarg, the meadow of gold, lies about 80 km from Srinagar on the Sindh river at about 2,800 m. It is the gateway to Thajiwas glacier, Zoji La and the road to Ladakh, and the start of the Kashmir Great Lakes trek. Most visitors come for a day; union taxis run to Zero Point and Fish Point. Sonamarg is a place of big landscapes: the river, the glacier and the peaks around Zoji La. It is at its best from May to October, and quieter outside the Amarnath Yatra weeks.",
       faqs: [
         { q: "What is Sonamarg known for?", a: "Thajiwas glacier, the Sindh river, Zero Point on Zoji La, meadows and the start of high treks.", href: "/kashmir-tourism/sonamarg", more: "Sonamarg travel guide" },
         { q: "Where does the name Sonamarg come from?", a: "Meadow of gold, from the golden light on its meadows and flowers." },
@@ -94,7 +94,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Snow and winter in the hill stations",
-      intro: "Snow transforms all three hill stations from December to March, but in different ways. Gulmarg is the reliable snow destination with skiing and the Gondola; Pahalgam becomes a quiet snowy valley; Sonamarg is reachable as far as roads are cleared. Plan for cold, short days and the occasional road closure.",
+      intro: "Snow transforms all three hill stations from December to March, but in different ways. Gulmarg is the reliable snow destination with skiing and the Gondola; Pahalgam becomes a quiet snowy valley; Sonamarg is reachable as far as roads are cleared. Plan for cold, short days and the occasional road closure. For a snow trip, keep Gulmarg as the anchor, add Pahalgam for a quiet snowy valley, and treat Sonamarg as a bonus if the road is clear. Heated rooms and warm clothing make all three comfortable.",
       faqs: [
         { q: "Which hill station has the most reliable snow?", a: "Gulmarg, from late December to March, with snow at Apharwat often into May.", href: "/blog/gulmarg-in-winter-guide", more: "Gulmarg in winter" },
         { q: "Can I ski in Pahalgam or Sonamarg?", a: "There is no lift-served skiing there; Gulmarg is Kashmir's ski resort." },
@@ -110,7 +110,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Ponies, guides and local rules",
-      intro: "In each hill station, local service providers run ponies, guides, sledges and taxis under rates set by local authorities or unions. The rules exist to share work fairly among locals. Agree the route, time and rate before you start, and you will rarely have problems.",
+      intro: "In each hill station, local service providers run ponies, guides, sledges and taxis under rates set by local authorities or unions. The rules exist to share work fairly among locals. Agree the route, time and rate before you start, and you will rarely have problems. These local systems can feel unfamiliar, but they work smoothly when visitors check the rate card, agree the plan and pay at the end. Handlers and guides are often generous with stories and local knowledge.",
       faqs: [
         { q: "Are pony rates fixed in Gulmarg and Pahalgam?", a: "Rates are set locally and displayed. Agree the route and time before starting.", href: "/blog/pony-ride-in-kashmir", more: "Pony rides in Kashmir" },
         { q: "Do I need a guide in Gulmarg or Pahalgam?", a: "Not for the main sights. Guides are useful for treks, skiing and longer walks." },
@@ -126,7 +126,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Stays in the hill stations",
-      intro: "Staying overnight changes your experience: Gulmarg at sunrise in snow, Pahalgam's riverside evenings, Sonamarg's silence. Each place has a different range of stays, from simple hotels to resorts, and winter heating matters everywhere.",
+      intro: "Staying overnight changes your experience: Gulmarg at sunrise in snow, Pahalgam's riverside evenings, Sonamarg's silence. Each place has a different range of stays, from simple hotels to resorts, and winter heating matters everywhere. When choosing a hill station stay, think about what you want to wake up to: snow on the slopes in Gulmarg, the river in Pahalgam or the meadows of Sonamarg.",
       faqs: [
         { q: "Is it better to stay in Gulmarg or Srinagar?", a: "Srinagar for most of the year, Gulmarg for a winter snow night or skiing.", href: "/blog/where-to-stay-in-gulmarg", more: "Where to stay in Gulmarg" },
         { q: "Which part of Pahalgam suits an overnight stay?", a: "Riverside hotels on the Lidder or on the Aru road for quiet; the market area for convenience.", href: "/blog/where-to-stay-in-pahalgam", more: "Where to stay in Pahalgam" },
@@ -140,7 +140,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Day trips and timing",
-      intro: "Gulmarg and Sonamarg are classic day trips from Srinagar; Pahalgam is a long day trip and better with a night. Start early to beat queues and traffic, and in winter be back below the hill roads before dark.",
+      intro: "Gulmarg and Sonamarg are classic day trips from Srinagar; Pahalgam is a long day trip and better with a night. Start early to beat queues and traffic, and in winter be back below the hill roads before dark. Day trips work best when you leave early, keep one main goal for the day and allow time to enjoy it without watching the clock.",
       faqs: [
         { q: "What time should I leave Srinagar for a hill station day trip?", a: "By 8 am, so you arrive before the crowds and have time to return in daylight." },
         { q: "Is a Pahalgam day trip from Srinagar worth it?", a: "It is possible but rushed, with about six hours of driving. Two nights in Pahalgam is much better." },
@@ -154,7 +154,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Comparing seasons in each hill station",
-      intro: "Each hill station changes through the year. This group gives a quick season-by-season view of each place, so you can choose where to spend your nights in the month you travel.",
+      intro: "Each hill station changes through the year. This group gives a quick season-by-season view of each place, so you can choose where to spend your nights in the month you travel. If you can return to Kashmir, try a different season each time: the same hill station in snow, in flower and in autumn colour feels like three different places.",
       faqs: [
         { q: "What is Gulmarg like in spring?", a: "Snow lingers into March and April on the upper slopes, while the meadow turns green by May." },
         { q: "What is Pahalgam like in autumn?", a: "Golden poplars, clear skies, cold mornings and very few visitors, especially in October and November." },
@@ -168,7 +168,7 @@ export const FAQ_HILL_STATIONS: HubTopic = {
     },
     {
       h: "Practical tips for the hill stations",
-      intro: "A few practical points make hill station days smoother: cash, connectivity, toilets, food and clothing. These answers cover the questions visitors ask most on the day.",
+      intro: "A few practical points make hill station days smoother: cash, connectivity, toilets, food and clothing. These answers cover the questions visitors ask most on the day. Carry cash, a power bank, a warm layer and water on every hill station day. These small things avoid most problems.",
       faqs: [
         { q: "Is there mobile signal in Gulmarg, Pahalgam and Sonamarg?", a: "Yes in the towns, weaker at the high points and valleys. Postpaid SIMs work; prepaid SIMs from outside J&K do not.", href: "/blog/sim-card-and-mobile-network-in-kashmir", more: "SIM cards in Kashmir" },
         { q: "Are there ATMs in the hill stations?", a: "A few in Pahalgam and Gulmarg, which can run out in peak weeks. Carry cash." },
@@ -228,6 +228,28 @@ export const FAQ_HILL_STATIONS: HubTopic = {
         { q: "Can I go from Sonamarg to Baltal?", a: "Baltal, the base camp for the northern Amarnath route, is about 15 km beyond Sonamarg. Access depends on the Yatra season and security." },
         { q: "How do I plan a Sonamarg trek?", a: "The Kashmir Great Lakes trek starts near Sonamarg and needs seven or eight days with a registered operator. Shorter walks to the meadows suit a day visit." },
         { q: "What photos should I take in Sonamarg?", a: "The Sindh river along the drive, Thajiwas glacier with the peaks behind, the golden meadows and the snow at Zero Point." },
+      ],
+    },
+    {
+      h: "Hill stations for specific travellers",
+      intro: "Each hill station suits some travellers better than others. These answers match the place to the person.",
+      faqs: [
+        { q: "Which hill station suits senior citizens best?", a: "Pahalgam, for its level riverside walks, easy Betaab Valley and comfortable hotels. Gulmarg suits seniors who keep to Gondola Phase 1 and the meadow; Sonamarg's glacier walk is best done by pony." },
+        { q: "Which hill station suits photographers best?", a: "Gulmarg in winter for snow scenes and in summer for wildflowers, Sonamarg for glaciers and peaks, and Pahalgam in autumn for golden valleys and river light." },
+        { q: "Which hill station suits trekkers best?", a: "Sonamarg for the Kashmir Great Lakes and Pahalgam for Aru, Lidderwat and Tarsar Marsar." },
+        { q: "Which hill station suits skiers best?", a: "Gulmarg, Kashmir's only lift-served ski resort, with beginner slopes and high runs from Apharwat." },
+        { q: "Which hill station suits budget travellers best?", a: "Pahalgam, for its range of guesthouses, or Gulmarg as a day trip from Srinagar using shared cabs." },
+        { q: "Which hill station suits a relaxed weekend?", a: "Pahalgam, where two nights by the river feel like a real break." },
+      ],
+    },
+    {
+      h: "Mistakes to avoid in the hill stations",
+      intro: "A few common mistakes spoil hill station days. These answers help you avoid them.",
+      faqs: [
+        { q: "What is the most common mistake visitors make in Gulmarg?", a: "Arriving late in the day without a Gondola booking, then queuing for hours and rushing back on a freezing road. Booking a morning slot and leaving Srinagar by 8 am solves both problems." },
+        { q: "What is the most common mistake visitors make in Pahalgam?", a: "Staying only one night, or trying to visit as a day trip from Srinagar, which leaves no time for Aru, Betaab and Chandanwari. Two nights make Pahalgam a pleasure." },
+        { q: "What is the most common mistake visitors make in Sonamarg?", a: "Underdressing for the glacier, which is cold and wet even in summer, and not checking whether Zero Point is open." },
+        { q: "Is it a mistake to visit all three hill stations in three days?", a: "Usually yes: it means three long drive days in a row. Spread them over five or six days." },
       ],
     },
   ],

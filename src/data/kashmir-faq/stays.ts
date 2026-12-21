@@ -46,7 +46,7 @@ export const FAQ_STAYS: HubTopic = {
     },
     {
       h: "Houseboat categories and checks",
-      intro: "Houseboats are registered with the J&K tourism department and graded into categories, such as luxury or deluxe, A, B and lower classes, which reflect size, finish, furnishing and service. The category is the best quick guide to what you will get, but boats in the same category still vary, so the boat's name, photos and recent reviews matter.",
+      intro: "Houseboats are registered with the J&K tourism department and graded into categories, such as luxury or deluxe, A, B and lower classes, which reflect size, finish, furnishing and service. The category is the best quick guide to what you will get, but boats in the same category still vary, so the boat's name, photos and recent reviews matter. A useful way to judge a houseboat is to ask three questions: how many bedrooms and bathrooms it has, whether the shikara transfer is included at any hour, and how it is heated in winter. A boat whose owner answers these clearly and sends recent photos is usually well run.",
       faqs: [
         { q: "How are Kashmir houseboats graded?", a: "By the tourism department into categories that reflect size, carving, furnishing and services, from luxury and deluxe down to simpler classes. Ask for the boat's category and registration." },
         { q: "What is the difference between a deluxe and an A class houseboat?", a: "Deluxe boats are usually larger, with finer carving, better furnishing, more bathrooms and better heating. A class boats are comfortable but simpler." },
@@ -142,7 +142,7 @@ export const FAQ_STAYS: HubTopic = {
     },
     {
       h: "Booking and avoiding surprises",
-      intro: "Most problems with Kashmir stays come from vague bookings. Insist on the name of every hotel and houseboat, the room type, the meal plan and, in winter, the heating, all in writing. If an agent needs to swap a hotel, ask that it is the same level or better and confirmed before you arrive. Read recent reviews, especially for winter stays.",
+      intro: "Most problems with Kashmir stays come from vague bookings. Insist on the name of every hotel and houseboat, the room type, the meal plan and, in winter, the heating, all in writing. If an agent needs to swap a hotel, ask that it is the same level or better and confirmed before you arrive. Read recent reviews, especially for winter stays. Keep all confirmations on your phone and as printouts, note the hotel's direct number, and share your arrival time. If anything differs from the booking on arrival, raise it calmly and immediately with your agent.",
       faqs: [
         { q: "How do I make sure I get the hotel I booked in Kashmir?", a: "Get the hotel name and room type in writing, check the booking is confirmed with the hotel, and keep the agent's contact handy on arrival." },
         { q: "What should I do if the hotel is different on arrival?", a: "Raise it immediately with your agent in writing, with photos. Ask for the booked hotel, an equal or better one, or a refund of the difference." },
@@ -174,7 +174,7 @@ export const FAQ_STAYS: HubTopic = {
     },
     {
       h: "Practical life at your stay",
-      intro: "A few practical details make stays smoother: meal times, power, water, laundry and how to get around from the hotel. These answers cover the questions guests most often ask on arrival.",
+      intro: "A few practical details make stays smoother: meal times, power, water, laundry and how to get around from the hotel. These answers cover the questions guests most often ask on arrival. Most practical questions are best asked at check-in: meal times, hot water timing, laundry, safe storage, Wi-Fi and whether the hotel can arrange cabs, shikaras or guides. Asking early saves time later.",
       faqs: [
         { q: "What meals do Kashmir hotels serve on a package?", a: "Usually breakfast and dinner (MAP). Lunch is often eaten out on sightseeing days.", href: "/blog/meals-on-a-kashmir-tour", more: "Meals on a Kashmir tour" },
         { q: "Is laundry available at Kashmir hotels?", a: "Most hotels offer laundry for a charge. Clothes dry slowly in winter, so plan ahead." },
@@ -199,6 +199,22 @@ export const FAQ_STAYS: HubTopic = {
         { q: "Where should elderly travellers stay in Kashmir?", a: "Hotels with lifts or ground-floor rooms, heating in winter and easy car access, and a houseboat close to a ghat with easy steps.", href: "/blog/kashmir-trip-for-senior-citizens", more: "Kashmir for senior citizens" },
         { q: "Where should solo women travellers stay in Kashmir?", a: "Well-reviewed hotels on the Boulevard or in Rajbagh, or a family-run houseboat with good reviews from solo women.", href: "/blog/solo-female-travel-in-kashmir", more: "Solo female travel in Kashmir" },
         { q: "Where should travellers heading to Ladakh stay?", a: "In Sonamarg the night before crossing Zoji La, so you start early, then Kargil on the way to Leh." },
+      ],
+    },
+    {
+      h: "Questions guests ask at check-in",
+      intro: "These short answers cover what guests most often ask when they arrive at a Kashmir hotel or houseboat.",
+      faqs: [
+        { q: "What should I ask at check-in at a Kashmir hotel?", a: "Meal times, heating, hot water timing, Wi-Fi, laundry, check-out time and whether the hotel can arrange cabs, shikaras and guides." },
+        { q: "Can I ask for a room change at check-in?", a: "Yes, if the room does not match the booking or has a problem. Ask politely; most hotels will try to help." },
+        { q: "Do Kashmir hotels keep passports at check-in?", a: "They copy them for registration and return them; you should keep your passport." },
+      ],
+    },
+    {
+      h: "Choosing between two good options",
+      intro: "Travellers often face a choice between two good stays. These answers help you decide.",
+      faqs: [
+        { q: "Should I choose a better hotel or a better houseboat if budget allows only one upgrade?", a: "For most travellers, the houseboat: it is the more distinctive experience. For winter trips, a better hotel with central heating in Gulmarg can matter more." },
       ],
     },
   ],

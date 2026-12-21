@@ -102,7 +102,7 @@ export const FAQ_BEST_TIME: HubTopic = {
     },
     {
       h: "Best time for each place",
-      intro: "Each place in Kashmir has its own best season. Gulmarg is a winter and summer destination; Pahalgam is best from April to October; Sonamarg from May to October, when Zero Point is open; Srinagar is good all year; Gurez only from May to October, when its pass is open. If your trip covers several places, pick the season that suits the place you care about most.",
+      intro: "Each place in Kashmir has its own best season. Gulmarg is a winter and summer destination; Pahalgam is best from April to October; Sonamarg from May to October, when Zero Point is open; Srinagar is good all year; Gurez only from May to October, when its pass is open. If your trip covers several places, pick the season that suits the place you care about most. If your plan covers all four classic places, the safest months are late April to June and September to October, when every road is open and the weather suits all of them. In winter, plan around Gulmarg and Pahalgam and treat Sonamarg as weather-dependent.",
       faqs: [
         { q: "When is the best time to visit Gulmarg?", a: "Late December to March for snow and skiing, May to September for green meadows and flowers.", href: "/kashmir-tourism/gulmarg/best-time-to-visit", more: "Best time to visit Gulmarg" },
         { q: "When is the best time to visit Pahalgam?", a: "April to October for green valleys and open roads; December to February for snow with some limits on higher points.", href: "/kashmir-tourism/pahalgam/best-time-to-visit", more: "Best time to visit Pahalgam" },
@@ -147,7 +147,7 @@ export const FAQ_BEST_TIME: HubTopic = {
     },
     {
       h: "Month by month at a glance",
-      intro: "A quick guide to every month. Each answer gives the main reason to go, the main thing to watch, and a link to the full month guide where we have one.",
+      intro: "A quick guide to every month. Each answer gives the main reason to go, the main thing to watch, and a link to the full month guide where we have one. Use these short answers to narrow down the month, then read the month guide for the detail on weather, crowds and what is open.",
       faqs: [
         { q: "What is Kashmir like in January?", a: "Deep winter: reliable snow in Gulmarg, cold nights, short days and Chillai Kalan. Best for skiing and snow play.", href: "/blog/kashmir-in-january", more: "Kashmir in January" },
         { q: "What is Kashmir like in May?", a: "Warm and green: meadows turning lush, all roads open, busy with families. Snow remains at Apharwat." },
@@ -217,6 +217,14 @@ export const FAQ_BEST_TIME: HubTopic = {
         { q: "Is Christmas celebrated in Kashmir?", a: "Yes, quietly, at churches such as Holy Family Catholic Church in Srinagar and St Mary's in Gulmarg, and with Christmas and New Year events at hotels." },
         { q: "Which events happen in Kashmir in autumn?", a: "The saffron harvest in Pampore in late October and early November, the apple harvest across the valley, and wedding season with wazwan feasts." },
         { q: "Do festivals make Kashmir hotels more expensive?", a: "The tulip weeks and Christmas to New Year raise prices most. Religious festivals mainly affect markets and restaurants, not hotel rates." },
+      ],
+    },
+    {
+      h: "Still unsure which month to choose?",
+      intro: "If you are torn between months, these answers help you decide.",
+      faqs: [
+        { q: "Should I choose snow or green meadows for my first Kashmir trip?", a: "Choose snow if you have never seen it and do not mind cold; choose green meadows if you want long days, open roads and comfortable weather. Many travellers come back for the other season." },
+        { q: "Is it better to visit Kashmir in April or October?", a: "April for tulips and blossom, October for clear skies and autumn colour. Both are pleasant; October is usually quieter." },
       ],
     },
   ],

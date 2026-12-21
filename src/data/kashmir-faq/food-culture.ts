@@ -198,5 +198,39 @@ export const FAQ_FOOD_CULTURE: HubTopic = {
         { q: "Can I buy Kashmiri crafts online after my trip?", a: "Some established shops and government emporiums sell online; buy from sellers you visited or that have strong reviews." },
       ],
     },
+    {
+      h: "Food experiences worth planning",
+      intro: "Some of Kashmir's best food moments need a little planning: a harissa breakfast at dawn in winter, a wazwan dinner, a bakery visit at the right hour, the floating market at sunrise. These answers help you fit them into your trip.",
+      faqs: [
+        { q: "How do I plan a harissa breakfast in Srinagar?", a: "Harissa is sold from about November to March in small shops in the old city, which open before dawn and often sell out by mid-morning. Ask your driver or hotel for a well-known shop, go by 7 or 8 am, and eat it with fresh kandur bread and a cup of noon chai." },
+        { q: "How do I book a wazwan dinner as a visitor?", a: "Ask your hotel or agent to reserve a table at a wazwan restaurant in Srinagar, or ask your houseboat whether they can arrange a few wazwan dishes. Restaurants offer shorter menus for two or four, so you can try rista, rogan josh and gushtaba without a full wedding feast." },
+        { q: "When should I visit the floating vegetable market?", a: "At dawn, from your houseboat by shikara, mainly in summer and early autumn, when the floating gardens are most productive." },
+        { q: "Which food should I try on a lunch stop in Pahalgam?", a: "Kashmiri rajma and rice, trout where available, or a simple Kashmiri thali at a local restaurant in the market." },
+        { q: "What is a good food plan for one full day in Srinagar?", a: "Noon chai and girda at a bakery, a Kashmiri lunch in the old city, kahwa at a garden, kebabs at Khayam in the evening and dinner on your houseboat." },
+        { q: "Can I visit a spice market in Srinagar?", a: "Yes, the old city has spice and dry fruit sellers; a guide helps you find the traditional shops." },
+        { q: "Where can I try Kashmiri sweets?", a: "Bakeries and sweet shops in Srinagar sell phirni and local cakes; in winter, look for special breads and sweets." },
+        { q: "Is it worth taking a cooking class in Kashmir?", a: "Yes, for food lovers: a session at a homestay or houseboat teaches dishes like rogan josh or dum aloo." },
+      ],
+    },
+    {
+      h: "Craft traditions in more depth",
+      intro: "Each Kashmiri craft has its own history, skills and centres of production. Knowing a little about how they are made helps you appreciate what you buy and spot quality.",
+      faqs: [
+        { q: "How long does it take to weave a pashmina shawl?", a: "A plain hand-woven pashmina takes days to weeks, and an intricately embroidered or Kani-woven shawl can take months or even longer. That labour is why genuine pieces are expensive." },
+        { q: "How is sozni needlework done on Kashmiri shawls?", a: "Fine needlework, often on pashmina, with delicate floral and paisley patterns stitched by hand." },
+        { q: "What is crewel work?", a: "Chain-stitch embroidery in wool on cotton or linen, used for curtains, cushions and bedspreads." },
+        { q: "Where can visitors see khatamband ceilings in Kashmir?", a: "A Kashmiri ceiling craft of interlocking wooden pieces forming geometric patterns, seen in old houses, shrines and houseboats." },
+      ],
+    },
+    {
+      h: "Food and culture questions visitors ask most",
+      intro: "These are the food and culture questions that come up most often from first-time visitors, answered briefly and practically.",
+      faqs: [
+        { q: "Is it acceptable to ask a houseboat to cook a specific Kashmiri dish?", a: "Yes, and most houseboat families are delighted to be asked. Mention the dish in the morning, such as rogan josh, nadru yakhni, dum aloo or haak, so they can buy fresh ingredients and cook it for dinner. It is often the best Kashmiri meal of the trip." },
+        { q: "Can visitors join prayers or Sufi gatherings at Kashmiri shrines?", a: "Visitors are welcome at most shrines outside prayer times, dressed modestly. Some shrines hold Sufi music or gatherings on special days; ask locally and follow guidance about where to sit." },
+        { q: "What is the best way to learn about Kashmiri culture in a short trip?", a: "Take a guided walk through Srinagar's old city, visit a craft workshop, eat a wazwan meal and spend an evening on a houseboat with your hosts." },
+        { q: "Are photographs allowed inside Kashmiri shrines?", a: "Often not, or only in certain areas. Ask before taking photos and respect signs." },
+      ],
+    },
   ],
 };

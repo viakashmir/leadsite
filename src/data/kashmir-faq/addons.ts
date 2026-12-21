@@ -158,5 +158,42 @@ export const FAQ_ADDONS: HubTopic = {
         { q: "Can I add a houseboat night after returning from Ladakh?", a: "Only if you return through Srinagar; most travellers fly home from Leh instead." },
       ],
     },
+    {
+      h: "Choosing the right add-on for your trip",
+      intro: "Not every add-on suits every traveller or season. Vaishno Devi works all year and fits easily before Kashmir; Ladakh needs summer, time and acclimatisation; Amarnath is a demanding summer pilgrimage; offbeat valleys suit second-time visitors. These answers help you choose.",
+      faqs: [
+        { q: "Which add-on suits a family with young children?", a: "Vaishno Devi with a helicopter or palki for part of the route, or an easy offbeat day trip such as Doodhpathri or Yusmarg. Ladakh's altitude and long drives are harder for small children, and the Amarnath Yatra is not suitable for them." },
+        { q: "Which add-on suits a honeymoon couple?", a: "Ladakh in summer, for dramatic landscapes and lakes, or a night in Gurez for quiet. Vaishno Devi suits couples who want to begin married life with a pilgrimage." },
+        { q: "Which add-on suits adventure travellers?", a: "Ladakh by road or bike, a Kashmir Great Lakes trek from Sonamarg, or skiing in Gulmarg in winter." },
+        { q: "Which add-on suits senior travellers?", a: "Vaishno Devi with helicopter or battery car options, and gentle stops like Patnitop or Jammu. Ladakh needs medical advice." },
+        { q: "Which add-on works in winter?", a: "Vaishno Devi and Patnitop. Ladakh is reachable only by flight and very cold; Gurez and Amarnath are closed." },
+        { q: "How much extra time does each add-on need?", a: "Vaishno Devi about two nights, Gurez two or three nights, Ladakh at least five days, Amarnath three to five days depending on the route." },
+        { q: "Can I combine two add-ons in one trip?", a: "Yes, for example Vaishno Devi and Ladakh around a Kashmir core, over two weeks or more." },
+        { q: "Which add-on is best for a second visit to Kashmir?", a: "Gurez, Bangus, Keran or Ladakh, which feel very different from the classic circuit." },
+      ],
+    },
+    {
+      h: "Vaishno Devi in more detail",
+      intro: "For many Indian families, Vaishno Devi is the reason to travel north, and Kashmir is the holiday that follows. These answers go deeper into the practical side of the yatra, so you can plan the pilgrimage and the valley as one smooth trip.",
+      faqs: [
+        { q: "What is the best time of day to start the Vaishno Devi yatra?", a: "Many pilgrims start in the early morning or late evening to avoid the midday heat in summer and the longest queues. The path is lit and busy around the clock. Starting early also leaves time to rest at Katra before continuing to Srinagar the next day, which matters if you are travelling with children or elderly parents." },
+        { q: "What facilities are on the Vaishno Devi route?", a: "The shrine board runs a well-maintained path with shelters, drinking water, food stalls, toilets, medical posts and cloakrooms along the way. Battery cars operate on part of the route from Adhkuwari, and ponies and palkis are available from Katra. Facilities are among the best of any major Himalayan pilgrimage." },
+        { q: "How crowded is Vaishno Devi in Navratri?", a: "Very crowded, with long queues at registration, Adhkuwari and the Bhawan. If your Kashmir trip falls around Navratri, book Katra hotels and helicopter tickets very early, or plan the yatra just before or after the festival." },
+        { q: "Can I leave my luggage in Katra during the yatra?", a: "Yes. Hotels store luggage, and the shrine board provides cloakrooms. Carry only essentials on the climb: water, a light jacket, ID and registration slip." },
+        { q: "How fit do I need to be for the Vaishno Devi trek?", a: "The paved path climbs steadily over about 12 to 13 km. Most healthy adults manage it at their own pace. Those with heart, knee or breathing problems should use the helicopter, battery car, pony or palki options." },
+        { q: "What should I wear for the Vaishno Devi yatra?", a: "Comfortable walking shoes, light layers and a warm jacket for the Bhawan, which is cold at night and in winter. Carry a raincoat in the monsoon months." },
+        { q: "Is there a direct train from Katra to Srinagar after the yatra?", a: "Yes, the Vande Bharat runs from Shri Mata Vaishno Devi Katra to Srinagar in about three hours. Book seats in advance in peak seasons." },
+      ],
+    },
+    {
+      h: "Ladakh practicalities after Kashmir",
+      intro: "Ladakh feels very different from Kashmir in climate, culture and logistics. These answers cover the everyday practicalities that travellers coming from Kashmir most often ask about.",
+      faqs: [
+        { q: "How is Ladakh's weather different from Kashmir's?", a: "Ladakh is a high, dry desert. Days can be warm in summer with very strong sun, but nights are cold, and the air is thin and dry. Rain is rare. Pack sun protection, lip balm, warm layers for evenings and a windproof jacket, even if you were comfortable in light clothes in Kashmir." },
+        { q: "Do mobile phones work in Ladakh?", a: "Postpaid connections work in Leh and some towns; signal is patchy or absent in Nubra, Pangong, Hanle and Tso Moriri. Prepaid numbers from outside the region follow similar restrictions to Kashmir." },
+        { q: "Is cash needed in Ladakh?", a: "Yes, more than in Kashmir. Leh has ATMs, but remote areas have none. Carry enough cash for camps, homestays and permits." },
+        { q: "What food is available in Ladakh?", a: "Ladakhi dishes like thukpa, momos and skyu, plus North Indian food in Leh's restaurants and simple meals at camps and homestays." },
+      ],
+    },
   ],
 };

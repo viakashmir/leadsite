@@ -30,7 +30,7 @@ export const FAQ_CABS: HubTopic = {
     },
     {
       h: "Which car to choose",
-      intro: "The right car depends on group size, luggage, comfort and season. Sedans suit couples in summer; MPVs like the Ertiga suit small families; Innova and Innova Crysta are the comfortable choice for families, elderly parents and winter; 4x4s handle deep snow; tempo travellers and Urbanias carry groups of 9 to 17.",
+      intro: "The right car depends on group size, luggage, comfort and season. Sedans suit couples in summer; MPVs like the Ertiga suit small families; Innova and Innova Crysta are the comfortable choice for families, elderly parents and winter; 4x4s handle deep snow; tempo travellers and Urbanias carry groups of 9 to 17. If you are unsure, choose one size up from the minimum: Kashmir days involve long drives, warm jackets and shopping bags, and a roomier car makes every day easier. In winter, the car's ground clearance and chains matter more than its looks.",
       faqs: [
         { q: "Which cab is best for a couple in Kashmir?", a: "A sedan like a Dzire or Etios is fine from April to November. In winter, an Innova or a car with chains is safer.", href: "/blog/kashmir-cab-types-innova-crysta-ertiga-dzire", more: "Kashmir cab types" },
         { q: "Which cab suits a family of four or five?", a: "An Ertiga for light luggage in summer, or an Innova for more space, luggage and winter comfort." },
@@ -78,7 +78,7 @@ export const FAQ_CABS: HubTopic = {
     },
     {
       h: "Airport, station and Jammu transfers",
-      intro: "Most trips start at Srinagar airport or, since 2025, at Srinagar railway station at Nowgam, served by the Vande Bharat from Katra. Some start at Jammu or Katra and drive up. Transfers are usually part of a package; otherwise, prepaid taxis and pre-booked cabs are easy.",
+      intro: "Most trips start at Srinagar airport or, since 2025, at Srinagar railway station at Nowgam, served by the Vande Bharat from Katra. Some start at Jammu or Katra and drive up. Transfers are usually part of a package; otherwise, prepaid taxis and pre-booked cabs are easy. On your last day, plan the drive to the airport with plenty of margin: security queues at the outer gate can be long in peak weeks, and traffic in Srinagar can slow you down. Leaving early is the single best way to avoid a stressful departure.",
       faqs: [
         { q: "How do I get from Srinagar airport to my hotel?", a: "By your package cab, a pre-booked taxi, or the airport's prepaid taxi counter, which has fixed rates to the main areas.", href: "/blog/srinagar-airport-taxi", more: "Srinagar airport taxi" },
         { q: "How long does it take from Srinagar airport to Dal Lake?", a: "About 30 to 45 minutes, depending on traffic and the security checks on the airport road." },
@@ -110,7 +110,7 @@ export const FAQ_CABS: HubTopic = {
     },
     {
       h: "Self-drive, bikes and rentals",
-      intro: "Self-drive cars and bike rentals are available in Srinagar for travellers who want freedom. Remember the union rules in Pahalgam and Sonamarg, the winter road conditions, and that rental bikes from outside the region face restrictions in Ladakh.",
+      intro: "Self-drive cars and bike rentals are available in Srinagar for travellers who want freedom. Remember the union rules in Pahalgam and Sonamarg, the winter road conditions, and that rental bikes from outside the region face restrictions in Ladakh. Self-drive suits experienced drivers who want to linger at viewpoints and set their own pace. Remember that you still need union taxis in Pahalgam and Sonamarg, that winter roads demand experience, and that parking in Srinagar's busiest areas can be tight.",
       faqs: [
         { q: "Can I rent a self-drive car in Srinagar?", a: "Yes, from rental companies in Srinagar, with a valid driving licence and deposit.", href: "/blog/self-drive-car-rental-in-kashmir", more: "Self-drive car rental in Kashmir" },
         { q: "Which self-drive car is best for Kashmir?", a: "A Thar or Scorpio for snow and rough roads, a Swift or similar for summer city and highway driving." },
@@ -126,7 +126,7 @@ export const FAQ_CABS: HubTopic = {
     },
     {
       h: "Shared transport and buses",
-      intro: "Budget travellers and solo visitors can use shared cabs and buses. Shared Sumos run between towns and fill up before leaving; state transport and private buses run some routes, including tourist services in season. They are cheap but slower and less flexible than a private cab.",
+      intro: "Budget travellers and solo visitors can use shared cabs and buses. Shared Sumos run between towns and fill up before leaving; state transport and private buses run some routes, including tourist services in season. They are cheap but slower and less flexible than a private cab. Shared transport is part of daily life in Kashmir and a good way to meet locals. It suits flexible travellers with light luggage; families and anyone on a tight schedule are better served by a private car.",
       faqs: [
         { q: "Are there shared cabs between Srinagar and Gulmarg?", a: "Yes, shared cabs run from Srinagar to Tangmarg and from Tangmarg to Gulmarg, paid per seat.", href: "/blog/gulmarg-budget-trip", more: "Gulmarg on a budget" },
         { q: "Can I take a shared cab from Srinagar to Pahalgam?", a: "Yes, shared Sumos and buses run towards Anantnag and Pahalgam; you may change at Anantnag." },
@@ -158,7 +158,7 @@ export const FAQ_CABS: HubTopic = {
     },
     {
       h: "Booking a cab and staying safe",
-      intro: "Booking a Kashmir cab is simple if you get the details in writing: the car model, the days, the plan, what is included, and the driver's name and number. Good drivers are a big part of a good trip; they know the roads, the weather and the local rules.",
+      intro: "Booking a Kashmir cab is simple if you get the details in writing: the car model, the days, the plan, what is included, and the driver's name and number. Good drivers are a big part of a good trip; they know the roads, the weather and the local rules. Good drivers are worth asking for by name on a return trip. Many travellers keep the same driver's number for future visits, and a driver who knows your preferences makes the trip smoother.",
       faqs: [
         { q: "How do I book a reliable cab in Kashmir?", a: "Through a registered agent or a well-reviewed taxi service, with the car model, plan and price in writing, and the driver's details the day before." },
         { q: "What should I ask a Kashmir taxi service before booking?", a: "The car model, whether it is one car for the trip, what is included, the driver's experience in snow, and what happens if a road closes." },
@@ -174,7 +174,7 @@ export const FAQ_CABS: HubTopic = {
     },
     {
       h: "Cabs for longer journeys",
-      intro: "Some trips go beyond the valley: to Ladakh over Zoji La, to Gurez over the Razdan Pass, or down to Jammu and Katra. Longer journeys need different planning: driver night stays, permits and, for Ladakh, local taxi rules.",
+      intro: "Some trips go beyond the valley: to Ladakh over Zoji La, to Gurez over the Razdan Pass, or down to Jammu and Katra. Longer journeys need different planning: driver night stays, permits and, for Ladakh, local taxi rules. On longer journeys, discuss night stops, driver costs and permits before you leave, and confirm how the vehicle will work across regions with different taxi rules.",
       faqs: [
         { q: "Can a Kashmir cab take me to Leh?", a: "Yes, Kashmir taxis can drive to Leh via Kargil, usually over two days. Local sightseeing in Ladakh may need Ladakh taxis.", href: "/blog/srinagar-to-leh-road-trip-guide", more: "Srinagar to Leh road trip" },
         { q: "Do I need a permit for Gurez by cab?", a: "Indian visitors register with ID at check posts; your driver or agent handles the process. Foreign nationals are generally not allowed.", href: "/blog/gurez-valley-trip", more: "Gurez valley trip" },
@@ -214,6 +214,25 @@ export const FAQ_CABS: HubTopic = {
         { q: "How much cash should I keep for local transport costs?", a: "Enough for union taxis, ponies and small fees each day. Cards are rarely accepted for these." },
         { q: "Can I pay union taxis and ponies by UPI?", a: "Some accept UPI, many prefer cash, and signal can be weak. Carry cash." },
         { q: "Are local transport costs the same for everyone?", a: "Union and pony rates are set and displayed. Agree the route first to avoid misunderstandings." },
+      ],
+    },
+    {
+      h: "Tips from regular Kashmir travellers",
+      intro: "These tips come from what makes Kashmir road days smoother in practice. They are small habits that save time, money and stress.",
+      faqs: [
+        { q: "What is the single best tip for Kashmir road days?", a: "Start early. An 8 am departure from Srinagar beats the traffic, the Gondola queues and the afternoon weather, and in winter it gets you back below the hill roads before they freeze. Almost every problem on Kashmir roads gets smaller with an early start." },
+        { q: "Should I keep the same driver for my next Kashmir trip?", a: "If he was good, yes. Save his number; a driver who knows your preferences and pace makes a return trip easier, and many travellers rebook the same driver through their agent." },
+        { q: "How do I make long drives more comfortable in Kashmir?", a: "Take short breaks every hour or two, carry water and snacks, sit facing forward on hairpin roads if you get car sick, and keep warm layers in the car." },
+        { q: "How do I avoid carsickness on Kashmir's mountain roads?", a: "Sit in the front or middle seats, look at the horizon, avoid heavy meals before the drive and ask the driver to take bends gently." },
+        { q: "Is it rude to ask the driver to stop for photos?", a: "Not at all at safe spots. Avoid asking near army posts, bridges or narrow bends." },
+      ],
+    },
+    {
+      h: "Planning transport for a whole Kashmir trip",
+      intro: "Thinking about transport for the whole trip at once, rather than day by day, saves money and avoids gaps.",
+      faqs: [
+        { q: "How do I plan transport for a whole Kashmir trip?", a: "Decide your bases and day trips first, then book one cab for the whole stay with the model that suits your group and season. Add union taxis in Pahalgam and Sonamarg, the Gondola, ponies and any shikara rides as local costs. A single written plan avoids confusion and extra charges." },
+        { q: "Is it cheaper to hire cabs day by day?", a: "Rarely for a full trip; a trip-long hire is usually better value and simpler." },
       ],
     },
   ],

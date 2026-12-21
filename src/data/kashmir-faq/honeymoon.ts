@@ -28,7 +28,7 @@ export const FAQ_HONEYMOON: HubTopic = {
     },
     {
       h: "Choosing the month",
-      intro: "Every month in Kashmir can work for a honeymoon, but each gives a different trip. Winter brings snow and cosy rooms; spring brings tulips and blossom; summer brings long green days and open roads; autumn brings clear skies, red chinars and quiet. The two busiest honeymoon periods are December to February and May to June, which follow the main wedding seasons. If you have flexibility, the weeks just outside them are calmer and usually better value.",
+      intro: "Every month in Kashmir can work for a honeymoon, but each gives a different trip. Winter brings snow and cosy rooms; spring brings tulips and blossom; summer brings long green days and open roads; autumn brings clear skies, red chinars and quiet. The two busiest honeymoon periods are December to February and May to June, which follow the main wedding seasons. If you have flexibility, the weeks just outside them are calmer and usually better value. If your wedding date fixes the month, focus on making the most of it: in winter, choose heated rooms and a Gulmarg night; in spring, book the tulip garden early; in summer, book Pahalgam riverside rooms; in autumn, plan for the gardens at their most colourful.",
       faqs: [
         { q: "Which single month is the most romantic in Kashmir?", a: "Couples disagree, which is the point. February gives snow without the Christmas crowd, April gives tulips and blossom, and early November gives red chinar trees and empty gardens. Pick the picture you want, then the month.", href: "/blog/best-time-for-honeymoon-in-kashmir", more: "Best time for a Kashmir honeymoon" },
         { q: "Which months should honeymooners avoid in Kashmir?", a: "None are bad, but the Christmas to New Year week is the busiest and most expensive, and July and August bring Amarnath Yatra traffic on the Pahalgam and Sonamarg roads." },
@@ -102,7 +102,7 @@ export const FAQ_HONEYMOON: HubTopic = {
     },
     {
       h: "Budget and value",
-      intro: "A Kashmir honeymoon can be planned at any budget. The cost depends on the season, the hotel level, the houseboat category, the cab and the extras. Couples who get the best value usually choose one luxury stay, such as the houseboat or the Gulmarg hotel, and comfortable mid-range stays elsewhere. We do not quote fixed prices because they change with dates; live packages show current rates.",
+      intro: "A Kashmir honeymoon can be planned at any budget. The cost depends on the season, the hotel level, the houseboat category, the cab and the extras. Couples who get the best value usually choose one luxury stay, such as the houseboat or the Gulmarg hotel, and comfortable mid-range stays elsewhere. We do not quote fixed prices because they change with dates; live packages show current rates. The smartest honeymoon budgets spend on the moments you will remember and save on the rest. A luxury houseboat night or a room with a mountain view costs more but stays with you; an expensive hotel you only sleep in does not.",
       faqs: [
         { q: "What drives the cost of a Kashmir honeymoon?", a: "Season first, then hotel and houseboat level, then the cab and extras like a candlelight dinner or photoshoot. Flights from your city are a separate, large cost.", href: "/blog/kashmir-trip-cost-guide", more: "Kashmir trip cost guide" },
         { q: "Where should honeymooners spend more and where can they save?", a: "Spend on the houseboat and one hotel with a view. Save on the second Srinagar night and lunches. A private shikara is a small cost for a big memory." },
@@ -116,7 +116,7 @@ export const FAQ_HONEYMOON: HubTopic = {
     },
     {
       h: "Privacy, comfort and etiquette for couples",
-      intro: "Kashmir is a conservative region, and visitors are welcome. Couples travel there in large numbers, and hotels and houseboats are used to honeymooners. A little awareness of local customs, especially in the old city and at shrines, makes the trip more comfortable for everyone.",
+      intro: "Kashmir is a conservative region, and visitors are welcome. Couples travel there in large numbers, and hotels and houseboats are used to honeymooners. A little awareness of local customs, especially in the old city and at shrines, makes the trip more comfortable for everyone. Hotels, houseboats and drivers in Kashmir work with honeymooners every day, and couples are made to feel welcome. Being aware of local norms, especially in the old city and at shrines, simply makes the trip more comfortable.",
       faqs: [
         { q: "Is Kashmir comfortable for couples on honeymoon?", a: "Yes. Honeymooners are among the most common visitors. Public displays of affection are best kept modest, as in most of India." },
         { q: "What should a couple wear in Kashmir?", a: "Comfortable, modest clothes. At mosques and shrines, women should cover their heads and both partners should cover shoulders and knees." },
@@ -130,7 +130,7 @@ export const FAQ_HONEYMOON: HubTopic = {
     },
     {
       h: "Booking the honeymoon",
-      intro: "Book a Kashmir honeymoon early if your dates fall in December to February or May to June. Ask for named hotels and houseboats, a clear list of honeymoon extras and the cab model in writing, and keep one flexible day for weather. Couples who compare two or three quotes for the same plan usually get a better trip for the same money.",
+      intro: "Book a Kashmir honeymoon early if your dates fall in December to February or May to June. Ask for named hotels and houseboats, a clear list of honeymoon extras and the cab model in writing, and keep one flexible day for weather. Couples who compare two or three quotes for the same plan usually get a better trip for the same money. Share your wedding date, preferred hotel level and any special requests with the agent, and ask for the honeymoon extras in writing: decoration, cake, candlelight dinner, private shikara. Compare quotes for the same plan before paying.",
       faqs: [
         { q: "When should newly married couples lock in Kashmir hotels?", a: "Six to eight weeks for peak months; two to four weeks for quieter months." },
         { q: "What should we ask an agent for our Kashmir honeymoon?", a: "Named houseboat and hotels with room types, the honeymoon extras included, the cab model, meal plans and the cancellation policy, all in writing." },
@@ -172,6 +172,22 @@ export const FAQ_HONEYMOON: HubTopic = {
         { q: "Can we try harissa on a winter honeymoon?", a: "Yes. Harissa, slow-cooked mutton, is sold at dawn in Srinagar's old city from about November to March." },
         { q: "Do Kashmir hotels cater for special diets on request?", a: "Most do with notice: Jain, vegan, gluten-free or allergy-friendly meals. Tell the agent before arrival." },
         { q: "Is it safe to eat street food on a Kashmir honeymoon?", a: "Busy stalls with fresh food are fine. Drink bottled or filtered water and be careful with cut fruit." },
+      ],
+    },
+    {
+      h: "Making the honeymoon special",
+      intro: "Small details turn a good Kashmir trip into a memorable honeymoon. These answers suggest touches that couples value.",
+      faqs: [
+        { q: "What small touches make a Kashmir honeymoon special?", a: "A decorated houseboat room on arrival, a private shikara at sunset, a candlelight dinner on the deck, a room with a mountain or river view, and a photo session in the gardens or on Gulmarg's meadow." },
+        { q: "Can we have a sunrise shikara ride?", a: "Yes, ask your houseboat the night before; dawn on Dal Lake is calm and beautiful." },
+        { q: "Can we arrange flowers in our room?", a: "Yes, most hotels and houseboats can arrange flowers on request." },
+      ],
+    },
+    {
+      h: "A final word for couples",
+      intro: "One last piece of advice for honeymooners.",
+      faqs: [
+        { q: "What do couples say they would do differently on a Kashmir honeymoon?", a: "Most say they would have planned fewer places and more time: a second houseboat night, two nights in Pahalgam, and a free afternoon to simply enjoy the views." },
       ],
     },
   ],

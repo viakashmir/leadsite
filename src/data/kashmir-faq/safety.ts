@@ -14,7 +14,7 @@ export const FAQ_SAFETY: HubTopic = {
   groups: [
     {
       h: "ID and documents for Indian travellers",
-      intro: "Indian citizens do not need a permit to visit the Kashmir valley's tourist areas. A government photo ID is checked at airports, hotels, the Gondola and some check posts. Carry the original and keep a few photocopies and a phone photo. Children also need ID for flights and some check posts.",
+      intro: "Indian citizens do not need a permit to visit the Kashmir valley's tourist areas. A government photo ID is checked at airports, hotels, the Gondola and some check posts. Carry the original and keep a few photocopies and a phone photo. Children also need ID for flights and some check posts. A simple habit helps: keep one ID on you, one copy in your bag, and a photo on your phone. If anything is lost, the copies make it much easier to continue and to fly home.",
       faqs: [
         { q: "Which ID is accepted for a Kashmir trip?", a: "Any government photo ID: Aadhaar, passport, voter ID or driving licence. Carry the original and photocopies.", href: "/blog/documents-for-kashmir-trip", more: "Documents for a Kashmir trip" },
         { q: "Do children need ID to travel to Kashmir?", a: "Airlines and hotels may ask for a child's ID, such as Aadhaar or a birth certificate. Carry it for every child." },
@@ -62,7 +62,7 @@ export const FAQ_SAFETY: HubTopic = {
     },
     {
       h: "Mobile, internet and staying connected",
-      intro: "Prepaid mobile connections from outside Jammu and Kashmir do not work in the region, a long-standing security rule. Postpaid connections from any Indian state work. If you only have a prepaid SIM, buy a local prepaid SIM in Srinagar with ID and a photograph, or rely on hotel Wi-Fi.",
+      intro: "Prepaid mobile connections from outside Jammu and Kashmir do not work in the region, a long-standing security rule. Postpaid connections from any Indian state work. If you only have a prepaid SIM, buy a local prepaid SIM in Srinagar with ID and a photograph, or rely on hotel Wi-Fi. Plan connectivity before you travel: if you only have a prepaid number from outside the region, arrange a postpaid connection or plan to buy a local SIM, download offline maps and share your hotel contacts with family.",
       faqs: [
         { q: "Why do prepaid SIMs not work in Kashmir?", a: "Under security rules, prepaid connections issued outside J&K do not roam in the region. Postpaid connections do.", href: "/blog/sim-card-and-mobile-network-in-kashmir", more: "SIM cards in Kashmir" },
         { q: "How do I buy a local SIM in Srinagar?", a: "At an authorised mobile store with your ID and a photograph. Activation can take a few hours." },
@@ -78,7 +78,7 @@ export const FAQ_SAFETY: HubTopic = {
     },
     {
       h: "Money: cash, cards and UPI",
-      intro: "Hotels, restaurants and most shops in Srinagar and the main towns accept cards and UPI. Ponies, union taxis, sledges, tea stalls and small shops often want cash, and signal can be weak in the higher valleys. ATMs are common in Srinagar and present in Pahalgam and Gulmarg, though they can run out in peak weeks.",
+      intro: "Hotels, restaurants and most shops in Srinagar and the main towns accept cards and UPI. Ponies, union taxis, sledges, tea stalls and small shops often want cash, and signal can be weak in the higher valleys. ATMs are common in Srinagar and present in Pahalgam and Gulmarg, though they can run out in peak weeks. A mix of payment methods works best: cards for hotels and larger shops, UPI where signal allows, and cash for ponies, union taxis and small vendors.",
       faqs: [
         { q: "How much cash should I carry in Kashmir?", a: "Enough each day for ponies, union taxis, tea and small purchases. Withdraw more in Srinagar before heading to the hills." },
         { q: "Are ATMs available in Gulmarg and Pahalgam?", a: "A few, which can be busy or empty in peak weeks. Srinagar has many ATMs." },
@@ -94,7 +94,7 @@ export const FAQ_SAFETY: HubTopic = {
     },
     {
       h: "Health, cold and altitude",
-      intro: "Most health issues on a Kashmir trip are minor: colds, dry skin, stomach upsets and tiredness from long drives. Altitude is rarely a problem in the valley, which is 1,600 to 2,800 m, but Apharwat on the Gondola is close to 4,000 m, and Ladakh is much higher. Dress for the cold, drink water and pace yourself.",
+      intro: "Most health issues on a Kashmir trip are minor: colds, dry skin, stomach upsets and tiredness from long drives. Altitude is rarely a problem in the valley, which is 1,600 to 2,800 m, but Apharwat on the Gondola is close to 4,000 m, and Ladakh is much higher. Dress for the cold, drink water and pace yourself. Pace yourself on the first day, especially if you have flown from the plains, and drink more water than usual. Most minor complaints ease with rest and warm clothing.",
       faqs: [
         { q: "Is altitude sickness a risk in Kashmir?", a: "Rarely in the valley. At Apharwat, close to 4,000 m, walk slowly and come down if you feel unwell. Ladakh needs real acclimatisation.", href: "/blog/ladakh-altitude-sickness-acclimatisation-guide", more: "Altitude and acclimatisation" },
         { q: "What are the common health problems on a Kashmir trip?", a: "Colds, dry skin and lips, mild stomach upsets, and tiredness. Pack accordingly." },
@@ -222,6 +222,24 @@ export const FAQ_SAFETY: HubTopic = {
         { q: "Are ATMs safe to use in Kashmir?", a: "Yes, especially those inside bank branches. Shield your PIN as you would anywhere." },
         { q: "How do I avoid losing documents on a Kashmir trip?", a: "Keep originals in a zipped pocket or the hotel safe, carry photocopies, and store phone photos and DigiLocker copies." },
         { q: "Is travel insurance useful for theft in Kashmir?", a: "Yes, if it covers theft and loss. Report any theft to the police and keep the report for claims." },
+      ],
+    },
+    {
+      h: "Staying informed during your trip",
+      intro: "Conditions in the mountains and around security can change quickly. A few simple habits keep you informed without spoiling the holiday.",
+      faqs: [
+        { q: "How should I stay informed about conditions during a Kashmir trip?", a: "Check local news briefly each morning, ask your hotel and driver about the day's roads and any closures, and keep your agent's number handy. Your driver usually knows first if a road, meadow or the Gondola is closed, and will suggest an alternative." },
+        { q: "What should I do if a place on my itinerary is closed?", a: "Ask your agent to swap it for another place that day: Doodhpathri or Yusmarg for Sonamarg, the old city for a closed garden. Most closures are short." },
+        { q: "Should I avoid large gatherings in Kashmir?", a: "As anywhere, it is sensible to avoid large protests or gatherings and follow police instructions." },
+        { q: "Who can help tourists in Srinagar?", a: "The Tourist Reception Centre in Srinagar, your hotel, your agent and the police on 112." },
+      ],
+    },
+    {
+      h: "Health tips from experienced visitors",
+      intro: "Small habits keep visitors healthy on a Kashmir trip.",
+      faqs: [
+        { q: "What health habits help most on a Kashmir trip?", a: "Drink plenty of bottled or filtered water, eat freshly cooked food, dress in layers, use sunscreen and lip balm, and rest after long drives. Most minor complaints, from headaches to tiredness, ease with water, warmth and a slower pace." },
+        { q: "How do I avoid catching a cold in Kashmir?", a: "Keep warm when moving between heated rooms and cold air, cover your head and hands outdoors, and rest well." },
       ],
     },
   ],

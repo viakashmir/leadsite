@@ -4,16 +4,17 @@ import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import HubFaqList from "@/components/location/HubFaqList";
 import { ChipLinks, PageHero, Prose, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
-import { HUB_PATH, HUB_TOPICS, faqCount, topicBySlug, topicUrl } from "@/data/kashmir-faq";
-import { prisma } from "@/lib/prisma";
+import { HUB_PATH, HUB_TOPICS, faqCount, kashmirDestinationId, topicBySlug, topicUrl } from "@/data/kashmir-faq";
 import { webPageSchema } from "@/lib/schema";
 import { ogImages } from "@/lib/og";
 
 // No timed rebuilds (see AGENTS.md): the copy lives in code and changes on deploy.
 export const revalidate = false;
-export const dynamicParams = false;
-
+// Built at deploy unless the build skips prerendering (Hostinger's low-memory
+// build sets SKIP_PRERENDER=1); then each topic renders on its first visit.
+// Unknown topics 404 through notFound() below.
 export function generateStaticParams() {
+  if (process.env.SKIP_PRERENDER === "1") return [];
   return HUB_TOPICS.map((t) => ({ topic: t.slug }));
 }
 
@@ -33,7 +34,7 @@ export default async function HubTopicPage({ params }: PageProps<"/kashmir-faq/[
   const { topic } = await params;
   const t = topicBySlug(topic);
   if (!t) notFound();
-  const kashmir = await prisma.destination.findFirst({ where: { slug: "kashmir" }, select: { id: true } });
+  const kashmirId = await kashmirDestinationId();
   const all = t.groups.flatMap((g) => g.faqs);
   return (
     <article>
@@ -100,7 +101,7 @@ export default async function HubTopicPage({ params }: PageProps<"/kashmir-faq/[
             </Section>
           </>
         }
-        side={<QuoteBox destinationId={kashmir?.id} title="Get Kashmir quotes from up to 3 agents" />}
+        side={<QuoteBox destinationId={kashmirId} title="Get Kashmir quotes from up to 3 agents" />}
       />
     </article>
   );

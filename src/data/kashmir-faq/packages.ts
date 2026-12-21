@@ -104,7 +104,7 @@ export const FAQ_PACKAGES: HubTopic = {
     {
       h: "Prices and payment",
       intro:
-        "Kashmir package prices move with the season more than with anything else. The same hotels and cab can cost very different amounts in the Christmas week, the tulip weeks and May and June than in October or March. Within a season, the hotel level and the cab model set the price. We do not quote fixed figures in these answers because they would be out of date within weeks; live package pages and agent quotes show the current price for your dates.",
+        "Kashmir package prices move with the season more than with anything else. The same hotels and cab can cost very different amounts in the Christmas week, the tulip weeks and May and June than in October or March. Within a season, the hotel level and the cab model set the price. We do not quote fixed figures in these answers because they would be out of date within weeks; live package pages and agent quotes show the current price for your dates. When you compare prices, work out what each quote costs per night per person on the same basis, and note what is excluded. A quote that leaves out dinners, the shikara or a second Pahalgam night can look cheaper while delivering less. Ask each agent which hotel and car would change the price most, so you can decide where to save.",
       faqs: [
         { q: "What decides the price of a Kashmir package?", a: "Hotel level, season, number of nights, cab model, houseboat category, group size and extras like a honeymoon setup. Peak weeks cost the most.", href: "/blog/kashmir-trip-cost-guide", more: "Kashmir trip cost guide" },
         { q: "When are Kashmir packages most expensive?", a: "The Christmas to New Year week, the tulip weeks in late March and April, and May and June. Mid January to February is calmer for snow." },
@@ -122,7 +122,7 @@ export const FAQ_PACKAGES: HubTopic = {
     {
       h: "Booking, changes and cancellation",
       intro:
-        "Kashmir trips change more often than trips to the plains, because snow, rain and security can close a road for a day. A good booking plans for that: a written itinerary, a named contact in Kashmir, clear rules on how a closed day is swapped, and a cancellation policy you have read before paying. The answers below cover when to book, what to get in writing and what to do if something goes wrong.",
+        "Kashmir trips change more often than trips to the plains, because snow, rain and security can close a road for a day. A good booking plans for that: a written itinerary, a named contact in Kashmir, clear rules on how a closed day is swapped, and a cancellation policy you have read before paying. The answers below cover when to book, what to get in writing and what to do if something goes wrong. Before paying an advance, read the cancellation terms line by line and ask how weather changes are handled. A clear agent will explain how a closed road, a cancelled flight or a change in your dates affects the booking, and what it costs.",
       faqs: [
         { q: "How far ahead should I book a Kashmir package?", a: "Six to eight weeks for peak weeks, two to four weeks for quieter months." },
         { q: "Can I change my Kashmir package dates after booking?", a: "Usually, if hotels are available. Ask about change fees before you pay the advance." },
@@ -139,7 +139,7 @@ export const FAQ_PACKAGES: HubTopic = {
     {
       h: "Package types",
       intro:
-        "Package labels such as honeymoon, family, group or winter describe how the same valley is paced and which extras are added. A honeymoon package upgrades the houseboat and adds touches for couples; a family package reduces hotel changes and uses a larger car; a winter package is built around snow and closures. Pick the label that fits you, then check the details, because the label alone does not guarantee what is inside.",
+        "Package labels such as honeymoon, family, group or winter describe how the same valley is paced and which extras are added. A honeymoon package upgrades the houseboat and adds touches for couples; a family package reduces hotel changes and uses a larger car; a winter package is built around snow and closures. Pick the label that fits you, then check the details, because the label alone does not guarantee what is inside. Whatever the label, check the details that matter for your trip: the number of nights in each town, the hotel names, the cab and the extras. Two honeymoon packages, for example, can differ completely in the houseboat category and the room views.",
       faqs: [
         { q: "What makes a Kashmir honeymoon package different?", a: "A better houseboat, a room with a view, a decorated room, a private shikara and sometimes a candlelight dinner. Check which extras are included.", href: "/honeymoon-packages/kashmir", more: "Kashmir honeymoon packages" },
         { q: "What makes a Kashmir family package different?", a: "Fewer hotel changes, an Innova or larger car, family rooms or extra beds, and shorter days.", href: "/family-packages/kashmir", more: "Kashmir family packages" },
@@ -199,6 +199,22 @@ export const FAQ_PACKAGES: HubTopic = {
         { q: "Does Tavel Package handle payments for Kashmir trips?", a: "You pay the agent you book with, under that agent's terms. Ask the agent for written inclusions, payment terms and a GST invoice." },
         { q: "Can I request quotes for Kashmir and Ladakh together?", a: "Yes. Mention both in the request, with the order and number of nights you have in mind, and agents who cover both will quote." },
         { q: "Can I ask an expert on WhatsApp before requesting quotes?", a: "Yes. Every quote form has an Ask Travel Expert button that opens WhatsApp, for questions before you send a request." },
+      ],
+    },
+    {
+      h: "After you book",
+      intro: "Once a Kashmir package is booked, a few steps make the trip smoother.",
+      faqs: [
+        { q: "What should I receive from my agent after booking a Kashmir package?", a: "A confirmation with hotel names, room types, meal plans, the cab model, the day-by-day plan, payment received, the balance due, the cancellation policy and your contact person in Kashmir." },
+        { q: "When will I get my driver's details?", a: "Usually the day before arrival; ask your agent if you have not received them." },
+        { q: "Can I add activities after booking a package?", a: "Yes, ask your agent to add Gondola tickets, rafting or a guide, or arrange them locally." },
+      ],
+    },
+    {
+      h: "One more check",
+      intro: "A final check before paying for any Kashmir package.",
+      faqs: [
+        { q: "What is the one thing to confirm before paying for a Kashmir package?", a: "That every hotel and houseboat is named, with room type and meal plan, in writing. With names, you can check reviews and hold the agent to the booking; without them, you are buying a promise." },
       ],
     },
   ],

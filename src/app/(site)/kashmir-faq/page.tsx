@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { PageHero, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
-import { HUB_PATH, HUB_TOPICS, faqCount, topicUrl } from "@/data/kashmir-faq";
-import { prisma } from "@/lib/prisma";
+import { HUB_PATH, HUB_TOPICS, faqCount, kashmirDestinationId, topicUrl } from "@/data/kashmir-faq";
 import { webPageSchema } from "@/lib/schema";
 import { ogImages } from "@/lib/og";
 
@@ -21,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 export default async function KashmirFaqHub() {
-  const kashmir = await prisma.destination.findFirst({ where: { slug: "kashmir" }, select: { id: true } });
+  const kashmirId = await kashmirDestinationId();
   const total = HUB_TOPICS.reduce((n, t) => n + faqCount(t), 0);
   return (
     <article>
@@ -58,7 +57,7 @@ export default async function KashmirFaqHub() {
             ))}
           </>
         }
-        side={<QuoteBox destinationId={kashmir?.id} title="Get Kashmir quotes from up to 3 agents" />}
+        side={<QuoteBox destinationId={kashmirId} title="Get Kashmir quotes from up to 3 agents" />}
       />
     </article>
   );

@@ -22,3 +22,15 @@ export const HUB_PATH = "/kashmir-faq";
 export const topicUrl = (slug: string) => `${HUB_PATH}/${slug}`;
 export const topicBySlug = (slug: string) => HUB_TOPICS.find((t) => t.slug === slug);
 export const faqCount = (t: HubTopic) => t.groups.reduce((n, g) => n + g.faqs.length, 0);
+
+// The quote form defaults to Kashmir. A failed lookup (database unreachable
+// during a build) must not break the page: the form then has no default.
+export async function kashmirDestinationId(): Promise<string | undefined> {
+  try {
+    const { prisma } = await import("@/lib/prisma");
+    const d = await prisma.destination.findFirst({ where: { slug: "kashmir" }, select: { id: true } });
+    return d?.id;
+  } catch {
+    return undefined;
+  }
+}
