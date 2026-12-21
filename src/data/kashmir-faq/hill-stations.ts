@@ -261,5 +261,24 @@ export const FAQ_HILL_STATIONS: HubTopic = {
         { q: "Is Doodhpathri a good substitute for Sonamarg?", a: "Yes, when Sonamarg is busy or snowed in: it is closer to Srinagar, quieter and has open meadows and a stream, though no glacier." },
       ],
     },
+    {
+      h: "Getting around inside each hill station",
+      intro: "Your Srinagar cab takes you to each hill station, but local rules decide how you move once you arrive. These answers explain how transport works on the ground, so the day runs without arguments or surprises.",
+      faqs: [
+        { q: "Can my Srinagar cab take me to Aru, Betaab and Chandanwari?", a: "Usually not. Pahalgam's local taxi union runs the sightseeing loop to Aru Valley, Betaab Valley and Chandanwari, so outside cabs park in town and you hire a union vehicle at the fixed counter. Rates are displayed at the stand, and one vehicle covers all three points in about half a day." },
+        { q: "How do I get from Sonamarg market to Zero Point?", a: "By local union taxi from the Sonamarg stand, since outside cabs are generally stopped at the town. The road climbs past Baltal towards Zoji La, and the drive takes roughly an hour each way depending on traffic and road work. Ask the driver whether Zero Point is open that day before you agree on the trip." },
+        { q: "How do people get around inside Gulmarg?", a: "Mostly on foot, by pony or on a sledge in winter. The main meadow, the Gondola base and the hotels sit close together, and your cab can drop you at the Gondola. Pony owners and sledge pullers are registered, so agree the route and the rate before you start and pay at the end." },
+        { q: "Is it worth hiring a local guide in the hill stations?", a: "For a first visit, often yes. A registered guide in Pahalgam or Gulmarg knows which trails are open, keeps pony and sledge deals fair and saves time at busy points. For a simple walk along the river or across the meadow, you do not need one." },
+      ],
+    },
+    {
+      h: "Checks to make the evening before",
+      intro: "Mountain conditions change from one day to the next. A few checks the evening before a hill station day save hours of waiting and wasted driving.",
+      faqs: [
+        { q: "What should I check the night before a Gulmarg day?", a: "Your Gondola booking and slot, the weather forecast for Apharwat, and whether the Tangmarg road needs chains after fresh snow. Your driver or hotel will know the road status by evening." },
+        { q: "What should I check the night before a Sonamarg day?", a: "Whether the Srinagar to Sonamarg road is open, whether Zero Point and the Zoji La stretch are running, and the forecast for rain, which makes the Thajiwas glacier path slippery." },
+        { q: "What should I check the night before a Pahalgam drive?", a: "Traffic advisories on the Anantnag stretch, especially during yatra weeks in summer, and whether union taxis are running to all three valleys the next day." },
+      ],
+    },
   ],
 };

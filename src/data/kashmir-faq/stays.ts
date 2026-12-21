@@ -224,5 +224,13 @@ export const FAQ_STAYS: HubTopic = {
         { q: "Is it worth paying more for a view room in Kashmir?", a: "Often, yes: a lake view in Srinagar, a slope view in Gulmarg or a river view in Pahalgam makes mornings special for little extra cost." },
       ],
     },
+    {
+      h: "Leaving your stay on time",
+      intro: "Check-out day in Kashmir often doubles as a long drive day. These answers help you leave on time without rushing breakfast or losing a bag.",
+      faqs: [
+        { q: "Can I keep my luggage at the hotel after check-out?", a: "Most Kashmir hotels and houseboats will hold bags at the reception or on the boat for a few hours after check-out, which helps on airport days with an evening flight. Ask the evening before so staff can plan." },
+        { q: "How early should I leave a houseboat for the airport?", a: "Allow time for the shikara to the ghat, the drive through Srinagar traffic and the airport's security checks at the entrance. Leaving the boat about three hours before your flight is a safe rule, and the houseboat owner can arrange the shikara at the right time." },
+      ],
+    },
   ],
 };
