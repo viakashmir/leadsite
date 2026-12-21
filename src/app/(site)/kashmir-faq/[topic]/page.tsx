@@ -7,6 +7,7 @@ import { ChipLinks, PageHero, Prose, QuoteBox, Section, TwoColumn } from "@/comp
 import { HUB_PATH, HUB_TOPICS, faqCount, kashmirDestinationId, topicBySlug, topicUrl } from "@/data/kashmir-faq";
 import { webPageSchema } from "@/lib/schema";
 import { ogImages } from "@/lib/og";
+import { fitTitle } from "@/lib/seo-title";
 
 // No timed rebuilds (see AGENTS.md): the copy lives in code and changes on deploy.
 export const revalidate = false;
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: PageProps<"/kashmir-faq/[topi
   const t = topicBySlug(topic);
   if (!t) return {};
   return {
-    title: t.title,
+    title: { absolute: fitTitle(t.title) },
     description: t.description,
     alternates: { canonical: topicUrl(t.slug) },
     openGraph: { title: t.title, description: t.description, url: topicUrl(t.slug), images: ogImages(t.title) },

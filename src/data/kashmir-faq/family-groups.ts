@@ -2,7 +2,7 @@ import type { HubTopic } from "./types";
 
 export const FAQ_FAMILY: HubTopic = {
   slug: "family-senior-and-group-trips",
-  title: "Kashmir Family, Senior Citizen and Group Trip FAQs: Pace, Stays, Cabs and Safety",
+  title: "Kashmir Family and Group Trip FAQs: Kids, Seniors, Stays and Cabs",
   short: "Family, senior and group trips",
   description:
     "Kashmir with children, elderly parents or a group: how to pace the trip, which stays and cabs to choose, Gondola and ponies, food, health and booking.",

@@ -5,6 +5,7 @@ import { PageHero, QuoteBox, Section, TwoColumn } from "@/components/location/bl
 import { HUB_PATH, HUB_TOPICS, faqCount, kashmirDestinationId, topicUrl } from "@/data/kashmir-faq";
 import { webPageSchema } from "@/lib/schema";
 import { ogImages } from "@/lib/og";
+import { fitTitle } from "@/lib/seo-title";
 
 export const revalidate = false;
 
@@ -13,7 +14,7 @@ const description =
   "Kashmir travel questions answered by topic: packages, honeymoon, best time, hotels and houseboats, cabs, Gulmarg and Pahalgam, safety, food, and getting there.";
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: fitTitle(title) },
   description,
   alternates: { canonical: HUB_PATH },
   openGraph: { title, description, url: HUB_PATH, images: ogImages(title) },
