@@ -225,5 +225,14 @@ export const FAQ_FAMILY: HubTopic = {
         { q: "Will teenagers get bored in Kashmir?", a: "Rarely: skiing, ATV rides, rafting, the Gondola and snow give them plenty to do." },
       ],
     },
+    {
+      h: "Making memories as a family",
+      intro: "Families often say the small moments mattered most on a Kashmir trip. These answers suggest how to make room for them.",
+      faqs: [
+        { q: "What moments do families remember most from a Kashmir trip?", a: "Usually the shikara at sunset, the first snowball fight at Kongdori or Apharwat, a pony ride in Aru, a houseboat dinner with the host family and evenings by the Lidder in Pahalgam. None of these needs a long drive, which is why families who plan fewer places and more time come home happiest." },
+        { q: "How can families take good photos in Kashmir?", a: "Shoot early morning and late afternoon, ask your shikara boatman to stop for photos at the lotus beds or Char Chinar, and take a family photo on Gulmarg's meadow or in Betaab Valley." },
+        { q: "Can families arrange a professional photo session in Kashmir?", a: "Yes, photographers work in the gardens, on Dal Lake and in Gulmarg; ask your agent for a recommendation." },
+      ],
+    },
   ],
 };

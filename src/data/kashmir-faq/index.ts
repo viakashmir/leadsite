@@ -13,6 +13,7 @@ import { FAQ_FOOD_CULTURE } from "./food-culture";
 import { FAQ_ADDONS } from "./addons";
 
 export type { HubFaq, HubGroup, HubTopic } from "./types";
+export { HUB_INDEX_FAQS } from "./index-faqs";
 
 // Topics are added as they are written; the hub index, sitemap and llms.txt
 // read this list, so an unwritten topic has no page and no link.

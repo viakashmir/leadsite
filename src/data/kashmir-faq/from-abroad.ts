@@ -313,5 +313,15 @@ export const FAQ_FROM_ABROAD: HubTopic = {
         { q: "Do international visitors need medical certificates for Kashmir?", a: "Not for the valley. The Amarnath Yatra requires a health certificate, and Ladakh trips benefit from medical advice if you have heart or lung conditions." },
       ],
     },
+    {
+      h: "Last questions before you book from abroad",
+      intro: "These final questions come up just before international visitors confirm a Kashmir trip. They are about timing, flexibility and what to keep in reserve.",
+      faqs: [
+        { q: "How much flexibility should international visitors build into a Kashmir trip?", a: "At least one spare day inside Kashmir for weather, and one night between your last Srinagar day and your international flight home. Snow, low visibility or a road closure can move a day, and a buffer stops one delay from cascading into a missed long-haul flight. In summer the risk is smaller, but the buffer still makes the end of the trip relaxed." },
+        { q: "Should international visitors pay for a Kashmir package before arriving in India?", a: "A part payment to confirm hotels is normal; pay the balance close to arrival or on arrival, by card or bank transfer to the company's account, and keep a GST invoice. Avoid paying the full amount far in advance to an agent you cannot verify." },
+        { q: "What should international visitors keep in their hand luggage for Kashmir?", a: "Passport, visa printout, insurance details, a warm layer, medicines, chargers and a power bank, and the agent's and hotel's numbers written down. Domestic flights to Srinagar have strict security on batteries and liquids." },
+        { q: "Is it better to visit Kashmir at the start or end of an India trip?", a: "In the middle, ideally: you arrive rested after a night or two in Delhi, and you leave Kashmir with time to spare before your international flight." },
+      ],
+    },
   ],
 };

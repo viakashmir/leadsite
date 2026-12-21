@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import HubFaqList from "@/components/location/HubFaqList";
 import { PageHero, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
-import { HUB_PATH, HUB_TOPICS, faqCount, kashmirDestinationId, topicUrl } from "@/data/kashmir-faq";
+import { HUB_INDEX_FAQS, HUB_PATH, HUB_TOPICS, faqCount, kashmirDestinationId, topicUrl } from "@/data/kashmir-faq";
 import { webPageSchema } from "@/lib/schema";
 import { ogImages } from "@/lib/og";
 import { fitTitle } from "@/lib/seo-title";
@@ -26,6 +27,13 @@ export default async function KashmirFaqHub() {
   return (
     <article>
       <JsonLd data={webPageSchema({ path: HUB_PATH, name: title, description, type: "CollectionPage" })} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: HUB_INDEX_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }}
+      />
       <PageHero
         crumbs={[{ name: "Kashmir Travel FAQs", href: HUB_PATH }]}
         title={title}
@@ -56,6 +64,9 @@ export default async function KashmirFaqHub() {
                 </Link>
               </Section>
             ))}
+            <Section title="Questions about these FAQs and where to look">
+              <HubFaqList faqs={HUB_INDEX_FAQS} />
+            </Section>
           </>
         }
         side={<QuoteBox destinationId={kashmirId} title="Get Kashmir quotes from up to 3 agents" />}

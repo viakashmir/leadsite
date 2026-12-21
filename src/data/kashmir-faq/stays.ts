@@ -217,5 +217,12 @@ export const FAQ_STAYS: HubTopic = {
         { q: "Should I choose a better hotel or a better houseboat if budget allows only one upgrade?", a: "For most travellers, the houseboat: it is the more distinctive experience. For winter trips, a better hotel with central heating in Gulmarg can matter more." },
       ],
     },
+    {
+      h: "A last tip on stays",
+      intro: "One final tip on choosing where to sleep.",
+      faqs: [
+        { q: "Is it worth paying more for a view room in Kashmir?", a: "Often, yes: a lake view in Srinagar, a slope view in Gulmarg or a river view in Pahalgam makes mornings special for little extra cost." },
+      ],
+    },
   ],
 };

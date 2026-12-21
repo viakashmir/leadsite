@@ -217,5 +217,12 @@ export const FAQ_PACKAGES: HubTopic = {
         { q: "What is the one thing to confirm before paying for a Kashmir package?", a: "That every hotel and houseboat is named, with room type and meal plan, in writing. With names, you can check reviews and hold the agent to the booking; without them, you are buying a promise." },
       ],
     },
+    {
+      h: "Package jargon explained",
+      intro: "Kashmir package quotes use a few terms worth knowing.",
+      faqs: [
+        { q: "What do terms like twin sharing, CP and MAP mean on a Kashmir quote?", a: "Twin sharing means the price is per person with two people in one room. CP means breakfast is included; MAP means breakfast and dinner are included." },
+      ],
+    },
   ],
 };

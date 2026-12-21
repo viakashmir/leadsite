@@ -195,5 +195,12 @@ export const FAQ_ADDONS: HubTopic = {
         { q: "What food is available in Ladakh?", a: "Ladakhi dishes like thukpa, momos and skyu, plus North Indian food in Leh's restaurants and simple meals at camps and homestays." },
       ],
     },
+    {
+      h: "Add-on timing at a glance",
+      intro: "A quick reference for when each add-on works.",
+      faqs: [
+        { q: "Which months suit each Kashmir add-on?", a: "Vaishno Devi works all year, busiest in Navratri and holidays. Ladakh by road works from about June to September, by flight all year. The Amarnath Yatra runs for a few weeks in July and August. Gurez is open from about May to October. Patnitop suits winter for snow and summer for cool forests." },
+      ],
+    },
   ],
 };

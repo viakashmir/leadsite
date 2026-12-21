@@ -323,5 +323,14 @@ export const FAQ_FROM_INDIA: HubTopic = {
         { q: "Is driving my own car to Kashmir cheaper than flying?", a: "For four or more people from Punjab, Haryana or Delhi, driving can be cheaper, though it takes two days each way from Delhi." },
       ],
     },
+    {
+      h: "Final checks before travelling to Kashmir",
+      intro: "A last look at the practical details travellers from Indian cities should confirm a few days before leaving.",
+      faqs: [
+        { q: "What should I confirm a few days before travelling to Kashmir?", a: "Your flight or train times and PNR status, your driver's name and number, the first night's hotel and its check-in time, Gondola bookings if you have them, and whether your phone will work in Kashmir. If you only have a prepaid number from outside J&K, plan for a local SIM or rely on hotel Wi-Fi." },
+        { q: "Should I check the Jammu to Srinagar highway status before driving?", a: "Yes, the day before and on the morning of travel. Rain or snow can close the Ramban stretch for hours; local traffic police and news post updates." },
+        { q: "What if my train to Katra is waitlisted close to the date?", a: "Have a backup: a flight to Srinagar or Jammu, or a different train. Tell your agent so the first night and pickup can move if needed." },
+      ],
+    },
   ],
 };

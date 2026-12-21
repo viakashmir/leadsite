@@ -252,5 +252,14 @@ export const FAQ_HILL_STATIONS: HubTopic = {
         { q: "Is it a mistake to visit all three hill stations in three days?", a: "Usually yes: it means three long drive days in a row. Spread them over five or six days." },
       ],
     },
+    {
+      h: "Quick comparisons travellers ask for",
+      intro: "These short comparisons answer the head-to-head questions people ask when they cannot fit everything in.",
+      faqs: [
+        { q: "If I have one day only, should I choose Gulmarg or Sonamarg?", a: "Gulmarg in winter and spring for snow and the Gondola; Sonamarg from May to October for the glacier, the Sindh river and Zero Point. Gulmarg's drive is shorter, which makes it the safer choice on a tight schedule, and the Gondola gives a high-mountain view that nothing else in Kashmir matches." },
+        { q: "Is Betaab Valley or Aru Valley better if I only have time for one?", a: "Betaab is easier to walk and very green, ideal for families and seniors. Aru is wider and quieter, with pony rides and trails beyond the village. Union taxis cover both easily in half a day." },
+        { q: "Is Doodhpathri a good substitute for Sonamarg?", a: "Yes, when Sonamarg is busy or snowed in: it is closer to Srinagar, quieter and has open meadows and a stream, though no glacier." },
+      ],
+    },
   ],
 };

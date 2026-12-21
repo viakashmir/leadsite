@@ -190,5 +190,12 @@ export const FAQ_HONEYMOON: HubTopic = {
         { q: "What do couples say they would do differently on a Kashmir honeymoon?", a: "Most say they would have planned fewer places and more time: a second houseboat night, two nights in Pahalgam, and a free afternoon to simply enjoy the views." },
       ],
     },
+    {
+      h: "One more thing for couples",
+      intro: "A last practical note for honeymooners.",
+      faqs: [
+        { q: "Should honeymooners tell hotels they are newly married?", a: "Yes. Many hotels and houseboats add small touches for honeymooners, such as flowers, a cake or a room upgrade when available, and mentioning it when booking gives them time to prepare." },
+      ],
+    },
   ],
 };

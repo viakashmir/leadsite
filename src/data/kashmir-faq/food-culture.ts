@@ -232,5 +232,14 @@ export const FAQ_FOOD_CULTURE: HubTopic = {
         { q: "Are photographs allowed inside Kashmiri shrines?", a: "Often not, or only in certain areas. Ask before taking photos and respect signs." },
       ],
     },
+    {
+      h: "Food and culture for a short trip",
+      intro: "On a short trip there is not time for everything. These answers pick the essentials.",
+      faqs: [
+        { q: "What are the three food experiences not to miss on a short Kashmir trip?", a: "A wazwan meal in Srinagar, kahwa on a houseboat deck at sunset, and fresh bread from a neighbourhood kandur at dawn or dusk with noon chai. In winter add harissa for breakfast; in summer, cherries or apricots from a roadside stall." },
+        { q: "What is the one cultural visit not to miss in Srinagar?", a: "A guided walk through the old city: Khanqah-e-Moula, Jamia Masjid and the markets of Zaina Kadal show Srinagar's history and crafts in a few hours." },
+        { q: "Is there time for a craft workshop on a short trip?", a: "Yes, many shops in Srinagar have workshops attached; half an hour watching a carpet loom or papier mache painter is enough to understand the craft." },
+      ],
+    },
   ],
 };
