@@ -37,6 +37,11 @@ export default function Footer() {
                 Travel Blog
               </Link>
             </li>
+            <li>
+              <Link href="/kashmir-faq" className="hover:text-white">
+                Kashmir Travel FAQs
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

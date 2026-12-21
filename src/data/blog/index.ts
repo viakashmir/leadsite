@@ -101,6 +101,7 @@ import { PACKAGE_KEYWORD_ADDITIONS, PACKAGE_KEYWORD_ADDITIONS_2, PACKAGE_KEYWORD
 
 import { KASHMIR_SNOW_PILLAR_ADDITIONS } from "./kashmir-snow-pillar";
 import { KASHMIR_RANK_2_ADDITIONS } from "./kashmir-rank-2";
+import { TDI_FAQ_TOPUPS } from "./tdi-faq-topups";
 import { SUPERSEDED_POSTS } from "./superseded";
 export { SUPERSEDED_POSTS };
 
@@ -208,6 +209,7 @@ const ADDITION_BATCHES: [Record<string, Partial<Pick<BlogPost, "sections" | "faq
   [KASHMIR_RANK_ADDITIONS, "2026-12-11"],
   [KASHMIR_SNOW_PILLAR_ADDITIONS, "2026-12-20"],
   [KASHMIR_RANK_2_ADDITIONS, "2026-12-20"],
+  [TDI_FAQ_TOPUPS, "2026-12-21"],
 ];
 
 function withAdditions(p: BlogPost): BlogPost {

@@ -4,6 +4,7 @@ import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { readContent } from "@/lib/locations";
 import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
+import { HUB_PATH, HUB_TOPICS, faqCount, topicUrl } from "@/data/kashmir-faq";
 
 // llms.txt (llmstxt.org): a plain-markdown map of the site for AI assistants.
 // Lists only READY pages, the same set the sitemap exposes.
@@ -80,6 +81,14 @@ export async function GET() {
     ...destinations.map((d) => `- [${d.name} tourism guide](${u(guideUrl(d.slug))})`),
     ...cities.map((c) => `- [${c.name}, ${c.destination.name} travel guide](${u(guideUrl(c.destination.slug, c.slug))})`),
     "",
+    ...(HUB_TOPICS.length
+      ? [
+          "## Kashmir travel FAQs",
+          `- [Kashmir Travel FAQs](${u(HUB_PATH)}): short answers by topic, each linking to the full guide`,
+          ...HUB_TOPICS.map((t) => `- [${t.title}](${u(topicUrl(t.slug))}): ${faqCount(t)} questions. ${t.description}`),
+          "",
+        ]
+      : []),
     "## Travel blog",
     `- [Travel Blog](${u(BLOG_PATH)}): itineraries, honeymoon and family trip plans, best-time guides`,
     ...allPosts().map((p) => `- [${p.title}](${u(postUrl(p.slug))}): ${p.description}`),

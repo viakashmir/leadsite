@@ -1,0 +1,14 @@
+import type { HubTopic } from "./types";
+import { FAQ_PACKAGES } from "./packages";
+import { FAQ_HONEYMOON } from "./honeymoon";
+
+export type { HubFaq, HubGroup, HubTopic } from "./types";
+
+// Topics are added as they are written; the hub index, sitemap and llms.txt
+// read this list, so an unwritten topic has no page and no link.
+export const HUB_TOPICS: HubTopic[] = [FAQ_PACKAGES, FAQ_HONEYMOON];
+
+export const HUB_PATH = "/kashmir-faq";
+export const topicUrl = (slug: string) => `${HUB_PATH}/${slug}`;
+export const topicBySlug = (slug: string) => HUB_TOPICS.find((t) => t.slug === slug);
+export const faqCount = (t: HubTopic) => t.groups.reduce((n, g) => n + g.faqs.length, 0);

@@ -8,6 +8,7 @@ import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { readContent } from "@/lib/locations";
 import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
+import { HUB_PATH, HUB_TOPICS, topicUrl } from "@/data/kashmir-faq";
 
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
 
@@ -85,6 +86,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
+    ...(HUB_TOPICS.length > 0
+      ? [
+          { url: url(HUB_PATH), changeFrequency: "monthly" as const, priority: 0.6 },
+          ...HUB_TOPICS.map((t) => ({ url: url(topicUrl(t.slug)), changeFrequency: "monthly" as const, priority: 0.5 })),
+        ]
+      : []),
     { url: url("/leads"), changeFrequency: "hourly", priority: 0.6 },
     { url: url("/agents"), changeFrequency: "daily", priority: 0.5 },
     { url: url("/agent/register"), changeFrequency: "monthly", priority: 0.5 },

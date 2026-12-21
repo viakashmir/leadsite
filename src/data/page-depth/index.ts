@@ -17,6 +17,7 @@ import { LAYER_5, LAYER_6 } from "./layer-5";
 import { KASHMIR_GUIDES_DEPTH } from "./kashmir-guides";
 import { KASHMIR_GUIDES_DEPTH_2 } from "./kashmir-guides-2";
 import { KASHMIR_GUIDES_DEPTH_3 } from "./kashmir-guides-3";
+import { FAQ_TOPUPS } from "./faq-topups";
 
 export type Faq = { q: string; a: string };
 export type PageDepthEntry = { sections: BlogSection[]; faqs: Faq[] };
@@ -37,6 +38,7 @@ const LAYERS: Record<string, PageDepthEntry>[] = [
   KASHMIR_GUIDES_DEPTH,
   KASHMIR_GUIDES_DEPTH_2,
   KASHMIR_GUIDES_DEPTH_3,
+  FAQ_TOPUPS,
 ];
 const ALL: Record<string, PageDepthEntry> = {};
 for (const layer of LAYERS) {
