@@ -7,12 +7,13 @@ import { FAQ_CABS } from "./cabs";
 import { FAQ_HILL_STATIONS } from "./hill-stations";
 import { FAQ_SAFETY } from "./safety";
 import { FAQ_FROM_INDIA } from "./from-india";
+import { FAQ_FROM_ABROAD } from "./from-abroad";
 
 export type { HubFaq, HubGroup, HubTopic } from "./types";
 
 // Topics are added as they are written; the hub index, sitemap and llms.txt
 // read this list, so an unwritten topic has no page and no link.
-export const HUB_TOPICS: HubTopic[] = [FAQ_PACKAGES, FAQ_HONEYMOON, FAQ_BEST_TIME, FAQ_STAYS, FAQ_CABS, FAQ_HILL_STATIONS, FAQ_SAFETY, FAQ_FROM_INDIA];
+export const HUB_TOPICS: HubTopic[] = [FAQ_PACKAGES, FAQ_HONEYMOON, FAQ_BEST_TIME, FAQ_STAYS, FAQ_CABS, FAQ_HILL_STATIONS, FAQ_SAFETY, FAQ_FROM_INDIA, FAQ_FROM_ABROAD];
 
 export const HUB_PATH = "/kashmir-faq";
 export const topicUrl = (slug: string) => `${HUB_PATH}/${slug}`;
