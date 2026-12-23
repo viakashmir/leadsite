@@ -168,7 +168,7 @@ export const KASHMIR_UPGRADES_5: Record<string, Upgrade> = {
   },
   "kashmir-trip-from-mumbai-bangalore-and-other-cities": {
     intro:
-      "From most Indian cities, the quickest way to Kashmir is a flight to Srinagar, direct on some routes and with one stop in Delhi on others. Travellers from the south, west and east lose more time getting there, so plan 6 to 7 nights on the ground: Srinagar with a houseboat night, Gulmarg, Pahalgam and a Sonamarg day trip. If you prefer the train, there is still no direct train to Srinagar from anywhere outside the valley: you travel to Katra or Jammu, then take the Vande Bharat to Srinagar. This guide covers the options from Mumbai, Bengaluru, Kolkata, Hyderabad, Chennai, Pune, Ahmedabad and other cities, the best trip length, a 7-day plan, and tips for travellers coming from warmer cities.",
+      "From most Indian cities, the quickest way to Kashmir is a flight to Srinagar, direct on some routes and with one stop in Delhi on others. Travellers from the south, west and east lose more time getting there, so plan 6 to 7 nights on the ground: Srinagar with a houseboat night, Gulmarg, Pahalgam and a Sonamarg day trip. If you prefer the train, there is still no direct train to Srinagar from anywhere outside the valley: you travel to Jammu Tawi or Katra, then take one of the three daily Vande Bharat trains to Srinagar. This guide covers the options from Mumbai, Bengaluru, Kolkata, Hyderabad, Chennai, Pune, Ahmedabad and other cities, the best trip length, a 7-day plan, and tips for travellers coming from warmer cities.",
     sections: [
       {
         h: "Flying to Srinagar from major cities",

@@ -301,14 +301,14 @@ export const KASHMIR_UPGRADES_2: Record<string, Pick<BlogPost, "intro" | "sectio
 
   "kashmir-by-train-from-delhi": {
     intro:
-      "You can now travel from Delhi to Srinagar by train: take a train from Delhi to Shri Mata Vaishno Devi Katra, then a Vande Bharat train from Katra to Srinagar across the Chenab Bridge, the world's highest railway arch bridge. The Katra to Srinagar leg takes about three hours through the Pir Panjal tunnels and the Kashmir valley, and the journey pairs naturally with a Vaishno Devi visit at the start or end of a trip.",
+      "You can now travel from Delhi to Srinagar by train: take a train from Delhi to Jammu Tawi or Shri Mata Vaishno Devi Katra, then a Vande Bharat to Srinagar across the Chenab Bridge, the world's highest railway arch bridge. The Katra to Srinagar leg takes about three hours through the Pir Panjal tunnels and the Kashmir valley, and the journey pairs naturally with a Vaishno Devi visit at the start or end of a trip.",
     sections: [
       {
         h: "How the route works",
         list: [
-          "Delhi to Shri Mata Vaishno Devi Katra by express or Vande Bharat train",
-          "Katra to Srinagar by Vande Bharat on the Udhampur-Srinagar-Baramulla line",
-          "Change trains at Katra; plan time between arrival and departure",
+          "Delhi to Jammu Tawi or Shri Mata Vaishno Devi Katra by express train, or to Katra by Vande Bharat",
+          "Jammu Tawi to Srinagar in under five hours by Vande Bharat, or about 3 hours from Katra",
+          "Change trains at Jammu Tawi or Katra; plan time between arrival and departure",
           "Book both legs on IRCTC as early as possible in peak seasons",
         ],
       },
@@ -386,7 +386,7 @@ export const KASHMIR_UPGRADES_2: Record<string, Pick<BlogPost, "intro" | "sectio
       { q: "Can I see the Chenab Bridge from the train?", a: "Yes. The Katra to Srinagar train crosses the bridge high above the Chenab gorge. Daytime trains give the best views, and the crossing takes only a few minutes." },
       { q: "Which station is best for Pahalgam?", a: "Anantnag, which is closer to Pahalgam than Srinagar. Arrange a cab from the station for the drive up the Lidder valley." },
       { q: "Do trains to Srinagar run in winter?", a: "Yes, they are planned to run through the year and offer an alternative to the highway, but services can be adjusted in severe weather. Check the running status on the day." },
-      { q: "Is there a direct train from Delhi to Srinagar?", a: "Most travellers change at Shri Mata Vaishno Devi Katra: a train from Delhi to Katra, then a Vande Bharat from Katra to Srinagar. Check IRCTC for current through services." },
+      { q: "Is there a direct train from Delhi to Srinagar?", a: "No, as of December 2026. Take a train from Delhi to Jammu Tawi or Katra, then one of the three Vande Bharat trains that run from Jammu Tawi through Katra to Srinagar. Check IRCTC for current services." },
       { q: "How long is the Katra to Srinagar train journey?", a: "About three hours on the Vande Bharat, through tunnels and across the Chenab Bridge." },
       { q: "Is the train better than flying to Kashmir?", a: "Flying is faster. The train is more scenic, avoids the highway, and suits travellers combining Kashmir with Vaishno Devi." },
       { q: "Where is the Chenab Bridge?", a: "On the Katra to Srinagar line in the Reasi district, crossing the Chenab river gorge. It is the world's highest railway arch bridge." },

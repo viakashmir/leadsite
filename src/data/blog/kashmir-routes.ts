@@ -325,7 +325,7 @@ const BASE_ROUTES: BlogPost[] = [
     city: "jammu",
     date: DATE,
     intro:
-      "Jammu to Srinagar by taxi is about 250 km on NH 44 and takes 6 to 8 hours, through Udhampur, the Chenani-Nashri tunnel, Ramban, the Banihal tunnel and down into the Kashmir valley at Qazigund. It is a full day of mountain driving. Since the Vande Bharat started running from Katra to Srinagar in 2025, many travellers take a taxi from Jammu to Katra and the train from there, which is faster and does not close for landslides.",
+      "Jammu to Srinagar by taxi is about 250 km on NH 44 and takes 6 to 8 hours, through Udhampur, the Chenani-Nashri tunnel, Ramban, the Banihal tunnel and down into the Kashmir valley at Qazigund. It is a full day of mountain driving. The Vande Bharat now runs from Jammu Tawi itself to Srinagar in under five hours, so you no longer need a taxi to Katra to catch it, and landslides on the highway do not stop it.",
     sections: [
       {
         h: "The route, section by section",
@@ -346,7 +346,7 @@ const BASE_ROUTES: BlogPost[] = [
       {
         h: "Taxi or train",
         p: [
-          "If you arrive in Jammu by train or flight, compare two options. A direct taxi takes you door to door with your bags, which suits families with elderly parents. The other option is a 1.5 hour taxi to Katra and the Vande Bharat to Srinagar, about 3 hours over the Chenab bridge. The train is faster and more reliable in bad weather, but seats sell out in peak season, so book on IRCTC as soon as your dates are fixed.",
+          "If you arrive in Jammu by train or flight, compare two options. A direct taxi takes you door to door with your bags, which suits families with elderly parents. The other option is the Vande Bharat from Jammu Tawi, under five hours to Srinagar over the Chenab bridge. The train is faster and more reliable in bad weather, but seats sell out in peak season, so book on IRCTC as soon as your dates are fixed.",
         ],
       },
       fareFactors("Jammu to Srinagar"),
@@ -361,7 +361,7 @@ const BASE_ROUTES: BlogPost[] = [
     faqs: [
       { q: "How long does a taxi take from Jammu to Srinagar?", a: "About 6 to 8 hours for 250 km on NH 44, longer if there are landslide delays near Ramban." },
       { q: "Is the Jammu to Srinagar highway open in winter?", a: "Mostly, but it closes after heavy snow at Banihal or landslides. Check the traffic advisory and keep a buffer day." },
-      { q: "Is the train faster than a taxi from Jammu?", a: "Usually yes. Taxi to Katra (about 1.5 hours) plus the Vande Bharat to Srinagar (about 3 hours) is quicker than the full road trip." },
+      { q: "Is the train faster than a taxi from Jammu?", a: "Yes. The Vande Bharat from Jammu Tawi reaches Srinagar in under five hours, against 6 to 8 by road on a clear day." },
       { q: "Can I stop at Patnitop on the way?", a: "Yes. Patnitop is a short detour from the Chenani-Nashri tunnel exit. It adds 1 to 2 hours." },
     ],
   },
@@ -374,12 +374,12 @@ const BASE_ROUTES: BlogPost[] = [
     city: "katra",
     date: DATE,
     intro:
-      "From Katra to Srinagar you have two choices. The Vande Bharat train, running since June 2025, takes about 3 hours through the Pir Panjal tunnels and over the Chenab rail bridge to Srinagar station at Nowgam. A taxi takes 6 to 8 hours on NH 44 via Udhampur, Ramban and Banihal. For most Vaishno Devi plus Kashmir trips the train is faster and more reliable; the taxi suits families with heavy luggage or a sightseeing stop on the way.",
+      "From Katra to Srinagar you have two choices. The Vande Bharat, with three trains each way on most days, takes about 3 hours through the Pir Panjal tunnels and over the Chenab rail bridge to Srinagar station at Nowgam. A taxi takes 6 to 8 hours on NH 44 via Udhampur, Ramban and Banihal. For most Vaishno Devi plus Kashmir trips the train is faster and more reliable; the taxi suits families with heavy luggage or a sightseeing stop on the way.",
     sections: [
       {
         h: "The Vande Bharat from Katra",
         p: [
-          "Trains leave from Shri Mata Vaishno Devi Katra station. The line crosses the Chenab bridge, the world's highest railway arch bridge, and the Anji Khad cable-stayed bridge, then runs through long tunnels under the Pir Panjal to Banihal and down the valley to Srinagar. Book on IRCTC; in peak months and around Navratri seats sell out weeks ahead.",
+          "Trains leave from Shri Mata Vaishno Devi Katra station at 8.05 am, 12.10 pm and 2.50 pm in the December 2026 timetable. They start from Jammu Tawi. The first does not run on Tuesday and the other two do not run on Wednesday, so check IRCTC for your date. The line crosses the Chenab bridge, the world's highest railway arch bridge, and the Anji Khad cable-stayed bridge, then runs through long tunnels under the Pir Panjal to Banihal and down the valley to Srinagar. Book on IRCTC; in peak months and around Navratri seats sell out weeks ahead.",
           "There is airport-style security screening at Katra station, so arrive at least 45 minutes before departure. Srinagar station is in Nowgam on the south side of the city, about 20 to 30 minutes by taxi from Dal Lake.",
         ],
       },

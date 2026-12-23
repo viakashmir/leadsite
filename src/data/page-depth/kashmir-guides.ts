@@ -92,7 +92,7 @@ export const KASHMIR_GUIDES_DEPTH: Record<string, PageDepthEntry> = {
     faqs: [
       { q: "What is the nearest airport to Kashmir's tourist places?", a: "Srinagar International Airport (SXR). It is about 12 to 14 km from Dal Lake and is the starting point for Gulmarg, Pahalgam and Sonamarg." },
       { q: "How long does a non-stop Delhi to Srinagar flight take?", a: "About 1.5 hours non-stop. Delhi has the most daily flights to Srinagar of any city." },
-      { q: "Is there a direct train to Srinagar from Delhi?", a: "Travellers change at Shri Mata Vaishno Devi Katra. Delhi to Katra takes about 8 hours on fast trains, and Katra to Srinagar about 3 hours. Check IRCTC for current trains." },
+      { q: "Is there a direct train to Srinagar from Delhi?", a: "No. Change at Jammu Tawi or Katra. Delhi to Katra takes about 8 hours on fast trains, and Katra to Srinagar about 3 hours. Three Vande Bharat trains run each way between Jammu Tawi and Srinagar. Check IRCTC for current days." },
       { q: "When did the train to Srinagar start?", a: "The rail link from Katra to Srinagar opened in 2025, completing the Udhampur-Srinagar-Baramulla line across the Pir Panjal." },
       { q: "What is the Chenab bridge on the Kashmir railway?", a: "The highest railway arch bridge in the world, carrying the Katra to Srinagar line high above the Chenab river." },
       { q: "How long does the Jammu to Srinagar drive take?", a: "Usually 6 to 8 hours for about 250 to 270 km on NH44, through the Chenani-Nashri and Banihal tunnels." },

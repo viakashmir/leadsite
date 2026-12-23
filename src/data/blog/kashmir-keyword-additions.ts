@@ -176,7 +176,7 @@ export const KASHMIR_KW_BLOG_ADDITIONS: Record<string, Addition> = {
       {
         h: "Train timings in Kashmir: Banihal, Srinagar and Baramulla",
         p: [
-          "Inside the valley, local trains have run for years between Banihal, Qazigund, Anantnag, Srinagar, Budgam and Baramulla. Since June 2025 Vande Bharat trains also run from Katra to Srinagar, stopping at Banihal. Timings and the time table change with each railway timetable and in winter, so check the current train timings on the Indian Railways NTES app or IRCTC before you travel rather than relying on older blog posts.",
+          "Inside the valley, local trains have run for years between Banihal, Qazigund, Anantnag, Srinagar, Budgam and Baramulla. Vande Bharat trains have run from Katra to Srinagar since June 2025 and from Jammu Tawi since May 2026. There are three pairs since 19 December 2026, and two of them stop at Banihal. Timings and the time table change with each railway timetable and in winter, so check the current train timings on the Indian Railways NTES app or IRCTC before you travel rather than relying on older blog posts.",
           "Baramulla to Banihal, Srinagar to Baramulla and Banihal to Srinagar are short trips of one to three hours, useful for reaching Anantnag (for Pahalgam) or Baramulla (for Gulmarg and Uri) without driving on NH44.",
         ],
       },

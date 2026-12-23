@@ -18,6 +18,8 @@ import { KASHMIR_GUIDES_DEPTH } from "./kashmir-guides";
 import { KASHMIR_GUIDES_DEPTH_2 } from "./kashmir-guides-2";
 import { KASHMIR_GUIDES_DEPTH_3 } from "./kashmir-guides-3";
 import { FAQ_TOPUPS } from "./faq-topups";
+import { LAYER_7 } from "./layer-7";
+import { CITY_FAQS_1 } from "./city-faqs-1";
 
 export type Faq = { q: string; a: string };
 export type PageDepthEntry = { sections: BlogSection[]; faqs: Faq[] };
@@ -39,6 +41,8 @@ const LAYERS: Record<string, PageDepthEntry>[] = [
   KASHMIR_GUIDES_DEPTH_2,
   KASHMIR_GUIDES_DEPTH_3,
   FAQ_TOPUPS,
+  CITY_FAQS_1,
+  LAYER_7,
 ];
 const ALL: Record<string, PageDepthEntry> = {};
 for (const layer of LAYERS) {
@@ -61,10 +65,14 @@ export function pageDepth(path: string): PageDepthEntry | undefined {
 
 // The page's own FAQs first, then the written ones it does not already ask.
 export function withDepthFaqs(path: string, faqs: Faq[] | undefined): Faq[] {
-  const base = faqs ?? [];
-  const extra = ALL[path]?.faqs ?? [];
-  const seen = new Set(base.map((f) => f.q.toLowerCase()));
-  return [...base, ...extra.filter((f) => !seen.has(f.q.toLowerCase()))];
+  const seen = new Set<string>();
+  // Also drops a question the page's own list asks twice (city pages did).
+  return [...(faqs ?? []), ...(ALL[path]?.faqs ?? [])].filter((f) => {
+    const k = f.q.toLowerCase();
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
 }
 
 export const PAGE_DEPTH_PATHS = Object.keys(ALL);
