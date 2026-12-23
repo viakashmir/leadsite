@@ -75,4 +75,22 @@ export function withDepthFaqs(path: string, faqs: Faq[] | undefined): Faq[] {
   });
 }
 
+// When a layer went live, for the sitemap: these edits ship in code, so the
+// page's database updatedAt does not move. Add each new layer here.
+const LAYER_DATES: [Record<string, PageDepthEntry>, string][] = [
+  [KASHMIR_GUIDES_DEPTH, "2026-11-25"],
+  [KASHMIR_GUIDES_DEPTH_2, "2026-11-25"],
+  [KASHMIR_GUIDES_DEPTH_3, "2026-11-25"],
+  [FAQ_TOPUPS, "2026-12-21"],
+  [CITY_FAQS_1, "2026-12-23"],
+  [LAYER_7, "2026-12-23"],
+];
+const UPDATED: Record<string, string> = {};
+for (const [layer, day] of LAYER_DATES)
+  for (const path of Object.keys(layer)) if (!UPDATED[path] || UPDATED[path] < day) UPDATED[path] = day;
+
+export function pageDepthUpdated(path: string): Date | undefined {
+  return UPDATED[path] ? new Date(`${UPDATED[path]}T00:00:00+05:30`) : undefined;
+}
+
 export const PAGE_DEPTH_PATHS = Object.keys(ALL);

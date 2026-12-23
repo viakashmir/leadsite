@@ -8,6 +8,7 @@ import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { readContent } from "@/lib/locations";
 import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
+import { pageDepthUpdated } from "@/data/page-depth";
 import { HUB_PATH, HUB_TOPICS, topicUrl } from "@/data/kashmir-faq";
 
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
@@ -242,5 +243,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     }));
 
-  return [...staticRoutes, ...destinationRoutes, ...cityRoutes, ...placeRoutes, ...routeRoutes, ...packageRoutes, ...leadRoutes];
+  // Copy written in code (data/page-depth) counts as a change to the page.
+  return [...staticRoutes, ...destinationRoutes, ...cityRoutes, ...placeRoutes, ...routeRoutes, ...packageRoutes, ...leadRoutes].map((r) => {
+    const written = pageDepthUpdated(r.url.slice(SITE_URL.length));
+    return written && (!r.lastModified || new Date(r.lastModified) < written) ? { ...r, lastModified: written } : r;
+  });
 }
