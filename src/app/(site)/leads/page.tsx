@@ -2,6 +2,7 @@ import JsonLd from "@/components/JsonLd";
 import { Breadcrumbs } from "@/components/location/blocks";
 import { webPageSchema } from "@/lib/schema";
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import LeadCard from "@/components/LeadCard";
@@ -15,7 +16,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   alternates: { canonical: "/leads" },
-  title: "Travel Leads: Browse Verified Traveler Enquiries",
+  title: { absolute: fitTitle("Travel Leads: Browse Verified Traveler Enquiries") },
   description:
     "Browse verified travel leads by destination. Real trip requirements from travelers, updated daily.",
 };

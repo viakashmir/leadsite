@@ -48,7 +48,7 @@ function cutForms(title: string): string[] {
   let sub = colon > 0 ? title.slice(colon + 2) : title;
   const out: string[] = [];
   for (let at = lastCut(sub); at > 0; at = lastCut(sub)) {
-    sub = sub.slice(0, at).trim();
+    sub = sub.slice(0, at).trim().replace(/,$/, "");
     out.push(head ? `${head}: ${tidy(sub)}` : sub);
   }
   if (head) out.push(head);

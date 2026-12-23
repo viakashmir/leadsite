@@ -1,5 +1,6 @@
 import { formatINR } from "@/lib/format";
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: PageProps<"/tour-packages/[sl
   const status = r.target.type === "city" ? r.target.city.contentStatus : r.target.destination.contentStatus;
   const indexable = indexableDurations(r.content, await packageNightsFor(r.target)).some((d) => d.slug === r.duration.slug);
   return {
-    title: t,
+    title: { absolute: fitTitle(t) },
     description,
     alternates: { canonical: path(r.target, r.duration) },
     openGraph: {
