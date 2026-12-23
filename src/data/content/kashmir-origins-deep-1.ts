@@ -17,7 +17,7 @@ const fromOrigins: Record<string, SectionContent> = {
       },
       {
         heading: "Delhi to Kashmir by train: Vande Bharat and the Katra link",
-        body: "Since the rail link through the Pir Panjal and over the Chenab bridge opened, you can travel from Delhi to Srinagar by train with a change at Shri Mata Vaishno Devi Katra. Fast trains, including the Vande Bharat, run from New Delhi to Katra in about 8 hours, and trains from Katra to Srinagar take about 3 hours more through some of the most dramatic railway scenery in India. Overnight trains from Delhi to Jammu Tawi and Katra are another option. Check current trains, days and timings on IRCTC, since services are being added. The train suits travellers who want to add Vaishno Devi or prefer not to fly.",
+        body: "Since the rail link through the Pir Panjal and over the Chenab bridge opened, you can travel from Delhi to Srinagar by train with one change, at Jammu Tawi or Shri Mata Vaishno Devi Katra. Fast trains, including the Vande Bharat, run from New Delhi to Katra in about 8 hours, and trains from Katra to Srinagar take about 3 hours more through some of the most dramatic railway scenery in India. Overnight trains from Delhi to Jammu Tawi and Katra are another option. Check current trains, days and timings on IRCTC, since services are being added. The train suits travellers who want to add Vaishno Devi or prefer not to fly.",
       },
       {
         heading: "Driving from Delhi to Kashmir",

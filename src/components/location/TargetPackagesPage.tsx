@@ -2,6 +2,8 @@ import PageDepth from "@/components/location/PageDepth";
 import { fitTitle } from "@/lib/seo-title";
 import { withDepthFaqs } from "@/data/page-depth";
 import type { Metadata } from "next";
+import PlaceNotice from "@/components/PlaceNotice";
+import { fitDescription, leadSentences, nameList, packageFactLine, travelYear } from "@/lib/search-copy";
 import { postsForPlace, THEME_CATEGORIES } from "@/lib/topicLinks";
 import { TopicArticles } from "@/components/location/TopicArticles";
 import Link from "next/link";
@@ -59,7 +61,6 @@ type Origin = (typeof ORIGIN_CITIES)[number];
 //   /tour-packages/from-{origin}-to-{target} (origin)
 export type PackagesPageVariant = { theme?: Theme; origin?: Origin };
 
-const year = () => new Date().getFullYear();
 
 export function packagesPageTitle(t: Target, v: PackagesPageVariant) {
   const name = targetName(t);
@@ -92,8 +93,20 @@ function sliceContent(c: GuideContent, v: PackagesPageVariant) {
 }
 
 export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): Promise<Metadata> {
-  const base = `${packagesPageTitle(t, v)} ${year()}`;
-  const title = fitTitle([`${base}: Customise & Compare Quotes`, `${base}: Compare Quotes`, base]);
+  const base = `${packagesPageTitle(t, v)} ${travelYear()}`;
+  // Live listings: the lowest price goes in the title only where the page
+  // itself shows it, and never on "from {city}" pages, where the traveller's
+  // own fare to the destination is not part of it.
+  const facts = await scopeStats(t, v.theme?.tag);
+  const line = packageFactLine(facts);
+  const price = line && facts.fromPrice ? formatINR(facts.fromPrice) : null;
+  const title = fitTitle(
+    v.origin
+      ? [`${base}: Route, Plan & Quotes`, `${base}: Route & Quotes`, base]
+      : price
+        ? [`${base} from ${price}: Compare Quotes`, `${base} from ${price}`, base]
+        : [`${base}: Itineraries & Free Quotes`, `${base}: Compare Free Quotes`, `${base}: Free Quotes`, base],
+  );
   const isSlice = Boolean(v.theme || v.origin);
   const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
   const sliceCopy = sliceContent(own, v);
@@ -103,12 +116,34 @@ export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): P
     // Minor departure cities are indexable only with their own copy.
     (!(v.origin && !v.origin.major) && (await getPackagesFor(t, { themeTag: v.theme?.tag, take: MIN_PACKAGES_FOR_SLICE })).length >=
       MIN_PACKAGES_FOR_SLICE);
-  const fallbackDescription = `Plan your ${targetName(t)} trip${
-    v.origin ? ` from ${v.origin.name}` : ""
-  } with verified local travel agents. Share your dates and budget, get up to 3 customised${
-    v.theme ? ` ${v.theme.name.toLowerCase()}` : ""
-  } package quotes and book the one that fits.`;
-  const description = (!isSlice && own.packagesDescription) || fallbackDescription;
+  const name = targetName(t);
+  const stops =
+    t.type === "city"
+      ? t.city.places.filter((p) => p.kind === "PLACE").map((p) => p.name)
+      : t.type === "circuit"
+        ? t.destination.circuitStops.flatMap((x) => (x.city ? [x.city.name] : x.destination ? [x.destination.name] : []))
+        : t.destination.cities.map((c) => c.name);
+  const covering = nameList(stops, 52, 4);
+  const what = `${name} ${v.theme ? `${v.theme.name.toLowerCase()} ` : "tour "}packages`;
+  // What makes this departure city's page different: how people get there.
+  const originLine = v.origin
+    ? (sliceCopy?.intro ?? "")
+        .split(/\n\s*\n/)[0]
+        .split(/(?<=[.!?])\s+(?=[A-Z])/)
+        .find((x) => x.includes(v.origin!.name) && !/ packages from |^Most travellers/.test(x) && x.length <= 118)
+    : undefined;
+  const description = fitDescription([
+    v.origin && (originLine ?? `Plan ${name} from ${v.origin.name}: route, days needed and a sample plan.`),
+    !v.origin &&
+      (line
+        ? `${what}: ${line}${covering && `, covering ${covering}`}.`
+        : `${what}${covering ? ` covering ${covering}` : ""}, planned around your dates.`),
+    line && v.origin && price && `${name} packages from ${price} a person, travel extra.`,
+    own.idealDuration && !line && own.idealDuration.length < 30 && `Ideal trip: ${own.idealDuration}.`,
+    own.bestMonths && own.bestMonths.length < 45 && `Best months: ${own.bestMonths}.`,
+    "Compare up to 3 free quotes from verified local agents.",
+    "Compare up to 3 free quotes.",
+  ]) || leadSentences(own.packagesDescription);
   const path = packagesPagePath(t, v);
   return {
     title: { absolute: title },
@@ -312,6 +347,7 @@ export default async function TargetPackagesPage({
           </div>
         )}
       </PageHero>
+      <PlaceNotice path={pagePath} />
 
       <TwoColumn
         main={

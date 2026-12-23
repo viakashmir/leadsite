@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
+import { formatDate } from "@/lib/format";
+import PlaceNotice from "@/components/PlaceNotice";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -218,6 +220,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           <Byline updated={modified} />
         </div>
       </section>
+      <PlaceNotice path={postUrl(post.slug)} />
 
       <TwoColumn
         main={
@@ -228,6 +231,30 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
               </div>
             )}
             <p className="text-[17px] leading-relaxed text-ink">{intro}</p>
+            {post.keyFacts && (
+              <section aria-labelledby="key-facts" className="mt-5 overflow-hidden rounded-[14px] border border-zinc-200">
+                <h2 id="key-facts" className="bg-zinc-50 px-4 py-2.5 text-sm font-bold text-ink">
+                  Key facts
+                </h2>
+                <table className="w-full text-left text-sm">
+                  <tbody>
+                    {post.keyFacts.map((k) => (
+                      <tr key={k.label} className="border-t border-zinc-200 align-top">
+                        <th scope="row" className="w-2/5 px-4 py-2.5 font-semibold text-ink sm:w-1/3">
+                          {k.label}
+                        </th>
+                        <td className="px-4 py-2.5 leading-relaxed text-ink">{k.value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                {post.checked && (
+                  <p className="border-t border-zinc-200 px-4 py-2 text-xs text-ink-soft">
+                    Facts last checked on <time dateTime={post.checked}>{formatDate(post.checked)}</time>
+                  </p>
+                )}
+              </section>
+            )}
 
             {/* Long guides have 30+ sections: show the first few and fold the
                 rest into a native <details>, so the article starts sooner while
@@ -266,6 +293,19 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             {post.faqs.length > 0 && (
               <Section title={`${placeName} trip FAQs`}>
                 <Faqs faqs={post.faqs} />
+              </Section>
+            )}
+            {post.sources && (
+              <Section title="Sources">
+                <ul className="list-disc space-y-1 pl-5 text-sm leading-relaxed text-ink-soft">
+                  {post.sources.map((s) => (
+                    <li key={s.url}>
+                      <a href={s.url} target="_blank" rel="noopener noreferrer" className="hover:text-brand hover:underline">
+                        {s.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </Section>
             )}
 

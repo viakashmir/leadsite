@@ -145,6 +145,7 @@ export default function EnquiryForm({
         .filter(Boolean)
         .join(" "),
       website: form.get("website") ?? "",
+      sourcePath: window.location.pathname,
     };
 
     try {

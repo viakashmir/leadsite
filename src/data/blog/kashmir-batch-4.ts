@@ -53,33 +53,129 @@ export const KASHMIR_BATCH_4: BlogPost[] = [
   },
   {
     slug: "kashmir-travel-updates",
-    title: "Kashmir Travel Updates, November 2026: What Is Open, Closed and New",
+    title: "Is Kashmir Open for Tourists Now? What Is Open and Closed",
     description:
-      "Kashmir travel updates as of November 2026: reopened tourist spots, Baisaran status, trains, Gondola booking, roads in winter, Tulip Garden dates and advisories.",
+      "Yes, Kashmir is open. Srinagar, Gulmarg, Pahalgam and Sonamarg welcome visitors. See the official closed list, winter road status and train and flight news.",
     category: "Planning",
     destination: "kashmir",
     date: D,
+    updated: "2026-12-23",
+    checked: "2026-12-23",
     intro:
-      "This page collects the changes that matter for a Kashmir trip, checked as of 8 November 2026. The main circuit of Srinagar, Gulmarg, Pahalgam town and Sonamarg is open. In February 2026, 14 tourist spots that had been closed after the April 2025 attack were ordered reopened, including Yusmarg, Doodhpathri, the Tulip Garden and the Thajiwas glacier; Baisaran meadow above Pahalgam was still closed as of April 2026. Trains now run from Katra to Srinagar, Gulmarg Gondola tickets are sold online only, and winter road closures (Mughal Road, Zojila, Razdan) are beginning. Always reconfirm with your agent or hotel a few days before travel.",
+      "Yes, Kashmir is open for tourists. As of 23 December 2026, Srinagar, Gulmarg, Pahalgam town, Betaab Valley, Aru Valley and Sonamarg town are open, and flights are running. Some places are closed by official order: Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top and Tosamaidan are on the list dated 7 July 2026. Doodhpathri and Yusmarg have been shut since 4 September 2026. The roads to Gurez, Ladakh over Zojila and the Mughal Road are closed by snow.",
+    keyFacts: [
+      { label: "Open", value: "Srinagar, Gulmarg, Pahalgam town, Betaab Valley, Aru Valley, Sonamarg town" },
+      { label: "Closed by order", value: "Baisaran, Chandanwari, Tulian Lake, Aharbal, Kausarnag, Bangus, Daksum, Sinthan Top, Margan Top, Tosamaidan" },
+      { label: "Shut since 4 September 2026", value: "Doodhpathri and Yusmarg" },
+      { label: "Closed by snow", value: "Razdan Pass (Gurez), Zojila, Mughal Road, Sadhna Top, Sinthan road" },
+      { label: "Snow rule", value: "Chains or a 4x4 above Tangmarg; chains on every vehicle to Sonamarg, 10 am to 4 pm" },
+      { label: "Next weather", value: "Rain and snow forecast from 25 to 27 December 2026" },
+    ],
+    sources: [
+      { label: "Anantnag district: closed tourist destinations as on 7 July 2026", url: "https://anantnag.nic.in/notice/details-of-closed-tourist-destinations-in-district-anantnag-as-on-07-07-2026/" },
+      { label: "Budgam district: closed tourist destinations", url: "https://budgam.nic.in/details-of-closed-tourist-destinations-as-on-07-07-2026/" },
+      { label: "Kulgam district: closed tourist destinations", url: "https://kulgam.nic.in/closed-tourist-destinations/" },
+      { label: "Only Kashmir: call to reopen Doodhpathri, Yusmarg and Tosamaidan, 4 December 2026", url: "https://onlykashmir.in/35021/hakeem-yaseen-seeks-reopening-of-closed-tourist-destinations/" },
+      { label: "Kashmir Reader: snowfall, roads and trains, 23 December 2026", url: "https://kashmirreader.com/2026/12/23/heavy-snowfall-in-higher-reaches-of-kashmir-roads-trains-affected/" },
+      { label: "Rising Kashmir: Sonamarg travel curbs, 22 December 2026", url: "https://risingkashmir.com/jammu-and-kashmir-news/kashmir/snowfall-prompts-strict-travel-curbs-in-sonamarg-12934534" },
+    ],
     sections: [
-      { h: "Tourist spots: reopened and still closed", list: ["Reopened (ordered February 2026): Yusmarg, Doodhpathri, the Indira Gandhi Memorial Tulip Garden, Thajiwas glacier, Wular Lake and other parks and spots in the valley and Jammu division.", "Pending at the time of that order: Gurez, Bangus and Ramkund, subject to snow clearance and security checks; confirm their current status before planning.", "Baisaran meadow (Pahalgam): still closed as of April 2026; do not plan around it.", "The main circuit: Srinagar, Gulmarg, Pahalgam town, Aru and Betaab valleys, Sonamarg: open, with heavy security."] },
-      { h: "Trains", list: ["Three Vande Bharat pairs now run between Jammu Tawi and Srinagar in under five hours, all stopping at Katra. The third, 26407 and 26408, started regular service on 19 December 2026.", "There is still no direct train from Delhi to Srinagar as of December 2026: travel to Jammu Tawi or Katra, then change.", "Local trains continue on the valley line between Banihal, Srinagar and Baramulla.", "Check timings on NTES or IRCTC; they change with each timetable."] },
-      { h: "Gulmarg Gondola", p: ["Gondola tickets are sold online only, through the J&K Cable Car Corporation's booking portal; on-the-spot sales at the base were stopped in 2025. A limited next-day Tatkal quota is released online. Phase 2 closes in high wind or heavy snow. Book as soon as your dates are fixed, especially for Christmas to New Year and February."] },
-      { h: "Roads this winter", list: ["Sonamarg: reachable in winter through the Z-Morh tunnel (open since January 2025), but closures of a day or two after heavy snow are normal.", "Zojila (Sonamarg to Ladakh): closes for winter after heavy snow, usually in late autumn.", "Mughal Road (Peer Ki Gali): usually closed from about December to April.", "Razdan Pass (Gurez): closes with the first heavy snow, usually November.", "Jammu to Srinagar highway (NH44): open year-round but can close after heavy snow or landslides; keep a buffer day."] },
-      { h: "Seasonal dates to know", list: ["Chillai Kalan, the coldest 40 days: 21 December to the end of January.", "Ski season in Gulmarg: about mid-December to March.", "Tulip Garden: opened 16 March in 2026 and 26 March in 2025; the 2027 date will be announced by the Floriculture Department.", "Amarnath Yatra: usually July to August; dates and registration are announced by the Shrine Board each spring."] },
-      { h: "Travel advisories for foreign visitors", p: ["As of late 2026, the US State Department lists Jammu and Kashmir (except eastern Ladakh and Leh) at Level 4, 'Do Not Travel', and the UK advises against all travel to most of the region. A US review was mentioned publicly in August 2026, but no change had been reported by this update. Foreign visitors should read their government's current advice and check their insurance."] },
-      { h: "Phones and payments", list: ["Prepaid SIMs issued outside J&K still do not work in J&K; postpaid does.", "UPI and cards work widely in Srinagar; carry cash for ponies, shikaras and small shops.", "Mobile data is weak in remote valleys such as Gurez and Daksum."] },
-      {"h": "What changed earlier in 2026", "list": ["February: 14 tourist spots closed after April 2025 ordered reopened, including Yusmarg, Doodhpathri, the Tulip Garden and Thajiwas glacier.", "March: the Tulip Garden opened on 16 March, about ten days earlier than in 2025 because of a warm spring.", "Spring: Mughal Road, Zojila and Razdan Pass reopened in turn after winter.", "Summer: the Amarnath Yatra ran in July and August with heavy security and convoy timings on NH44."]},
-      {"h": "Planning a trip this November and December", "list": ["Expect cold mornings and the first snow in Gulmarg and Sonamarg; pack warm layers and thermals.", "Book Christmas and New Year flights, Gulmarg rooms and Gondola tickets now; those weeks sell out.", "Plan Gurez and the Mughal Road only if your dates are early November and the roads are confirmed open.", "Choose heated hotels or higher-category houseboats with heaters from December.", "Keep a buffer day for flight or highway delays after snowfall."]},
-      { h: "How we keep this page current", p: ["The Tavel Package editorial team updates this page when access rules, transport or seasonal dates change, and records the date at the top. Facts are checked against official announcements and established news reports. If you notice something out of date, tell us through the contact page."] },
+      {
+        h: "Which places in Kashmir are open now?",
+        list: [
+          "Srinagar: open. Dal Lake, shikaras, houseboats, Mughal gardens and the old city all run in winter.",
+          "Gulmarg: open, with fresh snow. The Gondola runs when wind and snow allow. Tickets are sold online only.",
+          "Pahalgam town: open, with Betaab and Aru valleys by local union cab when the side roads are clear.",
+          "Sonamarg town: open through the Z-Morh tunnel, with strict vehicle rules on snow days.",
+          "Kokernag, Verinag and Achabal: these south Kashmir gardens are not on the closed list.",
+          "Tulip Garden: shut for the season. It opened on 16 March in 2026, and the 2027 date is not out yet.",
+        ],
+      },
+      {
+        h: "Which tourist places in Kashmir are closed?",
+        p: [
+          "Districts published one shared list of 30 closed destinations dated 7 July 2026. The Anantnag notice gives an end date of 31 December 2026. That is when the order runs out or is renewed, not a promise that these places open on 1 January 2027.",
+        ],
+        list: [
+          "Anantnag: Baisaran, Chandanwari, Tulian Lake, Daksum, Sinthan Top, Margan Top, Apple Valley at Srigufwara and Chatabal Shangus.",
+          "Kulgam: Aharbal waterfall and Kausarnag lake.",
+          "Budgam: Tosamaidan.",
+          "Kupwara: Bangus Valley.",
+          "Pulwama: Sangerwani and Namblan.",
+          "Srinagar: Burzahom, the Harwan Buddhist site, the Dachigam area and the Mahadev hill routes.",
+          "Baramulla: Baba Reshi, Gogaldara, Ringawali and Baderkote near Tangmarg, Habba Khatoon Point at Kawnar, and several waterfalls and hill spots.",
+        ],
+      },
+      {
+        h: "Are Doodhpathri and Yusmarg open?",
+        p: [
+          "No. Both reopened in February 2026 after ten months shut. Doodhpathri closed again in late July because of rain and landslides, and reopened on 21 August. On 4 September visitors were asked to stay away from the area until further orders during a security operation in the Budgam forests. On 4 December 2026 a former minister was still asking the government to reopen Doodhpathri, Yusmarg and Tosamaidan. We have found no reopening order since. Choose Gulmarg for snow and Pahalgam for meadows instead.",
+        ],
+      },
+      {
+        h: "Is Baisaran open again?",
+        p: [
+          "No. Baisaran, the meadow above Pahalgam, has been closed since the attack of 22 April 2025, and it is on the current official list. Do not pay for a package or a pony ride that promises it. Pahalgam town, the Lidder riverside, Betaab and Aru are all open.",
+        ],
+      },
+      {
+        h: "Which roads are closed by snow?",
+        list: [
+          "Bandipora to Gurez over Razdan Pass: closed.",
+          "Sonamarg to Drass and Leh over Zojila: closed.",
+          "Mughal Road over Peer Ki Gali: closed.",
+          "Anantnag to Kishtwar over Sinthan Top: suspended by an order of 4 December 2026.",
+          "Kupwara to Tangdhar over Sadhna Top: closed.",
+          "Jammu to Srinagar highway: open both ways on 22 December, weather permitting. Police advise against driving it at night.",
+        ],
+      },
+      {
+        h: "What are the vehicle rules for Gulmarg and Sonamarg?",
+        p: [
+          "For Gulmarg, traffic police allow only 4x4s or vehicles with chains above Tangmarg after snow, and hold cars back when the parking is full. For Sonamarg, Ganderbal police made chains compulsory on every vehicle on 21 December 2026 and allow movement only from 10 am to 4 pm until further orders. Cars are checked at Manigam and at Chinner in Kangan. Leave Srinagar early so you reach the check as it opens, and start back by mid-afternoon.",
+        ],
+      },
+      {
+        h: "Are flights and trains running?",
+        list: [
+          "Flights: Srinagar airport worked normally on 22 December. Fog and snow still cancel flights on some days, so keep a buffer day.",
+          "Trains from Jammu Tawi and Katra: three Vande Bharat pairs run to Srinagar. The third, 26407 and 26408, began regular service on 19 December 2026.",
+          "Local trains: on 22 December one Banihal to Baramulla pair was cut short at Budgam because of snow.",
+          "Delhi to Srinagar: there is no direct train. Change at Jammu Tawi or Katra.",
+        ],
+      },
+      {
+        h: "What is coming up in early 2027?",
+        list: [
+          "Chillai Kalan: the coldest 40 days, from 21 December 2026 to about 30 January 2027.",
+          "Snow and ski season: best from January to early March in Gulmarg.",
+          "Ramadan: expected from about 9 February to 9 March 2027.",
+          "Tulip Garden: usually opens in the second half of March. The date is announced shortly before.",
+          "Mughal Road, Razdan Pass and Zojila: reopen in turn during spring, after snow clearance.",
+          "Amarnath Yatra: the Shrine Board announces the 2027 dates and registration in spring.",
+        ],
+      },
+      {
+        h: "What do foreign governments advise?",
+        p: [
+          "As of late 2026, the US State Department lists Jammu and Kashmir, except eastern Ladakh and Leh, at Level 4, 'Do Not Travel', and the UK advises against all travel to most of the region. This can affect your travel insurance. Foreign visitors should read their own government's current page before booking.",
+        ],
+      },
+      {
+        h: "How to check before each day out",
+        p: [
+          "Ask your hotel or driver the evening before, when the traffic police publish the next day's plan. For the highway, call the Traffic Control Unit in Srinagar on 0194-2450022. For any place on the closed list, trust a district notice and not an old video or a seller. We update this page when an order or a road changes, and the date under the key facts shows when it was last checked.",
+        ],
+      },
     ],
     faqs: [
-      { q: "Is Kashmir open for tourists now?", a: "Yes. Srinagar, Gulmarg, Pahalgam town and Sonamarg are open, and many spots closed after April 2025 were reopened in February 2026." },
-      { q: "Is Baisaran open?", a: "It was still closed as of April 2026. Do not plan around it, and check the latest status before travel." },
-      { q: "Is Doodhpathri open?", a: "Yes, it was among the spots reopened in February 2026. In winter, the road can close after heavy snow." },
-      { q: "Is the Gulmarg Gondola open?", a: "It runs in all seasons, weather permitting. Tickets are sold online only through the J&K Cable Car Corporation." },
-      { q: "Is there a train to Srinagar?", a: "Yes, three Vande Bharat trains run each way between Jammu Tawi and Srinagar via Katra. There is no direct train from Delhi yet." },
-      { q: "Which roads close in winter in Kashmir?", a: "Zojila, the Mughal Road and Razdan Pass close in winter. Sonamarg stays reachable via the Z-Morh tunnel except after heavy snow." },
+      { q: "Is Kashmir open for tourists now?", a: "Yes. As of 23 December 2026, Srinagar, Gulmarg, Pahalgam town, Betaab, Aru and Sonamarg town are open. Baisaran and some smaller sites are closed by order." },
+      { q: "Is Baisaran open to visitors right now?", a: "No. It has been closed since April 2025 and is on the official list dated 7 July 2026. No reopening order had been published by 23 December 2026." },
+      { q: "Is Doodhpathri open?", a: "No. It has been shut since 4 September 2026 and was still reported closed on 4 December 2026. Check for a reopening order before you plan it." },
+      { q: "Is the Gulmarg Gondola open?", a: "Yes, it runs through winter when wind and snow allow. Tickets are sold online only by the J&K Cable Car Corporation." },
+      { q: "Which roads close in winter in Kashmir?", a: "Zojila, the Mughal Road, Razdan Pass, Sadhna Top and the Sinthan road close after snow. Sonamarg stays reachable through the Z-Morh tunnel on most days." },
+      { q: "Will closed places in Kashmir reopen on 1 January 2027?", a: "Not necessarily. The Anantnag order runs to 31 December 2026 and can be renewed. Wait for a published reopening notice." },
+      { q: "Is Chandanwari open for tourists?", a: "No. Chandanwari is on the official closed list to 31 December 2026. Betaab and Aru valleys near Pahalgam are open instead." },
     ],
   },
 ];

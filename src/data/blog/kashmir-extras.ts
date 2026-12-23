@@ -232,7 +232,7 @@ export const KASHMIR_EXTRAS: Record<string, Extra> = {
           "Gulmarg: one of the most protected tourist areas. Risks are cold, altitude and icy roads.",
           "Sonamarg: popular day trip with a visible security presence. Risks are weather and road closures in winter.",
           "Pahalgam: town, Betaab and Aru are open with heavy security. Baisaran is closed. Stay on the routes open to visitors.",
-          "Doodhpathri and Yusmarg: reopened in February 2026. Go as day trips and return before dark.",
+          "Doodhpathri and Yusmarg: shut to tourists since 4 September 2026. Wait for a published reopening order.",
           "Gurez and border areas: permits needed. Go only with an operator who arranges permits and knows the area.",
         ],
       },

@@ -99,6 +99,8 @@ import { LADAKH_GAPS_1 } from "./ladakh-gaps-1";
 import { KASHMIR_GAPS_3 } from "./kashmir-gaps-3";
 import { PACKAGE_KEYWORD_ADDITIONS, PACKAGE_KEYWORD_ADDITIONS_2, PACKAGE_KEYWORD_ADDITIONS_3, PACKAGE_KEYWORD_ADDITIONS_4, PACKAGE_KEYWORD_POSTS } from "./package-keywords";
 
+import { KASHMIR_ANSWERS_1 } from "./kashmir-answers-1";
+import { KASHMIR_ANSWERS_2 } from "./kashmir-answers-2";
 import { STAYPATTERN_FAQ_TOPUPS } from "./staypattern-extras";
 import { STAYPATTERN_GAPS_3 } from "./staypattern-gaps-3";
 import { STAYPATTERN_GAPS_1 } from "./staypattern-gaps-1";
@@ -160,6 +162,8 @@ const ALL_POSTS: BlogPost[] = [
   ...withPurewaveExtras([...PUREWAVE_GAPS_1, ...PUREWAVE_GAPS_2], PUREWAVE_EXTRAS_1, PUREWAVE_EXTRAS_2, PUREWAVE_EXTRAS_3, PUREWAVE_EXTRAS_4, PUREWAVE_EXTRAS_5),
   ...KEYWORD_GAPS_1,
   ...withPurewaveExtras(KASHMIR_RANK_POSTS, KASHMIR_RANK_POST_EXTRAS),
+  ...KASHMIR_ANSWERS_1,
+  ...KASHMIR_ANSWERS_2,
   ...STAYPATTERN_GAPS_1,
   ...STAYPATTERN_GAPS_2,
   ...STAYPATTERN_GAPS_3,

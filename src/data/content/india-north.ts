@@ -42,7 +42,7 @@ export const INDIA_NORTH: Record<string, GuideContent> = {
     faqs: [
       { q: "How many days are enough for a Kashmir trip?", a: "Five to seven days covers Srinagar, Gulmarg, Pahalgam and Sonamarg at a comfortable pace. Add two days if you want to include Mata Vaishno Devi at Katra or stay overnight in Gulmarg or Pahalgam." },
       { q: "What is the best time to visit Kashmir?", a: "March to June for spring and the tulip garden, September to November for autumn colours, and December to February if you want snow and skiing in Gulmarg." },
-      { q: "Can I reach Srinagar by train?", a: "Yes. Vande Bharat trains connect Shri Mata Vaishno Devi Katra with Srinagar, and Katra has direct trains from Delhi and other cities, so you can travel by rail end to end with a change at Katra." },
+      { q: "Can I reach Srinagar by train?", a: "Yes. Vande Bharat trains run from Jammu Tawi and Shri Mata Vaishno Devi Katra to Srinagar. Both stations have direct trains from Delhi and other cities, so you can travel by rail end to end with one change." },
       { q: "Is a houseboat stay worth it?", a: "Most travellers spend at least one night on a Dal Lake or Nigeen Lake houseboat for the experience, and stay the rest in hotels. Nigeen is quieter; Dal is closer to the boulevard and markets." },
       { q: "Do I need to hire separate taxis in Pahalgam?", a: "Yes. Sightseeing to Betaab Valley, Aru Valley and Chandanwari is done in Pahalgam's local union taxis. Ask your agent whether these are included in the quote." },
       { q: "Will my mobile work in Kashmir?", a: "Postpaid connections from all major networks work. Prepaid connections from other states do not, so switch to postpaid or buy a local connection with ID." },

@@ -1,10 +1,24 @@
 import { prisma } from "@/lib/prisma";
+import { STATUS_CHECKED_LABEL } from "@/data/place-status";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { readContent } from "@/lib/locations";
 import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
 import { HUB_PATH, HUB_TOPICS, faqCount, topicUrl } from "@/data/kashmir-faq";
+
+const QUICK_ANSWERS: [string, string, string][] = [
+  ["Is Kashmir open for tourists?", "Yes. Srinagar, Gulmarg, Pahalgam town, Betaab Valley, Aru Valley and Sonamarg town are open.", "kashmir-travel-updates"],
+  ["Which places in Kashmir are closed?", "Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top and Tosamaidan are on the official list dated 7 July 2026. Doodhpathri and Yusmarg have been shut since 4 September 2026.", "kashmir-travel-updates"],
+  ["What is the emergency number in Kashmir?", "112. The Tourist Police in Srinagar is on 0194-2477224 and the national tourist helpline is 1363.", "emergency-numbers-kashmir-tourists"],
+  ["Is alcohol allowed in Kashmir?", "Yes. It is legal but sold only in licensed shops and some hotel bars. One person may hold up to 12 bottles of 750 ml of spirits.", "alcohol-in-kashmir-rules"],
+  ["How long are power cuts in Srinagar in winter?", "About half an hour to 3 hours a day under the October 2026 plan. Some rural areas face 6 to 8 hours.", "power-cuts-and-heating-in-kashmir"],
+  ["Can unmarried couples stay together in Kashmir?", "Yes. No law prevents it. Both need original photo ID, and some small properties have their own rules.", "unmarried-couples-in-kashmir"],
+  ["When is Ramadan 2027 in Kashmir?", "About 9 February to 9 March 2027, subject to the moon. Hotels and main sights stay open.", "kashmir-during-ramadan"],
+  ["When is trout season in Kashmir?", "April to September, with a one-day online permit, six fish a day and artificial fly only.", "trout-fishing-in-kashmir"],
+  ["Is there a direct train from Delhi to Srinagar?", "No, as of December 2026. Change at Jammu Tawi or Katra, where three Vande Bharat pairs run to Srinagar.", "kashmir-by-train-from-delhi"],
+  ["How common are tourist scams in Kashmir?", "J&K tourism enforcement received 241 complaints from 1 January to 1 October 2026, against about 15.6 lakh visitors.", "kashmir-tourist-scams"],
+];
 
 // llms.txt (llmstxt.org): a plain-markdown map of the site for AI assistants.
 // Lists only READY pages, the same set the sitemap exposes.
@@ -45,6 +59,11 @@ export async function GET() {
     `- [About ${SITE_NAME}](${u("/about-us")}): what the service does and how agents are checked`,
     `- [Editorial policy](${u("/editorial-policy")}): sources, fact-checking and update process for guides`,
     `- [Contact](${u("/contact-us")})`,
+    "",
+    // Short facts an assistant can quote, each with the page that explains it.
+    "## Quick answers: Kashmir",
+    `Checked on ${STATUS_CHECKED_LABEL}.`,
+    ...QUICK_ANSWERS.map(([q, a, slug]) => `- ${q} ${a} Source: ${u(postUrl(slug))}`),
     "",
     "## Tour packages",
     `- [All tour packages](${u("/tour-packages")})`,

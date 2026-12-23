@@ -21,6 +21,9 @@ export const createLeadSchema = z.object({
   children: z.coerce.number().int().min(0).max(20).default(0),
   budgetBand: z.string().trim().max(100).optional().or(z.literal("")),
   message: z.string().trim().max(1000).optional().or(z.literal("")),
+  // Page the form was sent from, so the lead desk can see which pages earn.
+  // Anything that is not a plain site path is dropped, never an error.
+  sourcePath: z.string().max(200).regex(/^\/[a-z0-9\-/]*$/).optional().catch(undefined),
   // Honeypot: hidden from people, filled in by bots.
   website: z.string().optional(),
 });

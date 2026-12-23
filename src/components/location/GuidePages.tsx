@@ -1,3 +1,5 @@
+import PlaceNotice from "@/components/PlaceNotice";
+import { fitDescription, leadSentences, nameList, travelYear } from "@/lib/search-copy";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
@@ -161,15 +163,106 @@ function pathOf(r: GuideRoute) {
   return guideUrl(d, r.city?.slug);
 }
 
-const SECTION_DESCRIPTIONS: Record<SectionSlug, (where: string) => string> = {
-  "places-to-visit": (w) => `Top places to visit in ${w}, what each is known for and how to fit them into your trip, with customised packages from verified local agents.`,
-  "things-to-do": (w) => `Things to do in ${w}: activities, experiences and day trips, with customised packages from verified local agents.`,
-  "best-time-to-visit": (w) => `Best time to visit ${w}: season-by-season weather, festivals and what each part of the year is good for.`,
-  "how-to-reach": (w) => `How to reach ${w} by air, train and road, with nearest airports, railheads, distances and local transport.`,
-  "local-food": (w) => `Famous food of ${w}: local dishes, street food, sweets and drinks to try, and where to eat them.`,
-  "culture-and-heritage": (w) => `Culture and heritage of ${w}: history, festivals, people, languages, crafts, monuments and customs to respect.`,
-  "travel-guide-tips": (w) => `${w} travel tips: permits, local rules, connectivity and practical advice to know before you go.`,
-};
+// Title and description for search results, from the facts the page holds:
+// how many places it lists, which ones, the best months, the gateway.
+async function guideSearchCopy(r: Exclude<GuideRoute, { kind: "route" }>, own: GuideContent, title: string, where: string) {
+  const y = travelYear();
+  const best = own.bestMonths && own.bestMonths.length < 70 ? `Best months: ${own.bestMonths}.` : null;
+  const ideal = own.idealDuration && own.idealDuration.length < 40 ? `Ideal stay: ${own.idealDuration}.` : null;
+  const gateway = own.gateway && own.gateway.length < 60 ? `Main gateway: ${own.gateway}.` : null;
+
+  if (r.kind === "place") {
+    const c = readContent(r.place.content);
+    const has = (re: RegExp) => Boolean(c.facts?.some((f) => re.test(f.label)));
+    const extras = [
+      has(/^(open|timings?|hours)$/i) && "Timings",
+      has(/^(entry|tickets?)$/i) && "Entry",
+      (has(/how to reach|distance|access|route/i) || c.routes?.length) && "How to Reach",
+      (has(/best (months|season)|^season$/i) || c.months?.length) && "Best Time",
+    ].filter(Boolean) as string[];
+    const at = r.place.name.includes(where) ? r.place.name : `${r.place.name}, ${where}`;
+    const sub = extras.length > 1 ? `${extras.slice(0, -1).join(", ")} & ${extras[extras.length - 1]}` : extras[0];
+    const about = leadSentences(r.place.summary) || leadSentences(c.intro);
+    return {
+      search: sub ? [`${at}: ${sub}`] : [`${at}: Travel Guide ${y}`, at],
+      description: fitDescription([about || `${r.place.name} in ${where}: what to see and how to fit it into your trip.`, "Plan your visit."]),
+    };
+  }
+
+  if (r.kind === "overview") {
+    const spots = r.city ? r.city.places.filter((p) => p.kind === "PLACE").map((p) => p.name) : r.destination.cities.map((c) => c.name);
+    const see = nameList(spots, 70, 4);
+    return {
+      search: [`${title} ${y}: Places, Best Time & Trip Plan`, `${title} ${y}: Places & Best Time`, `${title} ${y}`],
+      description: fitDescription([
+        see ? `${where} travel guide: ${see}, and how to plan them.` : `${where} travel guide: what to see and how to plan it.`,
+        best,
+        ideal,
+        gateway,
+        "Free quotes from local agents.",
+      ]),
+    };
+  }
+
+  const sec = own.sections?.[r.section];
+  const written = leadSentences(sec?.intro);
+  switch (r.section) {
+    case "places-to-visit":
+    case "things-to-do": {
+      const kind = r.section === "places-to-visit" ? "PLACE" : "ACTIVITY";
+      const spots = (r.city || r.destination.cities.length === 0 ? placesOf(r, kind) : await destinationWidePlaces(r.destination.id, kind)).map(
+        (p) => p.name,
+      );
+      const noun = kind === "PLACE" ? "Places to Visit" : "Things to Do";
+      const see = nameList(spots, 80, 5);
+      const more = spots.length > 5 ? `${spots.length} ${noun.toLowerCase()} in ${where}, including ${see}.` : see ? `${noun} in ${where}: ${see}.` : "";
+      return {
+        // The number is the count of places the page really lists.
+        search:
+          spots.length >= 6 ? [`${spots.length} Best ${noun} in ${where} ${y}`] : [`Best ${noun} in ${where} ${y}`, `${noun} in ${where} ${y}`],
+        description: fitDescription([more || written || `${noun.toLowerCase().replace(/^./, (x) => x.toUpperCase())} in ${where}, by season and by town.`,
+          spots.length > 0 && "How to reach each one and how long to keep.", ideal, best]),
+      };
+    }
+    case "best-time-to-visit":
+      return {
+        search: [`${title} ${y}: Month by Month Weather`, `${title} ${y}`].slice(own.months?.length ? 0 : 1),
+        description: fitDescription([
+          own.bestMonths && `The best time to visit ${where} is ${own.bestMonths}.`,
+          own.months?.length ? "Temperature, crowds and what is open, month by month." : `Weather and seasons in ${where}, and what each is good for.`,
+          ideal,
+        ]),
+      };
+    case "how-to-reach":
+      return {
+        search: [`${title}: Flight, Train & Road ${y}`, `${title}: Flight, Train & Road`, title],
+        description: fitDescription([
+          gateway ? `How to reach ${where}: main gateway is ${own.gateway}.` : `How to reach ${where} by air, train and road.`,
+          "Nearest airport, railway station, road distances and local transport.",
+          ideal,
+        ]),
+      };
+    case "travel-guide-tips":
+      return {
+        search: [`${title} ${y}: What to Know Before You Go`, `${title} ${y}`],
+        description: fitDescription([
+          `${where} travel tips:`,
+          leadSentences(own.thingsToKnow?.[0], 110),
+          leadSentences(own.thingsToKnow?.[1], 80),
+          "Plus permits, money and local rules.",
+        ]),
+      };
+    default:
+      return {
+        search: [title],
+        description:
+          (written.length >= 70 && written) ||
+          (r.section === "local-food"
+            ? `Famous food of ${where}: local dishes, street food, sweets and drinks to try.`
+            : `Culture and heritage of ${where}: history, festivals, crafts, monuments and customs to respect.`),
+      };
+  }
+}
 
 export async function guideMetadata(r: GuideRoute): Promise<Metadata> {
   const { title, where } = names(r);
@@ -185,15 +278,9 @@ export async function guideMetadata(r: GuideRoute): Promise<Metadata> {
       robots: (await indexable(r)) ? undefined : { index: false, follow: true },
     };
   }
-  const description =
-    r.kind === "place"
-      ? `${r.place.name} in ${where}: what to see, when to go, how to get there, and tour packages that include it.`
-      : r.kind === "section"
-        ? SECTION_DESCRIPTIONS[r.section](where)
-        : own.guideDescription ||
-          `${title}: places to visit, best time to go, how to reach and travel tips for ${where}, plus customised packages from verified local agents.`;
+  const { search, description } = await guideSearchCopy(r, own, title, where);
   return {
-    title: { absolute: fitTitle(`${title} ${new Date().getFullYear()}`) },
+    title: { absolute: fitTitle(search) },
     description,
     alternates: { canonical: pathOf(r) },
     openGraph: {
@@ -667,6 +754,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
           <ChipLinks links={sectionLinks} scroll />
         </div>
       </PageHero>
+      <PlaceNotice path={pathOf(r)} />
       <TwoColumn
         main={
           <>

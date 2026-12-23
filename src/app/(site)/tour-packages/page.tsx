@@ -1,3 +1,4 @@
+import { travelYear } from "@/lib/search-copy";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
 import DestinationIndex from "@/components/location/DestinationIndex";
@@ -9,7 +10,7 @@ import { tourPackagesUrl } from "@/lib/urls";
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: { absolute: fitTitle(`Tour Packages ${new Date().getFullYear()}: Every State in India & Abroad`) },
+  title: { absolute: fitTitle(`Tour Packages ${travelYear()}: Every State in India & Abroad`) },
   description:
     "Browse holiday packages by state, city and theme across India and abroad. Share your plan once and get up to 3 customised quotes from verified local agents.",
   alternates: { canonical: tourPackagesUrl() },

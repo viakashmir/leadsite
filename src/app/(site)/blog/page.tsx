@@ -1,3 +1,4 @@
+import { travelYear } from "@/lib/search-copy";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -23,7 +24,7 @@ import { ogImages } from "@/lib/og";
 // Pages refresh on deploy and on demand (admin edits, new leads, unlocks).
 export const revalidate = false;
 
-const TITLE = `Tour Package Guides & Itineraries ${new Date().getFullYear()}`;
+const TITLE = `Tour Package Guides & Itineraries ${travelYear()}`;
 const DESCRIPTION =
   "Day-by-day itineraries, honeymoon and family trip plans, and best-time guides for India and abroad, each with free quotes from verified local agents.";
 

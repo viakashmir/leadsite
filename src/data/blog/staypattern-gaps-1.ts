@@ -61,7 +61,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
         h: "What is open and what is closed",
         list: [
           "Gulmarg: open, and at its busiest. The Gondola runs subject to wind and snow, and Phase 2 closes more often than Phase 1.",
-          "Pahalgam: open. Aru, Betaab Valley and Chandanwari depend on road clearance after snow.",
+          "Pahalgam: open. Aru and Betaab Valley depend on road clearance after snow. Chandanwari is closed by order.",
           "Sonamarg: reachable more often since the Z-Morh tunnel opened in January 2025, but check the road on the day.",
           "Gurez, Sinthan Top and the Mughal Road: normally closed or restricted by snow.",
           "Srinagar: Mughal gardens open but bare, and the old city, shrines, museum and markets open as usual.",

@@ -32,6 +32,9 @@ export type BlogPost = {
   date: string; // YYYY-MM-DD first published
   updated?: string; // YYYY-MM-DD of the last full rewrite, when later than date
   intro: string; // answer-first opening paragraph
+  keyFacts?: { label: string; value: string }[]; // short answers shown as a table right after the intro
+  checked?: string; // YYYY-MM-DD the facts were last checked against the sources
+  sources?: { label: string; url: string }[]; // official pages and news reports the facts come from
   sections: BlogSection[];
   faqs: { q: string; a: string }[];
 };

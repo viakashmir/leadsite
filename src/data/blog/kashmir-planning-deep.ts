@@ -63,7 +63,7 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
       {
         h: "What is open in November",
         list: [
-          "Open: all Srinagar sights and gardens, shikara rides, houseboats, Gulmarg and the Gondola, Pahalgam with Betaab and Aru valleys, Doodhpathri and Yusmarg, which reopened to visitors in February 2026.",
+          "Open: all Srinagar sights and gardens, shikara rides, houseboats, Gulmarg and the Gondola, Pahalgam with Betaab and Aru valleys.",
           "Closing or seasonal: some Sonamarg hotels and restaurants shut for winter during the month. The Zojila pass to Ladakh usually stays open into November and then closes for winter, so do not plan a Kashmir and Ladakh road trip this late.",
           "Gurez: the Razdan pass road usually closes for winter by late November, and a permit is needed even when it is open.",
           "Closed to visitors: Baisaran meadow above Pahalgam, since April 2025.",
@@ -163,7 +163,7 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
         h: "The short answer",
         list: [
           "Srinagar, Gulmarg, Sonamarg and Pahalgam town: open, busy with domestic tourists, and heavily guarded.",
-          "Many smaller destinations that closed after April 2025 have reopened, including Doodhpathri, Yusmarg and the Tulip Garden.",
+          "Many smaller destinations that closed after April 2025 have reopened, including Aru Valley, Betaab Valley, Kokernag, Verinag and the Tulip Garden. Doodhpathri and Yusmarg reopened in February 2026 but have been shut again since 4 September.",
           "Some sites remain closed, including Baisaran meadow above Pahalgam. Status changes, so check before you go.",
           "Most visitors face the same practical risks as anywhere in the Himalaya: icy roads, landslides, flight delays and touts.",
           "Several foreign governments, including the US and the UK, advise against travel to parts or all of Jammu and Kashmir. Foreign visitors should read their own government's advice, which can also affect travel insurance.",
@@ -184,9 +184,9 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
         ],
         list: [
           "Open (main circuit): Srinagar and all its gardens, Dal and Nigeen lakes, Gulmarg and the Gondola, Sonamarg and Thajiwas, Pahalgam town, Betaab Valley and Aru Valley.",
-          "Reopened in 2025 and 2026: Doodhpathri, Yusmarg, the Tulip Garden in Srinagar and a number of smaller parks and meadows.",
-          "Seasonal: Gurez (permit needed, road closes in winter), Bangus and other high valleys reopen after snow clearance.",
-          "Closed in late 2026: Baisaran meadow near Pahalgam. Some trek routes also need permission or are restricted.",
+          "Reopened in 2025 and 2026: Aru Valley, Betaab Valley, Kokernag, Verinag, the Tulip Garden in Srinagar and a number of smaller parks and meadows.",
+          "Seasonal: Gurez reopens after snow clearance on Razdan Pass, usually in spring.",
+          "Closed in late 2026: Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top, Tosamaidan, Doodhpathri and Yusmarg. Some trek routes also need permission or are restricted.",
           "Always restricted: areas close to the Line of Control need permits or are off limits, whatever the security situation.",
         ],
       },

@@ -1,4 +1,5 @@
 import { BLOG_POSTS } from "@/data/blog";
+import { travelYear } from "@/lib/search-copy";
 import { META_TITLES } from "@/data/blog/meta-titles";
 import { BLOG_CATEGORIES, type BlogCategory, type BlogPost } from "@/data/blog/types";
 
@@ -7,6 +8,9 @@ export const BLOG_PATH = "/blog";
 // The region the blog leads with: shown first on /blog and listed first in categories.
 export const FEATURED_DESTINATION = { slug: "kashmir", name: "Kashmir" };
 export const postUrl = (slug: string) => `${BLOG_PATH}/${slug}`;
+
+// Pages about one December are about this December; the rest plan ahead.
+const titleYear = (slug: string, now: Date) => (/december|christmas|new-year/.test(slug) ? now.getFullYear() : travelYear(now));
 
 const bySlug = new Map(BLOG_POSTS.map((p) => [p.slug, p]));
 export const getPost = (slug: string) => bySlug.get(slug);
@@ -18,7 +22,7 @@ export const metaTitle = (post: BlogPost) => {
   const now = new Date();
   const year = now.getFullYear();
   return (META_TITLES[post.slug] ?? post.title)
-    .replace("{year}", String(year))
+    .replace("{year}", String(titleYear(post.slug, now)))
     .replace("{nextSeason}", String(now.getMonth() >= 6 ? year + 1 : year));
 };
 

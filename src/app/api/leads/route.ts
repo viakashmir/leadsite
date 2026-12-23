@@ -99,7 +99,9 @@ export async function POST(req: NextRequest) {
         create: {
           type: "CREATED",
           actor: "System",
-          detail: sourcePackage ? "Enquiry submitted from a package page" : `Enquiry submitted for ${destination.name}`,
+          detail: `${sourcePackage ? "Enquiry submitted from a package page" : `Enquiry submitted for ${destination.name}`}${
+            data.sourcePath ? ` (page: ${data.sourcePath})` : ""
+          }`,
         },
       },
     },

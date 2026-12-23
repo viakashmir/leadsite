@@ -1,4 +1,5 @@
 import type { GUIDE_SECTIONS } from "@/data/locations";
+import { correctContent } from "@/data/content-corrections";
 import { cache } from "react";
 import { prisma } from "@/lib/prisma";
 import { ZONES, type Zone } from "@/data/locations";
@@ -314,7 +315,7 @@ export type GuideContent = {
 
 export function readContent(value: Prisma.JsonValue | null | undefined): GuideContent {
   return value && typeof value === "object" && !Array.isArray(value)
-    ? (value as GuideContent)
+    ? (correctContent(value) as GuideContent)
     : {};
 }
 

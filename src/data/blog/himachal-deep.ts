@@ -8,7 +8,7 @@ import type { BlogPost } from "./types";
 export const HIMACHAL_DEEP: BlogPost[] = [
   {
     slug: "rohtang-pass-permit-guide",
-    title: "Rohtang Pass Permit 2026: How to Apply Online, Fees, Timings and Rules",
+    title: "Rohtang Pass Permit: How to Apply Online, Fees, Timings and Rules",
     description: "How to get a Rohtang Pass permit online: the official portal, fee for cars and buses, booking window, documents, closure days and what to do if permits are sold out.",
     category: "Planning",
     destination: "himachal",

@@ -1,3 +1,4 @@
+import { fitDescription } from "@/lib/search-copy";
 import { formatINR } from "@/lib/format";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
@@ -44,7 +45,14 @@ export async function generateMetadata({ params }: PageProps<"/tour-packages/[sl
   const r = await resolve(slug, duration);
   if (!r) return {};
   const t = `${title(r.target, r.duration)} (${r.duration.label})`;
-  const description = `Plan a ${r.duration.nights} nights ${r.duration.days} days ${targetName(r.target)} trip: how to split the days, what a ${r.duration.label} package includes, and up to 3 quotes from verified local agents.`;
+  const live = await durationStats(r.target, r.duration.nights);
+  const where = targetName(r.target);
+  const description = fitDescription([
+    `${where} ${r.duration.nights} nights ${r.duration.days} days package: day-by-day plan, stays and what is included.`,
+    live.fromPrice ? `From ${formatINR(live.fromPrice)} per person.` : null,
+    "Compare up to 3 free quotes from verified local agents.",
+    "Compare up to 3 free quotes.",
+  ]);
   const status = r.target.type === "city" ? r.target.city.contentStatus : r.target.destination.contentStatus;
   const indexable = indexableDurations(r.content, await packageNightsFor(r.target)).some((d) => d.slug === r.duration.slug);
   return {

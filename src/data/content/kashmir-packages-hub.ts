@@ -88,8 +88,8 @@ export const KASHMIR_PACKAGES_DESTINATION: Record<string, Partial<GuideContent>>
           ],
         },
         {
-          heading: "Places open and closed in 2026",
-          body: "Srinagar, Gulmarg, Sonamarg, Pahalgam town, Betaab Valley and Aru Valley are open. Doodhpathri, Yusmarg and the Tulip Garden reopened in February 2026. Baisaran meadow above Pahalgam has been closed to visitors since April 2025 and is not part of any package listed here. Agents confirm the status of each place a few days before your trip.",
+          heading: "Places open and closed now",
+          body: "Srinagar, Gulmarg, Sonamarg, Pahalgam town, Betaab Valley and Aru Valley are open. Doodhpathri and Yusmarg reopened in February 2026 but have been shut again since 4 September 2026. Chandanwari, Aharbal, Bangus and Sinthan Top are on the official closed list, and Baisaran meadow above Pahalgam has been closed since April 2025. The Tulip Garden opens only in spring. Agents confirm the status of each place a few days before your trip.",
         },
         {
           heading: "How to compare Kashmir package quotes",
@@ -143,7 +143,7 @@ export const KASHMIR_PACKAGES_DESTINATION: Record<string, Partial<GuideContent>>
             "Day trip to Sonamarg and Thajiwas glacier.",
             "Drive to Gulmarg. Gondola Phase 1 and 2. Overnight in Gulmarg.",
             "Morning in Gulmarg, then drive to Pahalgam. Overnight in Pahalgam.",
-            "Pahalgam: Aru Valley, Betaab Valley and Chandanwari (when open) by union taxi. Overnight in Pahalgam.",
+            "Pahalgam: Aru Valley and Betaab Valley by union taxi (Chandanwari is closed to tourists for now). Overnight in Pahalgam.",
             "Return to Srinagar via Pampore and the Awantipora ruins, and fly out.",
           ],
         },

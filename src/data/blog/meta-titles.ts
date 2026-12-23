@@ -17,7 +17,7 @@ const TRIP_FROM_TITLES: Record<string, string> = Object.fromEntries(
 
 export const META_TITLES: Record<string, string> = {
   // Kashmir, competitor gap guides 2026-12-23
-  "kashmir-travel-updates": "Kashmir Travel Updates: Open Places, Roads & Trains",
+  "kashmir-travel-updates": "Is Kashmir Open for Tourists Now? Open & Closed Places",
   "chillai-kalan-kashmir": "Chillai Kalan in Kashmir: Dates, Snow & What Stays Open",
   "snow-chain-cars-in-kashmir": "Snow Chain Car for Gulmarg: Rules, 4x4 & Taxi Tips",
   "jammu-srinagar-highway-guide": "Jammu Srinagar Highway Status: How to Check NH-44 Today",
@@ -253,4 +253,13 @@ export const META_TITLES: Record<string, string> = {
   "andaman-food-guide": "Andaman Food Guide: Seafood, Fish Curry & Local Dishes",
   "thailand-diving-snorkelling-guide": "Diving & Snorkelling in Thailand: Similan & Koh Tao",
   "chiang-rai-golden-triangle-guide": "Chiang Rai & Golden Triangle: White Temple & Black House",
+  "power-cuts-and-heating-in-kashmir": "Power Cuts in Kashmir: Hours, Heating & Hotel Checklist",
+  "alcohol-in-kashmir-rules": "Alcohol in Kashmir: Is It Legal? Limits, Hotels & Flights",
+  "emergency-numbers-kashmir-tourists": "Kashmir Emergency Numbers: Tourist Police, 112 & Hospitals",
+  "kashmir-tourist-scams": "Kashmir Tourist Scams: 6 to Avoid & 7 Agent Checks",
+  "kashmir-during-ramadan": "Kashmir in Ramadan {year}: Dates, Food & What Stays Open",
+  "trout-fishing-in-kashmir": "Trout Fishing in Kashmir {year}: Permit, Season & Rivers",
+  "kashmir-customs-dress-language": "What to Wear in Kashmir: Dress, Customs & Language Guide",
+  "unmarried-couples-in-kashmir": "Unmarried Couples in Kashmir: Hotel Rules & ID Needed",
+  "ancient-temples-in-kashmir": "Ancient Temples in Kashmir: Martand, Awantipora & Naranag",
 };

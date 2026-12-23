@@ -101,7 +101,7 @@ export const KASHMIR_KW_BLOG_ADDITIONS: Record<string, Addition> = {
       { q: "What is the best time and month for snowfall in Kashmir?", a: "Late December to February. January is the coldest and snowiest month; February often has the best snow cover in Gulmarg." },
       { q: "When does snowfall start in Jammu and Kashmir, and is there snow in Jammu?", a: "Snowfall usually starts in the Kashmir hills in November. Jammu city has no snow; Patnitop near Jammu gets snow from December to February." },
       { q: "What is the snow time and season in Gulmarg?", a: "Snow usually lies in Gulmarg from December to March, with first falls in November and patches at Apharwat into June." },
-      { q: "Where are the best snow places in Kashmir?", a: "Gulmarg, Sonamarg, Pahalgam, Doodhpathri when its road is open, and Patnitop in the Jammu region." },
+      { q: "Where are the best snow places in Kashmir?", a: "Gulmarg, Sonamarg and Pahalgam, plus Patnitop in the Jammu region." },
     ],
   },
   "srinagar-houseboat-guide": {
@@ -225,7 +225,7 @@ export const KASHMIR_KW_BLOG_ADDITIONS: Record<string, Addition> = {
   },
   "is-kashmir-safe-to-visit": {
     faqs: [
-      { q: "What is the state of Kashmir tourism and safety in 2026?", a: "The main tourist circuit of Srinagar, Gulmarg, Sonamarg and Pahalgam town is open and busy with domestic tourists, with heavy security. Some smaller spots, such as Baisaran, remain closed; check the current list with your agent before you travel." },
+      { q: "What is the state of Kashmir tourism and safety now?", a: "The main tourist circuit of Srinagar, Gulmarg, Sonamarg and Pahalgam town is open and busy with domestic tourists, with heavy security. Some smaller spots, such as Baisaran, remain closed; check the current list with your agent before you travel." },
     ],
   },
   "offbeat-kashmir-doodhpathri-yusmarg-daksum": {
