@@ -26,7 +26,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       "Chillai Kalan is the coldest 40 days of the Kashmir winter. It begins on 21 December every year and ends around 30 January. Nights in Srinagar usually fall below zero, taps and the edges of Dal Lake can freeze, and this is when snow is most likely to settle in the valley and not only in Gulmarg. It is a good time to visit if you want snow and quiet streets, and a poor time if you need fixed flight timings or warm evenings outdoors.",
     sections: [
       {
-        h: "Chillai Kalan dates and the three phases of winter",
+        h: "Chillai Kalan start and end dates, and the three phases",
         p: [
           "Kashmir divides its hard winter into three parts, 70 days in all. The names are Persian: chilla means a period of forty, kalan means big, khurd means small and bachha means child. Newspapers differ by a day on when each phase ends, because the count is traditional and not set by the weather office.",
         ],
@@ -132,7 +132,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       "A chained car in Kashmir is a normal taxi with anti-skid chains fitted on its driving wheels so it can grip snow and ice. You need one mainly for the last 13 km from Tangmarg to Gulmarg. When it snows, the Sub-Divisional Magistrate of Gulmarg orders chains for all vehicles on that road, and police at Tangmarg turn back cars without them. Orders of this kind were issued on 30 December 2025 and 16 January 2026. Srinagar city and the road up to Tangmarg rarely need chains except during heavy snowfall.",
     sections: [
       {
-        h: "When are snow chains compulsory for Gulmarg?",
+        h: "When are anti-skid snow chains compulsory for Gulmarg?",
         p: [
           "There is no fixed date. The order comes when snow is forecast or the road is icy, and it stays in force until conditions improve. On a clear week in January you may drive up without chains, and after one night of snow the same road can be chains-only by morning.",
           "The rules have changed from year to year. The December 2023 order allowed only 4x4 vehicles and cars with chains, and limited the road to light vehicles with up to 10 seats. The December 2025 order also stopped heavy vehicles. If you are travelling in a tempo traveller, plan for the chance that it will have to wait at Tangmarg while your group goes up in smaller cars.",
@@ -300,7 +300,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       },
     ],
     faqs: [
-      { q: "Is the Jammu Srinagar highway open today?", a: "Check the plan with today's date on the J&K Traffic Police pages on X or Facebook, or call 103. On 23 December 2026 the plan allowed cars from both sides, subject to fair weather. This page cannot show live status." },
+      { q: "Is the Jammu Srinagar national highway open or closed today?", a: "Check the plan with today's date on the J&K Traffic Police pages on X or Facebook, or call 103. On 23 December 2026 the plan allowed cars from both sides, subject to fair weather. This page cannot show live status." },
       { q: "What is the helpline number for NH-44 status?", a: "The J&K traffic police helpline is 103. For any emergency on the road, dial 112." },
       { q: "Is NH-44 open at night?", a: "It may be open, but traffic police advise against night travel between Ramban and Banihal because of falling stones, landslides and construction. Plan to cross that part in daylight." },
       { q: "Which is the most dangerous part of the Jammu Srinagar highway?", a: "Ramban to Banihal, about 35 km. The slopes above the road are loose, and rain sends stones and mud down." },
@@ -363,7 +363,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
         ],
       },
       {
-        h: "Getting from Srinagar station to your hotel",
+        h: "Srinagar railway station to Dal Lake and your hotel",
         list: [
           "Dal Lake and the Boulevard: about 12 to 15 km, 30 minutes, up to 45 in evening traffic.",
           "Lal Chowk and Rajbagh: about 10 km, 20 to 25 minutes.",

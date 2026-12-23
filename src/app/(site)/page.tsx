@@ -117,7 +117,7 @@ const STORIES: { slug: string; kicker: string; title: string; body: string }[] =
 ];
 
 export const metadata: Metadata = {
-  title: { absolute: `${SITE_NAME}: Holiday Packages for India and Abroad, Planned Around You` },
+  title: { absolute: `${SITE_NAME}: Holiday Packages for India and Abroad` },
   description:
     "Handcrafted holiday packages for Kashmir, Ladakh, Kerala, Goa, the Maldives, Dubai and more. Every itinerary tailored day by day; talk to a trip expert on call or WhatsApp.",
   alternates: { canonical: "/" },

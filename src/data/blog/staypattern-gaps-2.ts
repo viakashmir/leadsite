@@ -131,7 +131,7 @@ export const STAYPATTERN_GAPS_2: BlogPost[] = [
       "Amritsar, Vaishno Devi and Kashmir fit into one trip of nine days: one night in Amritsar, two in Katra and five in the valley. Travel north in that order and fly home from Srinagar, so you never repeat a road. Amritsar to Katra or Jammu takes about 5 to 6 hours by train, and Katra to Srinagar about 3 hours by Vande Bharat. Do the yatra before Kashmir, because the climb is the hardest day and the valley is the place to rest after it.",
     sections: [
       {
-        h: "9 day Amritsar, Vaishno Devi and Kashmir itinerary",
+        h: "9 day Golden Temple, Vaishno Devi and Kashmir tour itinerary",
         days: [
           "Arrive in Amritsar. Golden Temple in the evening, when the palki ceremony takes place. Night in Amritsar.",
           "Jallianwala Bagh in the morning, then train or cab to Katra. Collect the yatra card and sleep early.",
