@@ -2,6 +2,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { Faqs, PageHero, QuoteBox, Section, TwoColumn, type Crumb } from "@/components/location/blocks";
 import { webPageSchema } from "@/lib/schema";
+import { fitDescription } from "@/lib/search-copy";
 import { fromToUrl, guideUrl, tourPackagesUrl } from "@/lib/urls";
 import { routesTo, type getRoute } from "@/data/routes";
 
@@ -14,12 +15,29 @@ export function routeTitle(r: Route) {
   return `${r.origin.name} to ${r.target.name}`;
 }
 
+// Search data (Dec 2026): people asking for the distance get it from Google
+// and do not click; people asking for the train or the way to go do. So the
+// title leads with the ways to travel and still carries the distance word.
+export function routeSearchTitle(r: Route) {
+  const t = `${routeTitle(r).replace(" (Vaishno Devi)", "")} by Train, Bus & Flight`;
+  return [`${t}: Distance & Best Way`, `${t}: Distance & Time`, `${t}: Distance`].find((x) => x.length <= 60) ?? t;
+}
+
 export function routeDescription(r: Route) {
-  return `${routeTitle(r)} distance is about ${r.dist.km.toLocaleString("en-IN")} km by road. Compare flight, train, bus and road options, the nearest airport and railhead, and the best way to travel.`;
+  const km = r.dist.km.toLocaleString("en-IN");
+  return fitDescription([
+    `${routeTitle(r)}: ${km} km, about ${r.dist.hours} hours of driving.`,
+    r.notes || r.dist.km <= 900
+      ? `Best way: ${bestWay(r).replace(/^By/, "by").split(/(?<=\.) /)[0]}`
+      : `Best way: fly to ${r.target.hub}, then go by road.`,
+    r.notes && r.target.city !== "katra" && r.origin.slug !== "jammu" && "By train, change at Katra or Jammu Tawi.",
+    "Compare train, bus and flight.",
+  ]);
 }
 
 // The quickest sensible way in, from road distance alone.
 function bestWay(r: Route) {
+  if (r.notes) return r.notes.best;
   const km = r.dist.km;
   if (km <= 450) return `By road: a cab or an overnight bus is the simplest option for about ${km} km.`;
   if (km <= 900)
@@ -45,7 +63,7 @@ export default function RoutePage({
   hasOriginPackages: boolean;
 }) {
   const title = routeTitle(r);
-  const { origin, target, dist } = r;
+  const { origin, target, dist, notes } = r;
   const km = dist.km.toLocaleString("en-IN");
   const busHub = target.busFrom ? target.busFrom.includes(origin.slug) : BUS_HUBS.has(origin.slug);
 
@@ -55,7 +73,7 @@ export default function RoutePage({
     { q: `What is the best way to go from ${origin.name} to ${target.name}?`, a: bestWay(r) },
     {
       q: `Is there a direct bus from ${origin.name} to ${target.name}?`,
-      a: busHub
+      a: notes ? notes.bus : busHub
         ? (target.bus ?? `Check HRTC and private operators for current services from ${origin.name}.`)
         : target.busFrom
           ? `Direct buses from ${origin.name} are limited; most travellers take a train or flight instead.`
@@ -89,7 +107,7 @@ export default function RoutePage({
             ["Road distance", `${km} km`],
             ["Driving time", `~${dist.hours} hrs non-stop`],
             ["Fly into", target.hub],
-            ["Best way", dist.km <= 450 ? "Road" : dist.km <= 900 ? "Bus or train" : "Flight"],
+            ["Best way", notes ? notes.bestLabel : dist.km <= 450 ? "Road" : dist.km <= 900 ? "Bus or train" : "Flight"],
           ].map(([k, v]) => (
             <div key={k} className="bg-white px-3 py-2.5">
               <dt className="text-xs font-semibold text-ink-soft">{k}</dt>
@@ -104,21 +122,22 @@ export default function RoutePage({
             <Section title={`${title} distance`}>
               <p className="leading-relaxed text-ink">
                 The road distance from {origin.name} to {target.name} is about {km} km, roughly {dist.hours} hours of
-                non-stop driving (OpenStreetMap route from central {origin.name}). {bestWay(r)}
+                non-stop driving (OpenStreetMap route from central {origin.name}). Best way: {bestWay(r).replace(/^By/, "by")}
               </p>
               {target.season && <p className="mt-2 leading-relaxed text-ink-soft">{target.season}</p>}
             </Section>
             <Section title={`${title} by flight`}>
               <p className="leading-relaxed text-ink">
-                {origin.slug === "delhi" || origin.slug === "chandigarh"
+                {notes ? notes.air : origin.slug === "delhi" || origin.slug === "chandigarh"
                   ? target.air
                   : `Fly from ${r.originInfo.airport} to ${target.hub}, direct or with one stop depending on the day. ${target.air}`}
               </p>
             </Section>
             <Section title={`${title} by train`}>
               <p className="leading-relaxed text-ink">
-                {target.rail} Trains from {origin.name} to the railhead may be direct or need a change, often at Delhi;
-                check IRCTC for current trains.
+                {notes
+                  ? `${notes.rail} Check IRCTC for current trains and days.`
+                  : `${target.rail} Trains from ${origin.name} to the railhead may be direct or need a change, often at Delhi; check IRCTC for current trains.`}
               </p>
             </Section>
             <Section title={`${title} by road`}>
@@ -128,7 +147,7 @@ export default function RoutePage({
             </Section>
             <Section title={`${title} by bus`}>
               <p className="leading-relaxed text-ink">
-                {busHub
+                {notes ? notes.bus : busHub
                   ? target.bus
                   : target.busFrom
                     ? `Direct buses from ${origin.name} are limited; a train or flight is usually easier. ${target.bus ?? ""}`
@@ -157,8 +176,8 @@ export default function RoutePage({
                 Plan the whole trip, not just the journey:{" "}
                 {hasOriginPackages && (
                   <>
-                    <Link href={fromToUrl(origin.slug, target.city)} className="font-semibold text-brand hover:underline">
-                      {target.name} packages from {origin.name}
+                    <Link href={fromToUrl(origin.slug, notes ? "kashmir" : target.city)} className="font-semibold text-brand hover:underline">
+                      {notes ? "Kashmir" : target.name} packages from {origin.name}
                     </Link>
                     ,{" "}
                   </>

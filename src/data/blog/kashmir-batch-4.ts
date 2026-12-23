@@ -22,8 +22,7 @@ export const KASHMIR_BATCH_4: BlogPost[] = [
   {
     slug: "kashmir-for-international-travellers",
     title: "Kashmir for International Travellers: Visa, Advisories, Flights, Form C and Tips",
-    description:
-      "Visiting Kashmir from abroad: Indian visa, government travel advisories, flights via Delhi, Form C hotel registration, money, SIM cards, dress and etiquette.",
+    description: "Yes, with a normal Indian visa and no special permit for the main towns. See the travel advisories, Form C, SIM cards, flights and where you cannot go.",
     category: "Planning",
     destination: "kashmir",
     date: D,

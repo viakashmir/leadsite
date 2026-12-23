@@ -56,8 +56,7 @@ export const KASHMIR_BATCH_3: BlogPost[] = [
   {
     slug: "shankaracharya-temple-srinagar-guide",
     title: "Shankaracharya Temple Srinagar: Steps, Timings, Rules, History and Views",
-    description:
-      "Shankaracharya Temple guide: the 243 steps, how to reach the hilltop, timings, phone and camera rules, history, the view over Dal Lake and tips for visiting.",
+    description: "Climb 243 steps for the widest view over Dal Lake. See the timings, the phone and camera rules, how to reach the top, and tips for older visitors.",
     category: "Pilgrimage",
     destination: "kashmir",
     city: "srinagar",

@@ -125,7 +125,7 @@ export const KASHMIR_DEPTH_2_ADDITIONS: Record<string, Addition> = {
         h: "River rafting and outdoor activities in June",
         p: [
           "Snowmelt keeps the rivers full in June, which makes it a strong month for rafting. The Lidder near Pahalgam, with stretches starting around Yanner, and the Sindh at Sonamarg both run commercial rafting with local operators. Choose a registered operator, wear the helmet and life jacket provided and avoid rafting right after heavy rain.",
-          "Other June favourites include pony rides to Baisaran, Aru and Thajiwas, short hikes to Lidderwat from Aru, trout fishing with a permit from the Fisheries Department, golf at Gulmarg and Pahalgam, and long shikara rides on Dal and Nigeen in the evening.",
+          "Other June favourites include pony rides at Aru and Thajiwas, short hikes to Lidderwat from Aru, trout fishing with a permit from the Fisheries Department, golf at Gulmarg and Pahalgam, and long shikara rides on Dal and Nigeen in the evening.",
         ],
       },
       {
@@ -248,7 +248,7 @@ export const KASHMIR_DEPTH_2_ADDITIONS: Record<string, Addition> = {
         h: "Pahalgam's valleys in May",
         p: [
           "May is when Pahalgam's three side valleys are at their freshest. Betaab Valley, about 15 km from town, has river meadows and pine forest; Aru, about 12 km away, is a wide meadow and the trailhead for Lidderwat and Kolahoi; and Chandanwari, about 16 km away, often still has a snow bridge in May. They are visited by local union taxis from the Pahalgam stand, not by outside cabs.",
-          "Baisaran, the meadow above Pahalgam, is reached on foot or by pony. Check the current access status locally, since access to some points can change at short notice.",
+          "Baisaran, the meadow above Pahalgam, is closed to visitors. Plan Betaab and Aru valleys instead.",
         ],
       },
       {

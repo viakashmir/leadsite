@@ -10,7 +10,7 @@ const BASE: BlogPost[] = [
   {
     slug: "shikara-ride-dal-lake-guide",
     title: "Shikara Ride on Dal Lake: Routes, Timings, Ghats, Floating Market and Tips",
-    description: "Shikara ride on Dal Lake explained: numbered ghats on Boulevard Road, 1 to 3 hour routes, the dawn floating market, sunset timing and how official rates work.",
+    description: "Go at sunrise for the floating market or an hour before sunset for the light. See the 1 to 3 hour routes, which ghat to use and how official rates work.",
     category: "Honeymoon",
     destination: "kashmir",
     city: "srinagar",

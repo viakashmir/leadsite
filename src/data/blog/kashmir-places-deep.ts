@@ -120,8 +120,7 @@ export const KASHMIR_PLACES_DEEP: BlogPost[] = [
   {
     slug: "achabal-garden-kashmir-guide",
     title: "Achabal Garden Kashmir: History, Distance from Srinagar and How to Visit",
-    description:
-      "Achabal Mughal Garden near Anantnag: Nur Jahan's spring garden, history, distance from Srinagar, timings, best season and how to combine it with Kokernag.",
+    description: "Achabal is a Mughal spring garden 65 km from Srinagar and close to Anantnag. See when to go, how to reach it, and what to pair it with on the Pahalgam road.",
     category: "Planning",
     destination: "kashmir",
     date: "2026-11-08",
@@ -196,8 +195,7 @@ export const KASHMIR_PLACES_DEEP: BlogPost[] = [
   {
     slug: "aharbal-waterfall-kokernag-verinag-guide",
     title: "Aharbal Waterfall, Kokernag and Verinag: South Kashmir Day Trip Guide",
-    description:
-      "Aharbal waterfall on the Veshaw river, Kokernag springs and Verinag, the Jhelum's source: distances from Srinagar, best time, routes and a full day plan.",
+    description: "Aharbal waterfall is closed for now. Kokernag and Verinag gardens are not on the closed list. See distances from Srinagar, best months and a day plan.",
     category: "Weekend Trips",
     destination: "kashmir",
     date: "2026-11-08",
@@ -348,8 +346,7 @@ export const KASHMIR_PLACES_DEEP: BlogPost[] = [
   {
     slug: "bangus-valley-kashmir-guide",
     title: "Bangus Valley Kashmir: Routes, Distance from Srinagar, Best Time and Permits",
-    description:
-      "Bangus Valley in Kupwara: high meadows at about 3,000 m, routes via Handwara or Kupwara, distance from Srinagar, best time, stays and what to carry.",
+    description: "Bangus Valley is on the official closed list for now. See the route from Srinagar through Handwara, the best months, and what to plan until it reopens.",
     category: "Adventure",
     destination: "kashmir",
     date: "2026-11-08",

@@ -651,8 +651,7 @@ export const KASHMIR_GUIDES: BlogPost[] = [
   {
     slug: "kashmir-by-train-from-delhi",
     title: "Kashmir by Train: Delhi to Srinagar via Katra and the Chenab Bridge",
-    description:
-      "How to reach Kashmir by train from Delhi: trains to Katra, the Katra to Srinagar line over the Chenab Bridge, journey times, booking tips and combined trips.",
+    description: "No direct train runs yet. Take a train to Katra or Jammu Tawi, then the Vande Bharat to Srinagar. See the total time, where to change and a 7-day plan.",
     category: "Planning",
     destination: "kashmir",
     city: "srinagar",

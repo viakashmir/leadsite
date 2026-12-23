@@ -196,7 +196,7 @@ const BASE_STAYS: BlogPost[] = [
   {
     slug: "best-areas-to-stay-in-srinagar",
     title: "Best Areas to Stay in Srinagar: Dal Lake, Rajbagh, Lal Chowk, Nishat or Nigeen",
-    description: "Best areas to stay in Srinagar compared: Boulevard Road on Dal Lake, Rajbagh, Lal Chowk, Nishat and the gardens side, Gupkar, and houseboats on Dal or Nigeen.",
+    description: "Dal Lake for views, Rajbagh for quiet, Lal Chowk for shopping, Nigeen for a calm houseboat. Compare Srinagar's areas and pick the right one before you book.",
     category: "Planning",
     destination: "kashmir",
     city: "srinagar",

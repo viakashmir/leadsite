@@ -220,7 +220,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           <Byline updated={modified} />
         </div>
       </section>
-      <PlaceNotice path={postUrl(post.slug)} />
+      <PlaceNotice path={postUrl(post.slug)} text={post.destination === "kashmir" ? JSON.stringify([post.intro, post.sections, post.faqs]) : undefined} />
 
       <TwoColumn
         main={

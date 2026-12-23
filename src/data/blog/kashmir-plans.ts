@@ -242,14 +242,40 @@ const BASE: BlogPost[] = [
   {
     slug: "kashmir-distance-chart",
     title: "Kashmir Distance Chart: Srinagar to Gulmarg, Pahalgam, Sonamarg, Gurez and More",
-    description: "Kashmir distance chart: road distance and driving time from Srinagar to Gulmarg, Pahalgam, Sonamarg, Doodhpathri, Yusmarg, Gurez, Jammu, Katra, Leh and more.",
+    description: "Which Kashmir places fit in one day? Real driving times from Srinagar, 15 town to town routes, Zero Point, and the drives that need an overnight stay.",
     category: "Planning",
     destination: "kashmir",
     city: "srinagar",
     date: DATE,
+    updated: "2026-12-23",
     intro:
       "Kashmir distances look short on a map but take longer on mountain roads. From Srinagar: Gulmarg is about 50 km (1.5 to 2 hours), Sonamarg about 80 km (2.5 to 3 hours), Pahalgam about 95 km (2.5 to 3 hours), Doodhpathri about 42 km, Yusmarg about 47 km and Gurez about 125 to 140 km (5 to 6 hours). Jammu is about 250 km by road and Leh about 420 km over two days. Use these figures to plan days, not as exact odometer readings.",
     sections: [
+      {
+        h: "Town to town: Kulgam, Budgam, Soura, Anantnag and Handwara",
+        p: ["Road distances below follow the main roads on OpenStreetMap, rounded to the nearest kilometre. Your start point inside a town can change them by a few kilometres."],
+        list: [
+          "Kulgam to Pahalgam: 58 km through Anantnag, about 1.5 to 2 hours.",
+          "Kulgam to Sonamarg: 146 km through Srinagar, 4 to 5 hours.",
+          "Kulgam to Dal Lake: 67 km, about 2 hours.",
+          "Kulgam to Gulmarg: 116 km, 3 to 4 hours.",
+          "Budgam to Sonamarg: 98 km, about 3 hours.",
+          "Budgam to Gulmarg: 50 km, about 1.5 hours.",
+          "Soura to Sonamarg: 72 km, 2 to 2.5 hours.",
+          "Ganderbal to Sonamarg: 60 km, about 2 hours.",
+          "Kullan to Sonamarg: 17 km, about 30 minutes.",
+          "Anantnag to Pahalgam: 40 km, about 1 to 1.5 hours.",
+          "Anantnag to Sonamarg: 133 km, about 4 hours.",
+          "Handwara to Gulmarg: 64 km through Baramulla and Tangmarg, 2 to 2.5 hours.",
+          "Baramulla to Gulmarg: 35 km, about 1 to 1.5 hours.",
+          "Srinagar to Achabal: 65 km through Anantnag, about 2 hours.",
+          "Srinagar airport to Gulmarg: 57 km, about 2 hours.",
+        ],
+      },
+      {
+        h: "How far is Zero Point from Srinagar and Sonamarg?",
+        p: ["Zero Point is about 104 km from Srinagar and 24 km past Sonamarg, on the far side of Zojila. Allow 4 to 5 hours one way from Srinagar. Only local union cabs take visitors from Sonamarg, and the road shuts in winter when Zojila closes. In December 2026 it is closed by snow."],
+      },
       {
         h: "From Srinagar: the main tourist places",
         list: [
@@ -329,6 +355,9 @@ const BASE: BlogPost[] = [
     ],
     faqs: [
       { q: "How far is Gulmarg from Srinagar?", a: "About 50 km, 1.5 to 2 hours by road via Tangmarg." },
+      { q: "What is the distance from Kulgam to Pahalgam?", a: "58 km by road through Anantnag, about 1.5 to 2 hours." },
+      { q: "What is the distance from Soura to Sonamarg?", a: "72 km by road through Ganderbal and Kangan, 2 to 2.5 hours." },
+      { q: "How far is Zero Point from Srinagar?", a: "About 104 km, which is 24 km past Sonamarg. The road is closed in winter." },
       { q: "How far is Pahalgam from Srinagar?", a: "About 95 km, 2.5 to 3 hours via Pampore and Anantnag." },
       { q: "How far is Sonamarg from Srinagar?", a: "About 80 km, 2.5 to 3 hours via Ganderbal and Kangan." },
       { q: "What is the distance from Gulmarg to Pahalgam?", a: "About 140 to 150 km, driving back through Srinagar, roughly 4 to 5 hours." },

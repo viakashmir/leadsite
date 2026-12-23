@@ -5,7 +5,7 @@ import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
-import RoutePage, { routeDescription, routeTitle } from "@/components/location/RoutePage";
+import RoutePage, { routeDescription, routeSearchTitle, routeTitle } from "@/components/location/RoutePage";
 import { getRoute, routeSlug, routesTo } from "@/data/routes";
 import { isPhoto } from "@/lib/media";
 import { absoluteUrl } from "@/lib/site";
@@ -268,7 +268,7 @@ export async function guideMetadata(r: GuideRoute): Promise<Metadata> {
   const { title, where } = names(r);
   const own = readContent(r.city ? r.city.content : r.destination.content);
   if (r.kind === "route") {
-    const t = `${routeTitle(r.route)} Distance, Route, Bus, Train & Flight`;
+    const t = routeSearchTitle(r.route);
     const desc = routeDescription(r.route);
     return {
       title: { absolute: fitTitle(t) },
@@ -439,7 +439,9 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
         updated={r.city.updatedAt}
         destinationId={d.id}
         cityId={r.city.id}
-        hasOriginPackages={Boolean(readContent(r.city.content).packages?.fromOrigins?.[r.route.origin.slug])}
+        hasOriginPackages={Boolean(
+          readContent(r.route.notes ? d.content : r.city.content).packages?.fromOrigins?.[r.route.origin.slug],
+        )}
       />
     );
   }
@@ -754,7 +756,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
           <ChipLinks links={sectionLinks} scroll />
         </div>
       </PageHero>
-      <PlaceNotice path={pathOf(r)} />
+      <PlaceNotice path={pathOf(r)} text={r.destination.slug === "kashmir" ? JSON.stringify(content) : undefined} />
       <TwoColumn
         main={
           <>

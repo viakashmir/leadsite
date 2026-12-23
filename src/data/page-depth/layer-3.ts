@@ -29,7 +29,7 @@ export const LAYER_3: Record<string, PageDepthEntry> = {
       {
         h: "Places near Doodhpathri",
         list: [
-          "Tosamaidan: a high meadow in Budgam district, reopened to visitors after decades as an army firing range, now a quiet trekking and camping meadow.",
+          "Tosamaidan: a high meadow in Budgam district, once an army firing range. It is on the official closed list dated 7 July 2026.",
           "Yusmarg: about 47 km from Srinagar, a pine-ringed meadow with a walk to Nilnag Lake.",
           "Charar-e-Sharief: the shrine of Sheikh Noor-ud-din Noorani, Kashmir's patron saint, on the Yusmarg road.",
           "Budgam town: on the way, with orchards and paddy fields on either side of the road.",
@@ -47,7 +47,7 @@ export const LAYER_3: Record<string, PageDepthEntry> = {
       },
       { h: "What to eat on a Kashmir trip", p: [KASHMIR_FOOD[0]] },
     ],
-    faqs: [{ q: "Is Tosamaidan near Doodhpathri?", a: "Yes. Both are in Budgam district, south-west of Srinagar. Tosamaidan is a high meadow used for treks and camping; ask your agent about road and access conditions." }],
+    faqs: [{ q: "Is Tosamaidan near Doodhpathri?", a: "Yes. Both are in Budgam district, south-west of Srinagar. Tosamaidan is on the official closed list for now, so leave it out of your plan." }],
   },
   "/tour-packages/gurez": {
     sections: [

@@ -254,8 +254,7 @@ export const KASHMIR_CORE: BlogPost[] = [
   {
     slug: "gulmarg-vs-pahalgam-vs-sonamarg",
     title: "Gulmarg vs Pahalgam vs Sonamarg: Which to Choose for Your Kashmir Trip",
-    description:
-      "Compare Gulmarg, Pahalgam and Sonamarg on scenery, activities, hotels and seasons, and see how to split your nights for a 5, 6 or 7 day Kashmir trip.",
+    description: "Gulmarg for snow, Pahalgam for rivers and an overnight stay, Sonamarg for a glacier day trip. See which to pick for your month, and what to skip in 3 days.",
     category: "Planning",
     destination: "kashmir",
     city: "sonamarg",

@@ -6,6 +6,7 @@
 // fares or schedules (they change), no em dashes.
 
 import { ORIGIN_CITIES } from "@/data/locations";
+import { kashmirRouteNotes } from "@/data/kashmir-route-facts";
 import distances from "@/data/route-distances.json";
 
 export type Coord = { lat: number; lng: number };
@@ -72,10 +73,57 @@ export type RouteTarget = {
   hub: string; // the airport most travellers from far away fly into
   bus?: string; // regular bus links (HRTC, Volvo) from hubs
   busFrom?: string[]; // origin slugs with regular direct buses (default Delhi, Chandigarh)
+  origins?: string[]; // origins with a page (default MAIN_ORIGINS)
   season?: string; // when the road route is open, if seasonal
 };
 
+export const MAIN_ORIGINS = ["delhi", "mumbai", "bangalore", "chennai", "kolkata", "hyderabad", "pune", "ahmedabad", "jaipur", "lucknow", "chandigarh", "kochi"];
+
 export const ROUTE_TARGETS: RouteTarget[] = [
+  {
+    city: "srinagar",
+    hub: "Srinagar (SXR)",
+    destination: "kashmir",
+    name: "Srinagar",
+    coord: { lat: 34.0716, lng: 74.8105 },
+    air: "Srinagar airport (SXR) is about 12 to 15 km from Dal Lake. Non-stop flights come from Delhi, Mumbai, Bengaluru, Kolkata, Chandigarh and Jammu.",
+    rail: "Srinagar has its own station, reached by Vande Bharat from Jammu Tawi and Katra.",
+    road: "The last leg is NH 44 from Jammu through Udhampur, the Chenani-Nashri tunnel, Ramban and the Banihal tunnel. Drive it by day: landslides and snow can hold traffic at Ramban.",
+    origins: [...MAIN_ORIGINS, "amritsar", "patna"],
+  },
+  {
+    city: "katra",
+    hub: "Jammu (IXJ)",
+    destination: "kashmir",
+    name: "Katra (Vaishno Devi)",
+    coord: { lat: 32.9915, lng: 74.9318 },
+    air: "Jammu airport (IXJ) is the nearest to Katra, 40 to 50 km and about 1.5 hours by cab.",
+    rail: "Shri Mata Vaishno Devi Katra (SVDK) is the station in town.",
+    road: "Katra is 40 to 50 km past Jammu, off NH 44, on a good road that stays open through the year.",
+    origins: [...MAIN_ORIGINS, "amritsar", "patna", "jammu"],
+  },
+  {
+    city: "gulmarg",
+    hub: "Srinagar (SXR)",
+    destination: "kashmir",
+    name: "Gulmarg",
+    coord: { lat: 34.056, lng: 74.388 },
+    air: "Srinagar airport (SXR) is the nearest to Gulmarg, about 57 km by road.",
+    rail: "Srinagar and Baramulla are the nearest stations.",
+    road: "The last leg is NH 44 from Jammu through Udhampur, the Chenani-Nashri tunnel, Ramban and the Banihal tunnel. Drive it by day: landslides and snow can hold traffic at Ramban. From Srinagar it is 50 km more through Magam and Tangmarg.",
+    origins: ["delhi", "chandigarh", "amritsar", "jammu"],
+  },
+  {
+    city: "pahalgam",
+    hub: "Srinagar (SXR)",
+    destination: "kashmir",
+    name: "Pahalgam",
+    coord: { lat: 34.013, lng: 75.318 },
+    air: "Srinagar airport (SXR) is the nearest to Pahalgam, about 98 km by road.",
+    rail: "Anantnag is the nearest station, about 40 km away.",
+    road: "The last leg is NH 44 from Jammu through Udhampur, the Chenani-Nashri tunnel, Ramban and the Banihal tunnel. Drive it by day: landslides and snow can hold traffic at Ramban. For Pahalgam, leave it at Khanabal near Anantnag.",
+    origins: ["delhi", "chandigarh", "amritsar", "jammu"],
+  },
   {
     city: "north-goa",
     hub: "Goa: Mopa (GOX) or Dabolim (GOI)",
@@ -213,7 +261,7 @@ export function getRoute(citySlug: string, slug: string) {
   if (!target || !origin || origin.slug === citySlug) return null;
   const dist = DIST[routeSlug(origin.slug, citySlug)];
   if (!dist) return null;
-  return { target, origin, originInfo: ORIGIN_COORDS[origin.slug], dist };
+  return { target, origin, originInfo: ORIGIN_COORDS[origin.slug], dist, notes: kashmirRouteNotes(citySlug, origin.slug, origin.name) };
 }
 
 export function routesTo(citySlug: string) {

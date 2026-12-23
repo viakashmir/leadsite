@@ -95,8 +95,7 @@ export const KASHMIR_BATCH_2: BlogPost[] = [
   {
     slug: "kashmir-vs-kerala",
     title: "Kashmir vs Kerala: Which Is Better for Your Holiday, Honeymoon or Family Trip?",
-    description:
-      "Kashmir vs Kerala compared honestly: scenery, weather by month, honeymoon and family fit, travel time, food, activities, safety and which to pick when.",
+    description: "Kashmir for snow and mountains, Kerala for backwaters and beaches. Compare both month by month for honeymoon, kids, food and travel time, then choose.",
     category: "Planning",
     destination: "kashmir",
     date: D,
@@ -123,8 +122,7 @@ export const KASHMIR_BATCH_2: BlogPost[] = [
   {
     slug: "kashmir-vs-shimla-manali",
     title: "Kashmir vs Shimla and Manali: Which Hill Holiday Should You Choose?",
-    description:
-      "Kashmir vs Shimla and Manali: scenery, snow, best months, travel time from Delhi, honeymoon and family fit, crowds, activities and an honest recommendation.",
+    description: "Kashmir wins for lakes, houseboats and ski snow. Manali wins for road trips and a lower budget. Compare by month, honeymoon, kids and days before you book.",
     category: "Planning",
     destination: "kashmir",
     date: D,
@@ -262,8 +260,7 @@ export const KASHMIR_BATCH_2: BlogPost[] = [
   {
     slug: "documents-for-kashmir-trip",
     title: "Documents for a Kashmir Trip: ID, Permits, Airport Rules and a Checklist",
-    description:
-      "Documents you need for Kashmir: ID for Indians, passport and Form C for foreigners, permits for Gurez and border areas, Amarnath papers, SIM rules and a checklist.",
+    description: "No permit is needed for Srinagar, Gulmarg, Pahalgam or Sonamarg. See the ID each traveller needs, where a permit applies, and a checklist to save.",
     category: "Planning",
     destination: "kashmir",
     date: D,

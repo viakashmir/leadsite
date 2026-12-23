@@ -526,5 +526,153 @@
   "kochi-to-kinnaur": {
     "km": 3030,
     "hours": 39.5
+  },
+  "delhi-to-srinagar": {
+    "km": 810,
+    "hours": 11
+  },
+  "mumbai-to-srinagar": {
+    "km": 2020,
+    "hours": 25
+  },
+  "bangalore-to-srinagar": {
+    "km": 2800,
+    "hours": 34.5
+  },
+  "chennai-to-srinagar": {
+    "km": 2930,
+    "hours": 37
+  },
+  "kolkata-to-srinagar": {
+    "km": 2210,
+    "hours": 27.5
+  },
+  "hyderabad-to-srinagar": {
+    "km": 2290,
+    "hours": 29
+  },
+  "pune-to-srinagar": {
+    "km": 2100,
+    "hours": 26
+  },
+  "ahmedabad-to-srinagar": {
+    "km": 1520,
+    "hours": 19
+  },
+  "jaipur-to-srinagar": {
+    "km": 980,
+    "hours": 13
+  },
+  "lucknow-to-srinagar": {
+    "km": 1230,
+    "hours": 16
+  },
+  "chandigarh-to-srinagar": {
+    "km": 550,
+    "hours": 8
+  },
+  "kochi-to-srinagar": {
+    "km": 3200,
+    "hours": 40.5
+  },
+  "amritsar-to-srinagar": {
+    "km": 400,
+    "hours": 6.5
+  },
+  "patna-to-srinagar": {
+    "km": 1730,
+    "hours": 21.5
+  },
+  "delhi-to-katra": {
+    "km": 650,
+    "hours": 8.5
+  },
+  "mumbai-to-katra": {
+    "km": 1860,
+    "hours": 22.5
+  },
+  "bangalore-to-katra": {
+    "km": 2640,
+    "hours": 32
+  },
+  "chennai-to-katra": {
+    "km": 2770,
+    "hours": 34
+  },
+  "kolkata-to-katra": {
+    "km": 2050,
+    "hours": 24.5
+  },
+  "hyderabad-to-katra": {
+    "km": 2130,
+    "hours": 26.5
+  },
+  "pune-to-katra": {
+    "km": 1940,
+    "hours": 23.5
+  },
+  "ahmedabad-to-katra": {
+    "km": 1360,
+    "hours": 16.5
+  },
+  "jaipur-to-katra": {
+    "km": 820,
+    "hours": 10.5
+  },
+  "lucknow-to-katra": {
+    "km": 1070,
+    "hours": 13
+  },
+  "chandigarh-to-katra": {
+    "km": 390,
+    "hours": 5.5
+  },
+  "kochi-to-katra": {
+    "km": 3040,
+    "hours": 38
+  },
+  "amritsar-to-katra": {
+    "km": 240,
+    "hours": 4
+  },
+  "jammu-to-katra": {
+    "km": 40,
+    "hours": 0.5
+  },
+  "patna-to-katra": {
+    "km": 1570,
+    "hours": 19
+  },
+  "delhi-to-gulmarg": {
+    "km": 860,
+    "hours": 12
+  },
+  "chandigarh-to-gulmarg": {
+    "km": 600,
+    "hours": 9
+  },
+  "amritsar-to-gulmarg": {
+    "km": 440,
+    "hours": 7.5
+  },
+  "jammu-to-gulmarg": {
+    "km": 280,
+    "hours": 4.5
+  },
+  "delhi-to-pahalgam": {
+    "km": 800,
+    "hours": 11
+  },
+  "chandigarh-to-pahalgam": {
+    "km": 540,
+    "hours": 8
+  },
+  "amritsar-to-pahalgam": {
+    "km": 380,
+    "hours": 6.5
+  },
+  "jammu-to-pahalgam": {
+    "km": 220,
+    "hours": 3.5
   }
 }

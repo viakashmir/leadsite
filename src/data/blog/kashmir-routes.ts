@@ -31,7 +31,7 @@ const BASE_ROUTES: BlogPost[] = [
   {
     slug: "srinagar-to-gulmarg-taxi",
     title: "Srinagar to Gulmarg Taxi: Distance, Time, Cab Types and Winter Driving",
-    description: "Srinagar to Gulmarg by taxi: 50 km and about 2 hours via Tangmarg, which cab to pick, how the fare is worked out and what changes in snow.",
+    description: "Srinagar to Gulmarg takes 1.5 to 2 hours by taxi. After snow, only 4x4s or cars with chains go past Tangmarg. See which cab to book and a full day plan.",
     category: "Planning",
     destination: "kashmir",
     city: "gulmarg",
@@ -319,7 +319,7 @@ const BASE_ROUTES: BlogPost[] = [
   {
     slug: "jammu-to-srinagar-taxi",
     title: "Jammu to Srinagar Taxi: NH 44 Route, Time, Tunnels and When to Take the Train",
-    description: "Jammu to Srinagar taxi on NH 44: about 250 km and 6 to 8 hours via Udhampur, Ramban and Banihal, closures, cab choice and when the train is better.",
+    description: "The train takes under five hours. A taxi takes 6 to 8 on NH 44 and can be held up at Ramban. See when each makes sense, with stops and winter advice.",
     category: "Planning",
     destination: "kashmir",
     city: "jammu",

@@ -65,7 +65,34 @@ export const PLACE_STATUS: PlaceStatus[] = [
     text: `Margan Top, the pass on the Kashmir side of Warwan, ${LISTED}, and it is under snow in winter.`,
     instead: "Wait for summer and check that the pass has been cleared before you plan it.",
   },
+  {
+    name: "Baisaran",
+    match: /baisaran/,
+    text: `Baisaran has been closed since April 2025 and ${LISTED}.`,
+    instead: "Betaab Valley and Aru Valley are open near Pahalgam.",
+  },
+  {
+    name: "Tosamaidan",
+    match: /tosa ?maidan/,
+    text: `Tosamaidan ${LISTED}.`,
+    instead: "Gulmarg is open for meadows and snow.",
+  },
+  {
+    name: "Daksum",
+    match: /daksum/,
+    text: `Daksum ${LISTED}, in force to 31 December 2026. The order can be extended.`,
+    instead: "Kokernag, Verinag and Achabal gardens in south Kashmir are not on the list.",
+  },
 ];
+
+// Closed places a page mentions beyond its own subject, so older plans that
+// include them always carry the current status.
+export const closedMentions = (path: string, text: string) => {
+  if (SKIP.test(path)) return [];
+  const own = statusFor(path);
+  const t = text.toLowerCase();
+  return PLACE_STATUS.filter((s) => s !== own && s.match.test(t)).map((s) => s.name);
+};
 
 // Pages that already cover status in their own text, or only pass through.
 const SKIP = /kashmir-travel-updates/;

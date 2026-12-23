@@ -86,7 +86,7 @@ export const KASHMIR_CULTURE: BlogPost[] = [
   {
     slug: "kashmiri-kahwa-noon-chai-and-bakeries",
     title: "Kashmiri Kahwa, Noon Chai and Bakeries: What to Drink and Eat Each Morning",
-    description: "Kashmiri kahwa and noon chai explained, the samovar, and Srinagar's bakeries: girda, lavasa, kulcha, sheermal, bakarkhani, and where visitors can try them.",
+    description: "Kahwa is a saffron and almond green tea. Noon chai is pink, salted and milky. See how each is made, which bread goes with it, and where to try both.",
     category: "Planning",
     destination: "kashmir",
     city: "srinagar",
@@ -436,7 +436,7 @@ export const KASHMIR_CULTURE: BlogPost[] = [
   {
     slug: "kashmir-vs-ladakh",
     title: "Kashmir vs Ladakh: Which to Choose for Scenery, Season, Altitude and Budget",
-    description: "Kashmir or Ladakh? Compare scenery, the best season, altitude, how you get there, activities, family suitability and cost, and when to combine both in one trip.",
+    description: "Going from October to April? Choose Kashmir. From June to September, both work. Compare altitude, days needed, kids, and how to join both in one trip.",
     category: "Planning",
     destination: "kashmir",
     date: DATE,
@@ -645,7 +645,7 @@ export const KASHMIR_CULTURE: BlogPost[] = [
   {
     slug: "sim-card-and-mobile-network-in-kashmir",
     title: "Which SIM Card Works in Kashmir? Prepaid vs Postpaid, Networks and Internet",
-    description: "Which SIM works in Kashmir and Ladakh: why prepaid from other states does not work, postpaid on Jio, Airtel and BSNL, local prepaid rules, data and coverage gaps.",
+    description: "Prepaid SIMs from other states do not work in Kashmir. Postpaid does. See which network to carry, how to get a local SIM, and where the signal drops.",
     category: "Planning",
     destination: "kashmir",
     date: DATE,
