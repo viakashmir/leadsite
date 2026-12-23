@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import { notFound } from "next/navigation";
 import DestinationIndex from "@/components/location/DestinationIndex";
 import GuidePage, { guideMetadata, resolveGuide } from "@/components/location/GuidePages";
@@ -56,7 +57,7 @@ export async function generateMetadata({ params }: PageProps<"/[section]/[[...pa
   if (!r) return {};
   if (r.type === "themeIndex") {
     return {
-      title: `${r.theme.name} Tour Packages: India & International`,
+      title: { absolute: fitTitle(`${r.theme.name} Tour Packages: India & International`) },
       description: `Browse ${r.theme.name.toLowerCase()} holiday packages by destination and get up to 3 customised quotes from verified local travel agents.`,
       alternates: { canonical: themeUrl(r.theme.prefix) },
     };

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
@@ -48,7 +49,7 @@ export async function generateMetadata({
   const title = `${data.destination.name} Travel Leads: Verified Traveler Enquiries`;
   const description = `Browse ${data.leads.length}+ verified travel leads for ${data.destination.name}. Real trip requirements from travelers, updated daily.`;
   return {
-    title,
+    title: { absolute: fitTitle(title) },
     description,
     alternates: { canonical: `/leads/${data.destination.slug}` },
     // No leads yet: a thin page, kept out of search until enquiries arrive.
