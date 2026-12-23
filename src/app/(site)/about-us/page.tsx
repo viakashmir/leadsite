@@ -7,7 +7,7 @@ const title = `About ${SITE_NAME}`;
 const description = `${SITE_NAME} connects travellers with verified local travel agents. Share your trip once and get up to 3 customised quotes to compare.`;
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description,
   alternates: { canonical: "/about-us" },
 };

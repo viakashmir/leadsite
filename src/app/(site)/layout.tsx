@@ -24,15 +24,16 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME}: Customised Holiday Packages from Verified Local Agents`,
+    default: `${SITE_NAME}: Holiday Packages for India and Abroad`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: `${SITE_NAME}: Customised Holiday Packages from Verified Local Agents`,
-    description: SITE_DESCRIPTION,
+    // No title or description here: a value set here overrides every page that
+    // has no openGraph of its own. Left out, each page's own title and
+    // description are used, so og:title agrees with <title> (Google reads both).
     locale: "en_IN",
     images: [{ url: LOGO_URL, width: 512, height: 512, alt: SITE_NAME }],
   },

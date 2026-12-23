@@ -7,7 +7,7 @@ const title = `Contact ${SITE_NAME}`;
 const description = `Plan a trip, ask about an enquiry or join as a travel agent. Ways to reach the ${SITE_NAME} team.`;
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description,
   alternates: { canonical: "/contact-us" },
 };
