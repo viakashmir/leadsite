@@ -48,6 +48,7 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
         "Sonamarg: possible as a short stop, but it makes a long day.",
         "Naranag temples: a full day with an early start, better from April to October.",
       ] },
+      { h: "Manasbal or Wular: which lake for a day out?", p: ["Choose Manasbal for a gentle half day with a boat ride and lawns. Choose Wular if you like big open spaces, birds and a long drive, because it is one of the largest freshwater lakes in India and its shore is spread over many villages. With a full day and an early start you can see both: Manasbal at 9 am, Watlab viewpoint above Wular by noon, and Srinagar again by 5 pm."] },
       { h: "Safety on the water", p: ["The lake drops off quickly, so do not swim. Wear a life jacket on every boat, and ask for a child's size if you need one. Turn back if the wind rises in the afternoon. Carry your litter out, since the lake supplies nearby villages."] },
     ],
     faqs: [
@@ -97,7 +98,14 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
         "October to mid-November: both, for flowers and autumn leaves.",
         "December to March: neither is worth a special trip.",
       ] },
-      { h: "Getting there", p: ["The botanical garden is about 9 km from Lal Chowk. Harwan is about 19 km from Lal Chowk by the lake road. A half-day cab covers both. City buses run along the Boulevard towards Harwan, and are slow but simple if you have time. Agree with the driver on waiting time before you start."] },
+      { h: "What to know before you go", list: [
+        "Friday and Sunday afternoons are the busiest at Harwan, as families come after prayers and on the holiday.",
+        "Carry cash for parking, tea and any garden ticket.",
+        "Wear shoes with grip for the path to the ruins, which is loose in places and slippery after rain.",
+        "Do not climb on the old walls or pick up fragments. The site is protected by the Archaeological Survey of India.",
+        "October evenings turn cold by 5 pm, so keep a jacket in the car.",
+      ] },
+      { h: "Getting there", p: ["The botanical garden is about 9 km from Lal Chowk. Harwan is about 19 km from Lal Chowk by the lake road. A half-day cab covers both. City buses run along the Boulevard towards Harwan, and are slow but simple if you have time. Agree with the driver on waiting time before you start. If you also want Nishat and Shalimar, plan a full day, because each garden needs about an hour."] },
     ],
     faqs: [
       { q: "Where is the chrysanthemum garden in Srinagar?", a: "Inside the Nehru Memorial Botanical Garden, near Cheshma Shahi, at the foot of the Zabarwan hills." },
@@ -146,6 +154,7 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
         "Do not photograph women at work without asking.",
       ] },
       { h: "How to buy real Kashmiri saffron", p: ["Buy threads, never powder. Good strands are deep red with a slightly wider end, dry and strongly scented. In warm water real saffron releases yellow colour slowly and the thread stays red, while dyed strands bleed at once and turn pale. Ask for the GI tag and a bill with the grade and weight. A price far below other shops is the clearest sign of a fake."] },
+      { h: "What to do if you miss the season", p: ["Most visitors come outside these weeks, and you can still learn a good deal. Pampore's shops sell saffron through the year and will show you the grades side by side. Cold stores near Pulwama and Shopian keep apples into spring. In April the same orchards are in blossom, which many people find prettier than the fruit. Dried apple rings and saffron-flavoured kahwa mixes travel well as gifts, and the shops along the Pampore highway stock both."] },
       { h: "One-day farm route from Srinagar", days: [
         "Leave at 7 am and reach the Pampore fields by 8 am.",
         "Watch the picking, then have kahwa with saffron at a roadside shop.",
@@ -208,12 +217,13 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
         "Be back in the city by 11 am.",
       ] },
       { h: "Do you need a permit?", p: ["Dachigam needs one from the J&K Wildlife Protection Department, arranged before your visit. The wetland reserves are managed by the same department, so ask for permission and a staff member to go with you. Rules on cameras with long lenses, drones and boats change, and drones are not allowed without written approval."] },
+      { h: "One winter day for birds and sights", p: ["Combine a wetland with places nearby so that the early start pays off. Hokersar fits with Srinagar's old city or the drive to Gulmarg, as it lies on the western side. Shallabugh fits with Kheer Bhawani and Manasbal. Hygam and Wular make a full day together, with lunch at Sopore or Bandipora. If fog is thick at sunrise, wait: birds stay longer on the water and the view often clears by 10 am. In summer, pair Dachigam with Harwan Garden, which is next to it, or spend a night in Pahalgam and walk the Aru road at sunrise before the first taxis arrive."] },
       { h: "What to carry", list: [
         "Binoculars, 8x42 or similar.",
         "Dull-coloured warm layers and waterproof boots.",
         "A telephoto lens of 300 mm or more for photographs.",
         "ID, as wetlands and forests have checks.",
-        "A field guide or an offline bird app, since signals can be weak.",
+        "A field guide or an offline bird app, since phone signals can be weak at the wetlands.",
       ] },
       { h: "Watching without harm", p: ["Stay on the bunds and paths, keep your voice low and never ask a boatman to make a flock fly for a photograph. Each take-off costs the birds energy they need in freezing weather. Shooting waterfowl is illegal, and wildlife officials seized punt guns at Wular in December 2026. If you hear shots or see nets, tell the wildlife department."] },
     ],

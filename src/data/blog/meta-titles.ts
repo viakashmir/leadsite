@@ -16,6 +16,20 @@ const TRIP_FROM_TITLES: Record<string, string> = Object.fromEntries(
 );
 
 export const META_TITLES: Record<string, string> = {
+  // Kashmir, competitor gap guides 2026-12-23
+  "kashmir-travel-updates": "Kashmir Travel Updates: Open Places, Roads & Trains",
+  "chillai-kalan-kashmir": "Chillai Kalan in Kashmir: Dates, Snow & What Stays Open",
+  "snow-chain-cars-in-kashmir": "Snow Chain Car for Gulmarg: Rules, 4x4 & Taxi Tips",
+  "jammu-srinagar-highway-guide": "Jammu Srinagar Highway Status: How to Check NH-44 Today",
+  "srinagar-railway-station-guide": "Srinagar Railway Station: Vande Bharat Timings & Taxi",
+  "gulmarg-ski-course-guide": "Gulmarg Ski Course Fees, Dates & IISM Booking Guide",
+  "srinagar-flight-cancelled-fog-snow": "Srinagar Flight Cancelled? Refund, Fog Hours & Train Plan",
+  "kashmir-vande-bharat-tour-from-jammu": "Kashmir Vande Bharat Tour Package from Jammu: 5-7 Days",
+  "amritsar-vaishno-devi-kashmir-tour": "Amritsar Vaishno Devi Kashmir Tour Package: 8-10 Days",
+  "manasbal-lake-kashmir-guide": "Manasbal Lake Kashmir: Boating, Lotus & How to Reach",
+  "harwan-chrysanthemum-garden-srinagar": "Chrysanthemum Garden Srinagar & Harwan: Timing, Season",
+  "kashmir-saffron-apple-orchard-visit": "Kashmir Saffron Fields & Apple Orchards: Best Months",
+  "bird-watching-in-kashmir": "Bird Watching in Kashmir: Hokersar, Wular & Best Months",
   // Kashmir
   "kashmir-honeymoon-itinerary-6-days": "Kashmir Honeymoon Package {year}: 6-Day Itinerary & Stays",
   "kashmir-trip-from-delhi-7-days": "Kashmir Tour Package from Delhi {year}: 7-Day Plan",
@@ -37,7 +51,7 @@ export const META_TITLES: Record<string, string> = {
   "sonamarg-day-trip-guide": "Sonamarg Day Trip from Srinagar: Glacier & Zero Point",
   "offbeat-kashmir-doodhpathri-yusmarg-daksum": "Offbeat Kashmir Tour: Doodhpathri, Yusmarg & Daksum",
   "gurez-valley-trip": "Gurez Valley Tour Package {year}: Route, Stay & Season",
-  "kashmir-by-train-from-delhi": "Delhi to Kashmir by Train {year}: Katra to Srinagar Route",
+  "kashmir-by-train-from-delhi": "Delhi to Srinagar Train {year}: Timings, Route & Changes",
   "kashmir-trip-from-mumbai-bangalore-and-other-cities": "Kashmir Tour Package from Mumbai, Bangalore & Other Cities",
 
   // Ladakh, Himachal, Uttarakhand
@@ -201,7 +215,7 @@ export const META_TITLES: Record<string, string> = {
   // Kashmir: taxis and departure cities
   "srinagar-to-doodhpathri-taxi": "Srinagar to Doodhpathri Taxi: Route, Time & Best Season",
   "srinagar-to-yusmarg-taxi": "Srinagar to Yusmarg Taxi: Distance, Route & Day Plan",
-  "katra-to-srinagar-taxi-or-train": "Katra to Srinagar: Taxi or Vande Bharat Train?",
+  "katra-to-srinagar-taxi-or-train": "Katra to Srinagar Train or Taxi: Vande Bharat Timings",
   "kashmir-tour-packages-from-siliguri": "Kashmir Tour Packages from Siliguri: Flights & Trains",
   "kashmir-tour-packages-from-moradabad": "Kashmir Tour Packages from Moradabad: Trains & Flights",
   "kashmir-tour-packages-from-ajmer": "Kashmir Tour Packages from Ajmer: Trains & Flights",

@@ -1,0 +1,609 @@
+staypattern_url,type,variant,their_words,their_faqs,our_url,words_before,faqs_before,result_before,words_after,faqs_after,result_after
+/,page,,714,0,UTILITY,,,UTILITY,,,UTILITY
+/about,page,,300,0,UTILITY,,,UTILITY,,,UTILITY
+/activities,page,,3618,0,UTILITY,,,UTILITY,,,UTILITY
+/activities/apple-orchard-tour,activities,,84,12,/blog/kashmir-saffron-apple-orchard-visit,,,MISSING,1273,10,TRAIL-FAQ
+/activities/atv-ride,activities,,68,12,/blog/atv-ride-in-gulmarg,2080,11,TRAIL-FAQ,2114,12,WIN
+/activities/bird-watching,activities,,87,12,/blog/bird-watching-in-kashmir,,,MISSING,1268,10,TRAIL-FAQ
+/activities/boating,activities,,67,12,/blog/manasbal-lake-kashmir-guide,,,MISSING,1295,10,TRAIL-FAQ
+/activities/camping,activities,,143,12,/blog/camping-in-kashmir,1931,10,TRAIL-FAQ,1985,12,WIN
+/activities/golf,activities,,170,12,/blog/golf-in-kashmir-royal-springs-gulmarg-pahalgam,1729,13,WIN,1729,13,WIN
+/activities/gondola-cable-car,activities,,312,12,/blog/gulmarg-gondola-guide,3740,27,WIN,3740,27,WIN
+/activities/horse-riding,activities,,169,12,/blog/pony-ride-in-kashmir,2304,14,WIN,2304,14,WIN
+/activities/ice-climbing,activities,,50,12,MISSING,,,MISSING,,,MISSING
+/activities/kashmiri-handicraft-workshop-tour,activities,,224,12,/blog/kashmir-shopping-handicrafts-guide,2302,16,WIN,2302,16,WIN
+/activities/kayaking-water-sports,activities,,143,12,MISSING,,,MISSING,,,MISSING
+/activities/old-city-heritage-walk,activities,,292,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/activities/paragliding,activities,,559,12,/blog/paragliding-in-kashmir,1974,11,TRAIL-FAQ,2015,12,WIN
+/activities/rafting,activities,,542,12,/blog/river-rafting-in-kashmir,2626,16,WIN,2626,16,WIN
+/activities/saffron-field-visit,activities,,87,12,/blog/kashmir-saffron-apple-orchard-visit,,,MISSING,1273,10,TRAIL-FAQ
+/activities/shikara-ride,activities,,180,12,/blog/shikara-ride-dal-lake-guide,2470,16,WIN,2470,16,WIN
+/activities/skiing,activities,,534,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/activities/sledging,activities,,147,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/activities/snowboarding,activities,,526,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/activities/snowmobile-ride,activities,,157,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/activities/trekking,activities,,103,11,/blog/kashmir-great-lakes-trek-guide,2346,15,WIN,2346,15,WIN
+/activities/trout-fishing,activities,,103,12,MISSING,,,MISSING,,,MISSING
+/activities/wazwan-dining-experience,activities,,235,12,/blog/kashmiri-wazwan-guide,4978,37,WIN,4978,37,WIN
+/activities/ziplining,activities,,127,12,MISSING,,,MISSING,,,MISSING
+/activities/zorbing,activities,,130,12,MISSING,,,MISSING,,,MISSING
+/awards,page,,342,0,UTILITY,,,UTILITY,,,UTILITY
+/blog,page,,123,0,UTILITY,,,UTILITY,,,UTILITY
+/blog/10-best-hotels-in-gulmarg,blog,,1841,12,/blog/where-to-stay-in-gulmarg,4823,26,WIN,4823,26,WIN
+/blog/10-best-hotels-in-pahalgam,blog,,1762,12,/blog/where-to-stay-in-pahalgam,4795,26,WIN,4795,26,WIN
+/blog/10-best-hotels-in-sonmarg,blog,,1814,12,/blog/where-to-stay-in-sonamarg,4776,36,WIN,4776,36,WIN
+/blog/10-best-hotels-in-srinagar,blog,,3105,12,/blog/best-areas-to-stay-in-srinagar,3709,31,WIN,3709,31,WIN
+/blog/10-best-places-to-celebrate-new-year-2027-in-kashmir,blog,,2711,12,/blog/kashmir-christmas-new-year-trip,3294,16,WIN,3294,16,WIN
+/blog/10-costly-mistakes-first-time-travelers-make-in-kashmir-and-how-to-avoid-them,blog,,1488,12,/blog/how-to-plan-a-kashmir-trip,2779,14,WIN,2779,14,WIN
+/blog/5-hidden-gems-in-kashmir-you-need-to-visit,blog,,1009,12,/blog/hidden-places-in-jammu-and-kashmir,3467,16,WIN,3585,17,WIN
+/blog/aurum-luxury-collection-by-stay-pattern-a-luxury-stay-in-srinagar-overlooking-dal-lake,blog,,847,12,UTILITY,,,UTILITY,,,UTILITY
+/blog/award-winning-travel-companies-in-kashmir-how-to-choose-a-trusted-one-in-2027,blog,,2306,12,/blog/how-to-choose-a-kashmir-travel-agent,5001,29,WIN,5001,29,WIN
+/blog/beautiful-attractions-to-explore-in-gulmarg,blog,,873,12,/kashmir-tourism/gulmarg/places-to-visit,1289,13,WIN,1289,13,WIN
+/blog/best-experiences-to-have-in-pahalgam,blog,,598,12,/kashmir-tourism/pahalgam/things-to-do,929,12,WIN,929,12,WIN
+/blog/best-hotel-chains-in-kashmir-how-to-choose-the-right-hotel-group-in-2027,blog,,2370,12,/blog/where-to-stay-in-kashmir,4241,38,WIN,4241,38,WIN
+/blog/best-hotels-in-gulmarg,blog,,1704,12,/blog/where-to-stay-in-gulmarg,4823,26,WIN,4823,26,WIN
+/blog/best-kashmir-tour-operators-in-2027-a-trusted-guide-by-stay-pattern,blog,,2550,12,/blog/how-to-choose-a-kashmir-travel-agent,5001,29,WIN,5001,29,WIN
+/blog/best-kashmir-tour-packages-by-stay-pattern,blog,,1216,12,/tour-packages/kashmir,6141,30,WIN,6141,30,WIN
+/blog/best-places-to-visit-in-srinagar-travel-guide,blog,,741,12,/kashmir-tourism/srinagar/places-to-visit,2323,26,WIN,2323,26,WIN
+/blog/best-skiing-destination-in-india,blog,,2054,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/blog/best-time-to-visit-kashmir,blog,,398,12,/kashmir-tourism/best-time-to-visit,2193,12,WIN,2193,12,WIN
+/blog/best-travel-agencies-in-srinagar-a-trusted-guide-for-2027-by-stay-pattern,blog,,2433,12,/blog/how-to-choose-a-kashmir-travel-agent,5001,29,WIN,5001,29,WIN
+/blog/black-friday,blog,,1853,12,UTILITY,,,UTILITY,,,UTILITY
+/blog/blogtaj-vivanta-srinagar-vivanta-dal-view-guide,blog,,3779,12,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/blog/cab-services-in-kashmir,blog,,2465,12,/blog/kashmir-taxi-guide,3713,31,WIN,3713,31,WIN
+/blog/cab-services-in-srinagar,blog,,2564,12,/blog/kashmir-taxi-guide,3713,31,WIN,3713,31,WIN
+/blog/celebrate-christmas-2026-in-the-winter-wonderland-of-kashmir,blog,,2937,12,/blog/kashmir-christmas-new-year-trip,3294,16,WIN,3294,16,WIN
+/blog/chained-cars-in-kashmir,blog,,2428,12,/blog/snow-chain-cars-in-kashmir,,,NEW,1642,10,TRAIL-BOTH
+/blog/chillai-kalan-2026-27,blog,,3046,12,/blog/chillai-kalan-kashmir,,,NEW,1788,11,TRAIL-BOTH
+/blog/delhi-to-srinagar-kashmir-tour-package,blog,,2172,12,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/blog/delhi-to-srinagar-train-kashmir-travel-guide,blog,,2111,12,/blog/kashmir-by-train-from-delhi,1683,13,TRAIL-WORDS,1981,14,TRAIL-WORDS
+/blog/diwali-in-kashmir,blog,,2312,12,/blog/kashmir-festivals-guide,2771,16,WIN,2771,16,WIN
+/blog/drung-waterfall-kashmirs-frozen-waterfall,blog,,1965,0,/blog/drung-waterfall-kashmir-guide,1325,8,TRAIL-WORDS,1766,12,TRAIL-WORDS
+/blog/gulmarg-gondola,blog,,1095,5,/kashmir-tourism/gulmarg/places-to-visit/gulmarg-gondola,3976,23,WIN,3976,23,WIN
+/blog/gulmarg-gondola-ticket-rates-2026-27,blog,,2067,12,/blog/gulmarg-gondola-guide,3740,27,WIN,3740,27,WIN
+/blog/gulmarg-ski-package-deals-2026-27,blog,,1320,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/blog/gulmarg-skiing-course-guide,blog,,2670,12,/blog/gulmarg-ski-course-guide,,,NEW,1649,11,TRAIL-BOTH
+/blog/gulmarg-skiing-guide-beginners,blog,,528,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/blog/gulmarg-vs-sonamarg-in-winter,blog,,2715,12,/blog/gulmarg-vs-pahalgam-vs-sonamarg,3247,19,WIN,3247,19,WIN
+/blog/gurez-valley-tour-package,blog,,2026,12,/tour-packages/gurez,2114,14,WIN,2114,14,WIN
+/blog/helicopter-joyride-in-gulmarg,blog,,2781,12,MISSING,,,MISSING,,,MISSING
+/blog/heritage-luxury-hotels-in-srinagar,blog,,2308,12,/blog/luxury-hotels-in-kashmir,4197,24,WIN,4197,24,WIN
+/blog/hotel-near-me-kashmir,blog,,1836,12,/blog/where-to-stay-in-kashmir,4241,38,WIN,4241,38,WIN
+/blog/hotels-near-dal-lake-srinagar,blog,,2378,12,/blog/best-areas-to-stay-in-srinagar,3709,31,WIN,3709,31,WIN
+/blog/hotels-near-gulmarg-gondola,blog,,1725,12,/blog/where-to-stay-in-gulmarg,4823,26,WIN,4823,26,WIN
+/blog/hotels-vs-houseboats-in-kashmir-which-stay-fits-your-trip-best,blog,,1642,12,/blog/houseboat-vs-hotel-in-srinagar,3627,20,WIN,3627,20,WIN
+/blog/houseboats-in-kashmir,blog,,2069,12,/blog/srinagar-houseboat-guide,3976,27,WIN,3976,27,WIN
+/blog/how-stay-pattern-creates-value-for-hotel-owners,blog,,503,12,UTILITY,,,UTILITY,,,UTILITY
+/blog/innova-crysta-in-kashmir-the-most-comfortable-way-to-explore-the-valley,blog,,760,12,/blog/kashmir-cab-types-innova-crysta-ertiga-dzire,3838,26,WIN,3838,26,WIN
+/blog/is-kashmir-safe-for-foreigners,blog,,2157,12,/blog/kashmir-for-international-travellers,1315,8,TRAIL-BOTH,1850,12,TRAIL-WORDS
+/blog/is-kashmir-safe-to-travel-right-now,blog,,2473,12,/blog/is-kashmir-safe-to-visit,4384,25,WIN,4384,25,WIN
+/blog/jammu-kashmir-highway-status,blog,,2855,12,/blog/jammu-srinagar-highway-guide,,,NEW,1627,11,TRAIL-BOTH
+/blog/jammu-to-srinagar-taxi,blog,,2901,12,/blog/jammu-to-srinagar-taxi,2477,14,TRAIL-WORDS,2558,14,TRAIL-WORDS
+/blog/jk-tourism,blog,,2147,12,/kashmir-tourism,2756,8,TRAIL-FAQ,2995,12,WIN
+/blog/joyride-in-gulmarg-best-rides-adventure-activities,blog,,2566,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/blog/kashmir-a-journey-through-paradise,blog,,850,12,/kashmir-tourism,2756,8,TRAIL-FAQ,2995,12,WIN
+/blog/kashmir-honeymoon-packages-2027-romantic-trips-stays-prices,blog,,2281,12,/honeymoon-packages/kashmir,3839,31,WIN,3839,31,WIN
+/blog/kashmir-honeymoon-planning-the-ultimate-guide-to-romantic-stays-private-experiences,blog,,952,12,/blog/kashmir-honeymoon-guide,2733,17,WIN,2733,17,WIN
+/blog/kashmir-in-january-2027,blog,,2673,12,/blog/kashmir-in-january,2685,13,WIN,2685,13,WIN
+/blog/kashmir-railway-station,blog,,2656,12,/blog/srinagar-railway-station-guide,,,NEW,1560,12,TRAIL-WORDS
+/blog/kashmir-tour-packages-2027-best-itineraries-seasons-and-booking-guide-by-stay-pattern,blog,,2572,12,/tour-packages/kashmir,6141,30,WIN,6141,30,WIN
+/blog/kashmir-tourism,blog,,2203,12,/kashmir-tourism,2756,8,TRAIL-FAQ,2995,12,WIN
+/blog/kashmir-travel-faqs,blog,,7997,12,/kashmir-faq/kashmir-tour-packages,5973,119,TRAIL-WORDS,5973,119,TRAIL-WORDS
+/blog/kashmir-travel-faqs-part-2,blog,,11972,12,/kashmir-faq/journey-from-india,8195,192,TRAIL-WORDS,8195,192,TRAIL-WORDS
+/blog/kashmir-trip-cost-2026-27,blog,,3114,12,/blog/kashmir-trip-cost-guide,2650,13,TRAIL-WORDS,2994,13,TRAIL-WORDS
+/blog/kashmir-trip-cost-in-2027,blog,,2886,12,/blog/kashmir-trip-cost-guide,2650,13,TRAIL-WORDS,2994,13,WIN
+/blog/kashmir-trip-package,blog,,1981,12,/tour-packages/kashmir,6141,30,WIN,6141,30,WIN
+/blog/kashmir-vs-manali,blog,,2857,12,/blog/kashmir-vs-shimla-manali,1351,8,TRAIL-BOTH,1858,12,TRAIL-WORDS
+/blog/khyber-resort-gulmarg-packages-2026-exclusive-luxury,blog,,1308,12,/blog/luxury-hotels-in-kashmir,4197,24,WIN,4197,24,WIN
+/blog/leh-tourism-package,blog,,3031,12,/tour-packages/ladakh,2769,29,TRAIL-WORDS,2769,29,TRAIL-WORDS
+/blog/luxury-kashmir-tour-packages-2027,blog,,3010,12,/luxury-tour-packages/kashmir,2115,15,TRAIL-WORDS,2436,15,TRAIL-WORDS
+/blog/new-year-in-kashmir-2027-snow-celebrations-hotels-packages,blog,,2970,12,/blog/kashmir-christmas-new-year-trip,3294,16,WIN,3294,16,WIN
+/blog/ski-package-holidays,blog,,1987,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/blog/ski-packages-in-gulmarg,blog,,1956,12,/blog/gulmarg-skiing-and-snow-activities,4505,33,WIN,4505,33,WIN
+/blog/snowfall-in-kashmir-2026-27,blog,,2094,12,/blog/kashmir-in-winter-snow-trip-guide,2926,21,WIN,2926,21,WIN
+/blog/srinagar-airport-to-gulmarg-taxi,blog,,2223,12,/blog/srinagar-to-gulmarg-taxi,5255,27,WIN,5255,27,WIN
+/blog/srinagar-local-sightseeing-taxi,blog,,1701,12,/blog/kashmir-taxi-guide,3713,31,WIN,3713,31,WIN
+/blog/srinagar-to-gulmarg-gondola-ride-guide,blog,,2201,12,/blog/srinagar-to-gulmarg-taxi,5255,27,WIN,5255,27,WIN
+/blog/srinagar-to-gulmarg-taxi-fare-2027,blog,,1732,12,/blog/srinagar-to-gulmarg-taxi,5255,27,WIN,5255,27,WIN
+/blog/srinagar-to-pahalgam-taxi-fare-2027,blog,,1722,12,/blog/srinagar-to-pahalgam-taxi,4244,27,WIN,4244,27,WIN
+/blog/srinagar-to-sonamarg-taxi-fare-2027,blog,,1888,12,/blog/srinagar-to-sonamarg-taxi,3938,27,WIN,3938,27,WIN
+/blog/srinagar-weather-what-travelers-should-know-before-visiting-kashmir,blog,,1952,12,/kashmir-tourism/srinagar/best-time-to-visit,1317,12,TRAIL-WORDS,1612,12,TRAIL-WORDS
+/blog/taxi-services-in-srinagar,blog,,2486,12,/blog/srinagar-airport-taxi,1909,10,TRAIL-BOTH,2188,12,TRAIL-WORDS
+/blog/the-ultimate-7-day-kashmir-circuit,blog,,770,12,/blog/kashmir-7-day-itinerary,4710,34,WIN,4710,34,WIN
+/blog/things-to-do-in-kashmir,blog,,939,12,/kashmir-tourism/things-to-do,2103,27,WIN,2103,27,WIN
+/blog/urbania-in-kashmir,blog,,3162,12,/blog/tempo-traveller-in-kashmir,3670,26,WIN,3670,26,WIN
+/blog/weather-in-kashmir,blog,,2585,12,/blog/best-time-to-visit-kashmir,3108,17,WIN,3108,17,WIN
+/blog/who-arranges-ski-and-rafting-tours-in-kashmir,blog,,1440,12,/adventure-tour-packages/kashmir,2629,18,WIN,2629,18,WIN
+/blog/winter-snowfall-guide-2026-27,blog,,2182,0,/blog/kashmir-in-winter-snow-trip-guide,2926,21,WIN,2926,21,WIN
+/cabs,page,,490,0,UTILITY,,,UTILITY,,,UTILITY
+/cancellation-policy,page,,378,0,UTILITY,,,UTILITY,,,UTILITY
+/careers,page,,758,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/crm-associate-po40,careers,,118,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/general-manager-operations-h4gl,careers,,140,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/hotel-reservation-executive-stay-pattern,careers,,466,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/house-keeping-executive-t1at,careers,,197,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/multi-cuisine-chef-muzc,careers,,148,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/reservation-executive-tiie,careers,,130,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/sales-manager-3qs2,careers,,114,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/senior-travel-consultant,careers,,147,0,UTILITY,,,UTILITY,,,UTILITY
+/careers/tour-executive-stay-pattern,careers,,462,0,UTILITY,,,UTILITY,,,UTILITY
+/contact,page,,131,0,UTILITY,,,UTILITY,,,UTILITY
+/destinations,page,,553,0,UTILITY,,,UTILITY,,,UTILITY
+/destinations/achabal-8kyh,destinations,,312,12,/blog/achabal-garden-kashmir-guide,1485,8,TRAIL-FAQ,1608,12,WIN
+/destinations/aru-valley-djvb,destinations,,243,12,/kashmir-tourism/pahalgam/places-to-visit/aru-valley,2948,13,WIN,2948,13,WIN
+/destinations/astan-marg-79ws,destinations,,300,12,/blog/paragliding-in-kashmir,1974,11,TRAIL-FAQ,2015,12,WIN
+/destinations/bagh-e-gul-e-dawood-chrysanthemum-garden-srinagar-rwyd,destinations,,273,12,/blog/harwan-chrysanthemum-garden-srinagar,,,MISSING,1279,10,TRAIL-FAQ
+/destinations/bangus-valley,destinations,,219,12,/blog/bangus-valley-kashmir-guide,1297,8,TRAIL-FAQ,1420,12,WIN
+/destinations/botanical-garden-p15p,destinations,,278,12,/kashmir-tourism/srinagar/places-to-visit/indira-gandhi-tulip-garden,3607,22,WIN,3607,22,WIN
+/destinations/chashme-shahi-qoro,destinations,,271,12,/kashmir-tourism/srinagar/places-to-visit/mughal-gardens,4568,27,WIN,4568,27,WIN
+/destinations/dargah-hazratbal-4hua,destinations,,285,12,/kashmir-tourism/srinagar/places-to-visit/hazratbal-shrine,3519,16,WIN,3519,16,WIN
+/destinations/dastgeer-sahib-shrine-072e,destinations,,266,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/destinations/doodhpathri,destinations,,208,12,/kashmir-tourism/doodhpathri,1101,14,WIN,1101,14,WIN
+/destinations/faqir-gujri-9cmk,destinations,,278,12,MISSING,,,MISSING,,,MISSING
+/destinations/gulmarg,destinations,,395,12,/kashmir-tourism/gulmarg,2944,20,WIN,2944,20,WIN
+/destinations/gurez,destinations,,224,12,/kashmir-tourism/gurez,2475,20,WIN,2475,20,WIN
+/destinations/hari-parbat-fort-4a3f,destinations,,178,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/destinations/harwan-garden-syuf,destinations,,257,12,/blog/harwan-chrysanthemum-garden-srinagar,,,MISSING,1279,10,TRAIL-FAQ
+/destinations/indira-gandhi-memorial-tulip-garden-vav7,destinations,,299,12,/kashmir-tourism/srinagar/places-to-visit/indira-gandhi-tulip-garden,3607,22,WIN,3607,22,WIN
+/destinations/jamia-masjid-srinagar,destinations,,338,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/destinations/khanqah-e-moula-shah-e-hamdan-shrine-uaea,destinations,,409,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/destinations/makhdoom-sahab-shrine-2ix1,destinations,,286,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/destinations/manasbal-lake-0nm9,destinations,,317,12,/blog/manasbal-lake-kashmir-guide,,,MISSING,1295,10,TRAIL-FAQ
+/destinations/nigeen-lake-rnmd,destinations,,381,12,/blog/nigeen-lake-houseboats,4636,30,WIN,4636,30,WIN
+/destinations/nishat-garden-klio,destinations,,252,12,/kashmir-tourism/srinagar/places-to-visit/mughal-gardens,4568,27,WIN,4568,27,WIN
+/destinations/pahalgam,destinations,,262,12,/kashmir-tourism/pahalgam,2597,20,WIN,2597,20,WIN
+/destinations/pari-mahal-usok,destinations,,263,12,/kashmir-tourism/srinagar/places-to-visit/mughal-gardens,4568,27,WIN,4568,27,WIN
+/destinations/patnitop-caxi,destinations,,284,12,/kashmir-tourism/patnitop,943,11,TRAIL-FAQ,943,12,WIN
+/destinations/shalimar-garden-mpj5,destinations,,156,12,/kashmir-tourism/srinagar/places-to-visit/shalimar-bagh,3972,15,WIN,3972,15,WIN
+/destinations/shankaracharya-temple-kjgt,destinations,,260,12,/kashmir-tourism/srinagar/places-to-visit/shankaracharya-temple,3708,16,WIN,3708,16,WIN
+/destinations/sinthan-top-st1y,destinations,,248,12,/blog/sinthan-top-travel-guide,1377,8,TRAIL-FAQ,1503,12,WIN
+/destinations/sonamarg,destinations,,402,12,/kashmir-tourism/sonamarg,2725,19,WIN,2725,19,WIN
+/destinations/srinagar-x79j,destinations,,481,12,/kashmir-tourism/srinagar,2746,17,WIN,2746,17,WIN
+/destinations/the-budshah-tomb-ybql,destinations,,245,12,/blog/old-srinagar-heritage-walk,2809,17,WIN,2809,17,WIN
+/destinations/wayil-x5f2,destinations,,250,12,MISSING,,,MISSING,,,MISSING
+/destinations/zojila-pass-6ghy,destinations,,251,12,/kashmir-tourism/sonamarg/places-to-visit/zojila-pass,1702,8,TRAIL-FAQ,1836,12,WIN
+/hotels,page,,751,0,UTILITY,,,UTILITY,,,UTILITY
+/hotels/alpine-ridge,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/arco-hotels-and-resorts-sonmarg,hotels,,74,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/baisaran-pahalgam,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/country-inn-suites-by-radisson-sonamarg,hotels,,80,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/eden-resorts-spa,hotels,,71,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/fortune-resort-heevan-srinagar,hotels,,71,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/four-points-by-sheraton-sonmarg-resort,hotels,,77,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/four-points-by-sheraton-srinagar,hotels,,74,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/glamping-by-stay-pattern,hotels,,71,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/golden-tulip-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/grand-boulevard-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/grand-cliff-by-stay-pattern,hotels,,74,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/grand-mumtaz-resort-gulmarg,hotels,,69,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/hazaar-dastaan-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/heevan-villas-sonamarg,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/hilltop-hotel-gulmarg,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/hotel-heevan-pahalgam,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/hotel-heevan-retreat,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/hotel-the-dewan-by-royal-naqash,hotels,,77,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/kareem-residency-srinagar,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/kashmir-mahal,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/khaleel-palace,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/khyber-himalayan-resort-gulmarg,hotels,,77,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/kolahoi-green-heights,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/lalit-grand-palace-srinagar,hotels,,71,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/lemon-tree-hotel-srinagar,hotels,,71,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/mountview-pahalgam,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/north-cliff-cafe-and-retreat,hotels,,74,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/pine-spring-resort,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/qayaam-gah,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/radisson-collection-hotel-spa-riverfront-srinagar,hotels,,80,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/radisson-golf-resort-pahalgam,hotels,,77,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/radisson-hotel-sonamarg,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/radisson-hotel-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/rah-bagh-by-the-orchard-luxury-boutique-hotel,hotels,,83,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/ramada-encore-by-wyndham-rajbagh-srinagar,hotels,,77,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/regenta-central-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/riverdale-by-stay-pattern,hotels,,71,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/roof-top-by-stay-pattern,hotels,,74,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/rosewood-hotel,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/royal-grandiose,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/royal-saffron,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/sarovar-portico-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/sarovar-premiere-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/sentosa-cove-hotel,hotels,,69,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/shaw-inn-by-stay-pattern-dal-lake,hotels,,1386,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/snowland-hotel-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/taj-dal-view-srinagar,hotels,,72,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/the-hermitage-by-grand-resorts,hotels,,74,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/the-kabo,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/the-meerz-hotel,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/the-solar-residency,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/vintage-gulmarg,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/vintage-hotel-srinagar,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/walnut-creek,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/welcome-resort,hotels,,65,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/welcomhotel-by-itc-hotels-pine-n-peak-pahalgam,hotels,,83,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/hotels/white-water-resorts,hotels,,68,0,MISSING-HOTEL,,,MISSING-HOTEL,,,MISSING-HOTEL
+/kashmir-tour-packages,page,,299,0,/tour-packages/kashmir,6141,30,WIN,6141,30,WIN
+/kashmir-tour-packages/10-days,kashmir-tour-packages,,1363,10,/blog/kashmir-10-day-itinerary,3521,14,WIN,3521,14,WIN
+/kashmir-tour-packages/15-days,kashmir-tour-packages,,1352,10,/blog/kashmir-ladakh-combo-trip,4509,24,WIN,4509,24,WIN
+/kashmir-tour-packages/3-nights-4-days,kashmir-tour-packages,,1358,10,/tour-packages/kashmir/3-nights-4-days,3659,27,WIN,3659,27,WIN
+/kashmir-tour-packages/4-nights-5-days,kashmir-tour-packages,,1343,10,/tour-packages/kashmir/4-nights-5-days,3582,27,WIN,3582,27,WIN
+/kashmir-tour-packages/5-nights-6-days,kashmir-tour-packages,,1351,10,/tour-packages/kashmir/5-nights-6-days,3677,27,WIN,3677,27,WIN
+/kashmir-tour-packages/6-nights-7-days,kashmir-tour-packages,,1364,10,/tour-packages/kashmir/6-nights-7-days,2956,22,WIN,2956,22,WIN
+/kashmir-tour-packages/7-nights-8-days,kashmir-tour-packages,,1361,10,/blog/kashmir-7-day-itinerary,4710,34,WIN,4710,34,WIN
+/kashmir-tour-packages/anniversary,kashmir-tour-packages,,1227,10,/honeymoon-packages/kashmir,3839,31,WIN,3839,31,WIN
+/kashmir-tour-packages/autumn,kashmir-tour-packages,,1127,10,/blog/kashmir-in-autumn,2496,13,WIN,2496,13,WIN
+/kashmir-tour-packages/budget,kashmir-tour-packages,,1246,10,/budget-tour-packages/kashmir,4264,23,WIN,4264,23,WIN
+/kashmir-tour-packages/by-train,kashmir-tour-packages,,1263,10,/blog/kashmir-by-train-from-delhi,1683,13,WIN,1981,14,WIN
+/kashmir-tour-packages/doodhpathri,kashmir-tour-packages,,1313,10,/blog/doodhpathri-travel-guide,2146,11,WIN,2146,11,WIN
+/kashmir-tour-packages/family-with-flight,kashmir-tour-packages,,1255,10,/family-packages/kashmir,2570,14,WIN,2570,14,WIN
+/kashmir-tour-packages/for-1-person,kashmir-tour-packages,,1292,10,/solo-tour-packages/kashmir,2044,17,WIN,2044,17,WIN
+/kashmir-tour-packages/for-2-persons,kashmir-tour-packages,,1254,10,/honeymoon-packages/kashmir,3839,31,WIN,3839,31,WIN
+/kashmir-tour-packages/for-3-persons,kashmir-tour-packages,,1261,10,/family-packages/kashmir,2570,14,WIN,2570,14,WIN
+/kashmir-tour-packages/for-4-persons,kashmir-tour-packages,,1249,10,/family-packages/kashmir,2570,14,WIN,2570,14,WIN
+/kashmir-tour-packages/for-couples,kashmir-tour-packages,,1296,11,/honeymoon-packages/kashmir,3839,31,WIN,3839,31,WIN
+/kashmir-tour-packages/for-family,kashmir-tour-packages,,1335,11,/family-packages/kashmir,2570,14,WIN,2570,14,WIN
+/kashmir-tour-packages/friends,kashmir-tour-packages,,1253,10,/friends-packages/kashmir,1177,3,TRAIL-BOTH,1477,11,WIN
+/kashmir-tour-packages/from-agartala,kashmir-tour-packages,,1975,14,/tour-packages/from-agartala-to-kashmir,2097,6,TRAIL-FAQ,2097,9,TRAIL-FAQ
+/kashmir-tour-packages/from-agra,kashmir-tour-packages,,2024,14,/tour-packages/from-agra-to-kashmir,2196,6,TRAIL-FAQ,2196,13,TRAIL-FAQ
+/kashmir-tour-packages/from-agra-by-train,kashmir-tour-packages,by-train,2039,15,/tour-packages/from-agra-to-kashmir,2196,6,TRAIL-FAQ,2196,13,TRAIL-FAQ
+/kashmir-tour-packages/from-ahmedabad,kashmir-tour-packages,,2035,14,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ahmedabad-by-flight,kashmir-tour-packages,by-flight,2057,15,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ahmedabad-by-train,kashmir-tour-packages,by-train,2050,15,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ahmedabad-for-couple,kashmir-tour-packages,for-couple,2034,14,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ahmedabad-for-family,kashmir-tour-packages,for-family,2025,15,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ahmedabad-honeymoon,kashmir-tour-packages,honeymoon,2030,15,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ahmedabad-price,kashmir-tour-packages,price,1882,14,/tour-packages/from-ahmedabad-to-kashmir,2749,10,TRAIL-FAQ,2749,15,WIN
+/kashmir-tour-packages/from-ajmer,kashmir-tour-packages,,1982,14,/blog/kashmir-tour-packages-from-ajmer,2019,9,TRAIL-FAQ,2171,14,WIN
+/kashmir-tour-packages/from-aligarh,kashmir-tour-packages,,2007,14,NOCITY aligarh,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-alwar,kashmir-tour-packages,,1982,14,NOCITY alwar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-ambala,kashmir-tour-packages,,2013,14,NOCITY ambala,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-amritsar,kashmir-tour-packages,,2048,14,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-amritsar-by-flight,kashmir-tour-packages,by-flight,2070,15,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-amritsar-by-train,kashmir-tour-packages,by-train,2063,15,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-amritsar-for-couple,kashmir-tour-packages,for-couple,2047,14,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-amritsar-for-family,kashmir-tour-packages,for-family,2038,15,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-amritsar-honeymoon,kashmir-tour-packages,honeymoon,2043,15,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-amritsar-price,kashmir-tour-packages,price,1893,14,/tour-packages/from-amritsar-to-kashmir,2954,10,TRAIL-FAQ,2954,15,WIN
+/kashmir-tour-packages/from-aurangabad,kashmir-tour-packages,,1984,14,/blog/kashmir-tour-packages-from-aurangabad,1979,9,TRAIL-BOTH,2124,14,WIN
+/kashmir-tour-packages/from-bareilly,kashmir-tour-packages,,2007,14,NOCITY bareilly,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-bathinda,kashmir-tour-packages,,2012,14,NOCITY bathinda,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-belagavi,kashmir-tour-packages,,1981,14,NOCITY belagavi,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-bengaluru,kashmir-tour-packages,,2035,14,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bengaluru-by-flight,kashmir-tour-packages,by-flight,2057,15,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bengaluru-by-train,kashmir-tour-packages,by-train,2050,15,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bengaluru-for-couple,kashmir-tour-packages,for-couple,2034,14,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bengaluru-for-family,kashmir-tour-packages,for-family,2025,15,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bengaluru-honeymoon,kashmir-tour-packages,honeymoon,2030,15,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bengaluru-price,kashmir-tour-packages,price,1884,14,/tour-packages/from-bangalore-to-kashmir,2795,10,TRAIL-FAQ,2795,15,WIN
+/kashmir-tour-packages/from-bhagalpur,kashmir-tour-packages,,1980,14,NOCITY bhagalpur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-bhavnagar,kashmir-tour-packages,,1988,14,NOCITY bhavnagar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-bhopal,kashmir-tour-packages,,2035,14,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhopal-by-flight,kashmir-tour-packages,by-flight,2057,15,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhopal-by-train,kashmir-tour-packages,by-train,2050,15,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhopal-for-couple,kashmir-tour-packages,for-couple,2034,14,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhopal-for-family,kashmir-tour-packages,for-family,2025,15,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhopal-honeymoon,kashmir-tour-packages,honeymoon,2030,15,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhopal-price,kashmir-tour-packages,price,1880,14,/tour-packages/from-bhopal-to-kashmir,3778,16,WIN,3778,16,WIN
+/kashmir-tour-packages/from-bhubaneswar,kashmir-tour-packages,,2032,14,/tour-packages/from-bhubaneswar-to-kashmir,2131,6,TRAIL-FAQ,2131,15,WIN
+/kashmir-tour-packages/from-bhubaneswar-by-flight,kashmir-tour-packages,by-flight,2054,15,/tour-packages/from-bhubaneswar-to-kashmir,2131,6,TRAIL-FAQ,2131,15,WIN
+/kashmir-tour-packages/from-bhubaneswar-for-couple,kashmir-tour-packages,for-couple,2031,14,/tour-packages/from-bhubaneswar-to-kashmir,2131,6,TRAIL-FAQ,2131,15,WIN
+/kashmir-tour-packages/from-bhubaneswar-for-family,kashmir-tour-packages,for-family,2022,15,/tour-packages/from-bhubaneswar-to-kashmir,2131,6,TRAIL-FAQ,2131,15,WIN
+/kashmir-tour-packages/from-bhubaneswar-honeymoon,kashmir-tour-packages,honeymoon,2027,15,/tour-packages/from-bhubaneswar-to-kashmir,2131,6,TRAIL-FAQ,2131,15,WIN
+/kashmir-tour-packages/from-bhubaneswar-price,kashmir-tour-packages,price,1881,14,/tour-packages/from-bhubaneswar-to-kashmir,2131,6,TRAIL-FAQ,2131,15,WIN
+/kashmir-tour-packages/from-bikaner,kashmir-tour-packages,,1982,14,NOCITY bikaner,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-bilaspur,kashmir-tour-packages,,1981,14,NOCITY bilaspur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-chandigarh,kashmir-tour-packages,,2044,14,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chandigarh-by-flight,kashmir-tour-packages,by-flight,2066,15,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chandigarh-by-train,kashmir-tour-packages,by-train,2059,15,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chandigarh-for-couple,kashmir-tour-packages,for-couple,2043,14,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chandigarh-for-family,kashmir-tour-packages,for-family,2034,15,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chandigarh-honeymoon,kashmir-tour-packages,honeymoon,2039,15,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chandigarh-price,kashmir-tour-packages,price,1893,14,/tour-packages/from-chandigarh-to-kashmir,2157,6,TRAIL-FAQ,2157,15,WIN
+/kashmir-tour-packages/from-chennai,kashmir-tour-packages,,2029,14,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-chennai-by-flight,kashmir-tour-packages,by-flight,2051,15,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-chennai-by-train,kashmir-tour-packages,by-train,2044,15,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-chennai-for-couple,kashmir-tour-packages,for-couple,2028,14,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-chennai-for-family,kashmir-tour-packages,for-family,2019,15,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-chennai-honeymoon,kashmir-tour-packages,honeymoon,2024,15,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-chennai-price,kashmir-tour-packages,price,1874,14,/tour-packages/from-chennai-to-kashmir,2875,10,TRAIL-FAQ,2875,15,WIN
+/kashmir-tour-packages/from-coimbatore,kashmir-tour-packages,,2027,14,/tour-packages/from-coimbatore-to-kashmir,2177,6,TRAIL-FAQ,2177,15,WIN
+/kashmir-tour-packages/from-coimbatore-by-flight,kashmir-tour-packages,by-flight,2049,15,/tour-packages/from-coimbatore-to-kashmir,2177,6,TRAIL-FAQ,2177,15,WIN
+/kashmir-tour-packages/from-coimbatore-for-couple,kashmir-tour-packages,for-couple,2026,14,/tour-packages/from-coimbatore-to-kashmir,2177,6,TRAIL-FAQ,2177,15,WIN
+/kashmir-tour-packages/from-coimbatore-for-family,kashmir-tour-packages,for-family,2017,15,/tour-packages/from-coimbatore-to-kashmir,2177,6,TRAIL-FAQ,2177,15,WIN
+/kashmir-tour-packages/from-coimbatore-honeymoon,kashmir-tour-packages,honeymoon,2022,15,/tour-packages/from-coimbatore-to-kashmir,2177,6,TRAIL-FAQ,2177,15,WIN
+/kashmir-tour-packages/from-coimbatore-price,kashmir-tour-packages,price,1872,14,/tour-packages/from-coimbatore-to-kashmir,2177,6,TRAIL-FAQ,2177,15,WIN
+/kashmir-tour-packages/from-cuttack,kashmir-tour-packages,,1985,14,NOCITY cuttack,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-dehradun,kashmir-tour-packages,,2048,14,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-dehradun-by-flight,kashmir-tour-packages,by-flight,2070,15,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-dehradun-by-train,kashmir-tour-packages,by-train,2063,15,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-dehradun-for-couple,kashmir-tour-packages,for-couple,2047,14,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-dehradun-for-family,kashmir-tour-packages,for-family,2038,15,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-dehradun-honeymoon,kashmir-tour-packages,honeymoon,2043,15,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-dehradun-price,kashmir-tour-packages,price,1897,14,/tour-packages/from-dehradun-to-kashmir,2173,6,TRAIL-FAQ,2173,15,WIN
+/kashmir-tour-packages/from-delhi,kashmir-tour-packages,,2043,14,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-delhi-by-flight,kashmir-tour-packages,by-flight,2065,15,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-delhi-by-train,kashmir-tour-packages,by-train,2058,15,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-delhi-for-couple,kashmir-tour-packages,for-couple,2042,14,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-delhi-for-family,kashmir-tour-packages,for-family,2033,15,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-delhi-honeymoon,kashmir-tour-packages,honeymoon,2038,15,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-delhi-price,kashmir-tour-packages,price,1892,14,/tour-packages/from-delhi-to-kashmir,3061,11,TRAIL-FAQ,3061,16,WIN
+/kashmir-tour-packages/from-dhanbad,kashmir-tour-packages,,1979,14,NOCITY dhanbad,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-dibrugarh,kashmir-tour-packages,,1973,14,NOCITY dibrugarh,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-durgapur,kashmir-tour-packages,,1981,14,NOCITY durgapur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-faridabad,kashmir-tour-packages,,2013,14,NOCITY faridabad,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-gandhinagar,kashmir-tour-packages,,1987,14,NOCITY gandhinagar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-gangtok,kashmir-tour-packages,,1970,14,/tour-packages/from-gangtok-to-kashmir,2160,6,TRAIL-FAQ,2160,9,TRAIL-FAQ
+/kashmir-tour-packages/from-gaya,kashmir-tour-packages,,1979,14,NOCITY gaya,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-ghaziabad,kashmir-tour-packages,,2012,14,NOCITY ghaziabad,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-goa,kashmir-tour-packages,,2013,14,/tour-packages/from-goa-to-kashmir,2146,6,TRAIL-FAQ,2146,15,WIN
+/kashmir-tour-packages/from-goa-by-flight,kashmir-tour-packages,by-flight,2035,15,/tour-packages/from-goa-to-kashmir,2146,6,TRAIL-FAQ,2146,15,WIN
+/kashmir-tour-packages/from-goa-for-couple,kashmir-tour-packages,for-couple,2012,14,/tour-packages/from-goa-to-kashmir,2146,6,TRAIL-FAQ,2146,15,WIN
+/kashmir-tour-packages/from-goa-for-family,kashmir-tour-packages,for-family,2003,15,/tour-packages/from-goa-to-kashmir,2146,6,TRAIL-FAQ,2146,15,WIN
+/kashmir-tour-packages/from-goa-honeymoon,kashmir-tour-packages,honeymoon,2008,15,/tour-packages/from-goa-to-kashmir,2146,6,TRAIL-FAQ,2146,15,WIN
+/kashmir-tour-packages/from-goa-price,kashmir-tour-packages,price,1862,14,/tour-packages/from-goa-to-kashmir,2146,6,TRAIL-FAQ,2146,15,WIN
+/kashmir-tour-packages/from-gorakhpur,kashmir-tour-packages,,2007,14,NOCITY gorakhpur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-gurgaon,kashmir-tour-packages,,2013,14,/tour-packages/from-gurgaon-to-kashmir,2186,6,TRAIL-FAQ,2186,9,TRAIL-FAQ
+/kashmir-tour-packages/from-guwahati,kashmir-tour-packages,,2025,14,/tour-packages/from-guwahati-to-kashmir,3864,17,WIN,3864,17,WIN
+/kashmir-tour-packages/from-guwahati-by-flight,kashmir-tour-packages,by-flight,2047,15,/tour-packages/from-guwahati-to-kashmir,3864,17,WIN,3864,17,WIN
+/kashmir-tour-packages/from-guwahati-for-couple,kashmir-tour-packages,for-couple,2024,14,/tour-packages/from-guwahati-to-kashmir,3864,17,WIN,3864,17,WIN
+/kashmir-tour-packages/from-guwahati-for-family,kashmir-tour-packages,for-family,2015,15,/tour-packages/from-guwahati-to-kashmir,3864,17,WIN,3864,17,WIN
+/kashmir-tour-packages/from-guwahati-honeymoon,kashmir-tour-packages,honeymoon,2020,15,/tour-packages/from-guwahati-to-kashmir,3864,17,WIN,3864,17,WIN
+/kashmir-tour-packages/from-guwahati-price,kashmir-tour-packages,price,1874,14,/tour-packages/from-guwahati-to-kashmir,3864,17,WIN,3864,17,WIN
+/kashmir-tour-packages/from-gwalior,kashmir-tour-packages,,1994,14,NOCITY gwalior,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-haridwar,kashmir-tour-packages,,1989,14,NOCITY haridwar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-hisar,kashmir-tour-packages,,2018,14,NOCITY hisar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-howrah,kashmir-tour-packages,,1986,14,NOCITY howrah,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-hubballi,kashmir-tour-packages,,1981,14,NOCITY hubballi,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-hyderabad,kashmir-tour-packages,,2039,14,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-hyderabad-by-flight,kashmir-tour-packages,by-flight,2061,15,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-hyderabad-by-train,kashmir-tour-packages,by-train,2054,15,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-hyderabad-for-couple,kashmir-tour-packages,for-couple,2038,14,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-hyderabad-for-family,kashmir-tour-packages,for-family,2029,15,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-hyderabad-honeymoon,kashmir-tour-packages,honeymoon,2034,15,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-hyderabad-price,kashmir-tour-packages,price,1888,14,/tour-packages/from-hyderabad-to-kashmir,2671,9,TRAIL-FAQ,2671,15,WIN
+/kashmir-tour-packages/from-imphal,kashmir-tour-packages,,1970,14,/tour-packages/from-imphal-to-kashmir,2121,6,TRAIL-FAQ,2121,9,TRAIL-FAQ
+/kashmir-tour-packages/from-india,kashmir-tour-packages,,1290,10,NOCITY india,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-indore,kashmir-tour-packages,,2035,14,/tour-packages/from-indore-to-kashmir,3115,14,WIN,3115,15,WIN
+/kashmir-tour-packages/from-indore-by-flight,kashmir-tour-packages,by-flight,2057,15,/tour-packages/from-indore-to-kashmir,3115,14,TRAIL-FAQ,3115,15,WIN
+/kashmir-tour-packages/from-indore-by-train,kashmir-tour-packages,by-train,2050,15,/tour-packages/from-indore-to-kashmir,3115,14,TRAIL-FAQ,3115,15,WIN
+/kashmir-tour-packages/from-indore-for-couple,kashmir-tour-packages,for-couple,2034,14,/tour-packages/from-indore-to-kashmir,3115,14,WIN,3115,15,WIN
+/kashmir-tour-packages/from-indore-for-family,kashmir-tour-packages,for-family,2025,15,/tour-packages/from-indore-to-kashmir,3115,14,TRAIL-FAQ,3115,15,WIN
+/kashmir-tour-packages/from-indore-honeymoon,kashmir-tour-packages,honeymoon,2030,15,/tour-packages/from-indore-to-kashmir,3115,14,TRAIL-FAQ,3115,15,WIN
+/kashmir-tour-packages/from-indore-price,kashmir-tour-packages,price,1880,14,/tour-packages/from-indore-to-kashmir,3115,14,WIN,3115,15,WIN
+/kashmir-tour-packages/from-jabalpur,kashmir-tour-packages,,1994,14,NOCITY jabalpur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-jaipur,kashmir-tour-packages,,2041,14,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jaipur-by-flight,kashmir-tour-packages,by-flight,2063,15,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jaipur-by-train,kashmir-tour-packages,by-train,2056,15,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jaipur-for-couple,kashmir-tour-packages,for-couple,2040,14,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jaipur-for-family,kashmir-tour-packages,for-family,2031,15,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jaipur-honeymoon,kashmir-tour-packages,honeymoon,2036,15,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jaipur-price,kashmir-tour-packages,price,1890,14,/tour-packages/from-jaipur-to-kashmir,2736,10,TRAIL-FAQ,2736,15,WIN
+/kashmir-tour-packages/from-jalandhar,kashmir-tour-packages,,2012,14,/tour-packages/from-jalandhar-to-kashmir,2164,6,TRAIL-FAQ,2164,10,TRAIL-FAQ
+/kashmir-tour-packages/from-jammu,kashmir-tour-packages,,2031,14,/tour-packages/from-jammu-to-kashmir,2144,6,TRAIL-FAQ,2144,15,WIN
+/kashmir-tour-packages/from-jammu-by-flight,kashmir-tour-packages,by-flight,2053,15,/tour-packages/from-jammu-to-kashmir,2144,6,TRAIL-FAQ,2144,15,WIN
+/kashmir-tour-packages/from-jammu-for-couple,kashmir-tour-packages,for-couple,2030,14,/tour-packages/from-jammu-to-kashmir,2144,6,TRAIL-FAQ,2144,15,WIN
+/kashmir-tour-packages/from-jammu-for-family,kashmir-tour-packages,for-family,2021,15,/tour-packages/from-jammu-to-kashmir,2144,6,TRAIL-FAQ,2144,15,WIN
+/kashmir-tour-packages/from-jammu-honeymoon,kashmir-tour-packages,honeymoon,2026,15,/tour-packages/from-jammu-to-kashmir,2144,6,TRAIL-FAQ,2144,15,WIN
+/kashmir-tour-packages/from-jammu-price,kashmir-tour-packages,price,1880,14,/tour-packages/from-jammu-to-kashmir,2144,6,TRAIL-FAQ,2144,15,WIN
+/kashmir-tour-packages/from-jamshedpur,kashmir-tour-packages,,1980,14,NOCITY jamshedpur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-jodhpur,kashmir-tour-packages,,1981,14,NOCITY jodhpur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-kannur,kashmir-tour-packages,,1982,14,NOCITY kannur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-kanpur,kashmir-tour-packages,,2012,14,/tour-packages/from-kanpur-to-kashmir,2137,6,TRAIL-FAQ,2137,9,TRAIL-FAQ
+/kashmir-tour-packages/from-karnal,kashmir-tour-packages,,2018,14,NOCITY karnal,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-kashmir,kashmir-tour-packages,,1265,10,NOCITY kashmir,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-kochi,kashmir-tour-packages,,2015,14,/tour-packages/from-kochi-to-kashmir,2748,10,TRAIL-FAQ,2748,15,WIN
+/kashmir-tour-packages/from-kochi-by-flight,kashmir-tour-packages,by-flight,2037,15,/tour-packages/from-kochi-to-kashmir,2748,10,TRAIL-FAQ,2748,15,WIN
+/kashmir-tour-packages/from-kochi-for-couple,kashmir-tour-packages,for-couple,2014,14,/tour-packages/from-kochi-to-kashmir,2748,10,TRAIL-FAQ,2748,15,WIN
+/kashmir-tour-packages/from-kochi-for-family,kashmir-tour-packages,for-family,2005,15,/tour-packages/from-kochi-to-kashmir,2748,10,TRAIL-FAQ,2748,15,WIN
+/kashmir-tour-packages/from-kochi-honeymoon,kashmir-tour-packages,honeymoon,2010,15,/tour-packages/from-kochi-to-kashmir,2748,10,TRAIL-FAQ,2748,15,WIN
+/kashmir-tour-packages/from-kochi-price,kashmir-tour-packages,price,1860,14,/tour-packages/from-kochi-to-kashmir,2748,10,TRAIL-FAQ,2748,15,WIN
+/kashmir-tour-packages/from-kolhapur,kashmir-tour-packages,,1984,14,NOCITY kolhapur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-kolkata,kashmir-tour-packages,,2045,14,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kolkata-by-flight,kashmir-tour-packages,by-flight,2067,15,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kolkata-by-train,kashmir-tour-packages,by-train,2060,15,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kolkata-for-couple,kashmir-tour-packages,for-couple,2044,14,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kolkata-for-family,kashmir-tour-packages,for-family,2035,15,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kolkata-honeymoon,kashmir-tour-packages,honeymoon,2040,15,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kolkata-price,kashmir-tour-packages,price,1894,14,/tour-packages/from-kolkata-to-kashmir,2740,10,TRAIL-FAQ,2740,15,WIN
+/kashmir-tour-packages/from-kota,kashmir-tour-packages,,1987,14,NOCITY kota,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-kozhikode,kashmir-tour-packages,,1981,14,NOCITY kozhikode,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-lucknow,kashmir-tour-packages,,2066,14,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-lucknow-by-flight,kashmir-tour-packages,by-flight,2088,15,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-lucknow-by-train,kashmir-tour-packages,by-train,2081,15,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-lucknow-for-couple,kashmir-tour-packages,for-couple,2065,14,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-lucknow-for-family,kashmir-tour-packages,for-family,2056,15,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-lucknow-honeymoon,kashmir-tour-packages,honeymoon,2061,15,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-lucknow-price,kashmir-tour-packages,price,1915,14,/tour-packages/from-lucknow-to-kashmir,3066,13,TRAIL-FAQ,3066,15,WIN
+/kashmir-tour-packages/from-ludhiana,kashmir-tour-packages,,2048,14,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-ludhiana-by-flight,kashmir-tour-packages,by-flight,2070,15,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-ludhiana-by-train,kashmir-tour-packages,by-train,2063,15,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-ludhiana-for-couple,kashmir-tour-packages,for-couple,2047,14,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-ludhiana-for-family,kashmir-tour-packages,for-family,2038,15,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-ludhiana-honeymoon,kashmir-tour-packages,honeymoon,2043,15,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-ludhiana-price,kashmir-tour-packages,price,1893,14,/tour-packages/from-ludhiana-to-kashmir,2186,6,TRAIL-FAQ,2186,15,WIN
+/kashmir-tour-packages/from-madurai,kashmir-tour-packages,,1988,14,/tour-packages/from-madurai-to-kashmir,2143,6,TRAIL-FAQ,2143,9,TRAIL-FAQ
+/kashmir-tour-packages/from-mangaluru,kashmir-tour-packages,,1975,14,NOCITY mangalore,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-meerut,kashmir-tour-packages,,2007,14,NOCITY meerut,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-mohali,kashmir-tour-packages,,2007,14,NOCITY mohali,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-moradabad,kashmir-tour-packages,,2012,14,/blog/kashmir-tour-packages-from-moradabad,2090,10,TRAIL-FAQ,2212,14,WIN
+/kashmir-tour-packages/from-mumbai,kashmir-tour-packages,,2037,14,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-mumbai-by-flight,kashmir-tour-packages,by-flight,2059,15,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-mumbai-by-train,kashmir-tour-packages,by-train,2052,15,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-mumbai-for-couple,kashmir-tour-packages,for-couple,2036,14,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-mumbai-for-family,kashmir-tour-packages,for-family,2027,15,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-mumbai-honeymoon,kashmir-tour-packages,honeymoon,2032,15,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-mumbai-price,kashmir-tour-packages,price,1884,14,/tour-packages/from-mumbai-to-kashmir,2798,9,TRAIL-FAQ,2798,15,WIN
+/kashmir-tour-packages/from-muzaffarpur,kashmir-tour-packages,,1980,14,NOCITY muzaffarpur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-mysuru,kashmir-tour-packages,,1981,14,/tour-packages/from-mysuru-to-kashmir,2101,6,TRAIL-FAQ,2101,9,TRAIL-FAQ
+/kashmir-tour-packages/from-nagpur,kashmir-tour-packages,,2036,14,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nagpur-by-flight,kashmir-tour-packages,by-flight,2058,15,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nagpur-by-train,kashmir-tour-packages,by-train,2051,15,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nagpur-for-couple,kashmir-tour-packages,for-couple,2035,14,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nagpur-for-family,kashmir-tour-packages,for-family,2026,15,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nagpur-honeymoon,kashmir-tour-packages,honeymoon,2031,15,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nagpur-price,kashmir-tour-packages,price,1883,14,/tour-packages/from-nagpur-to-kashmir,2765,10,TRAIL-FAQ,2765,15,WIN
+/kashmir-tour-packages/from-nashik,kashmir-tour-packages,,1983,14,/tour-packages/from-nashik-to-kashmir,4025,21,WIN,4025,21,WIN
+/kashmir-tour-packages/from-navi-mumbai,kashmir-tour-packages,,2014,14,NOCITY navi-mumbai,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-noida,kashmir-tour-packages,,2007,14,/tour-packages/from-noida-to-kashmir,2178,6,TRAIL-FAQ,2178,9,TRAIL-FAQ
+/kashmir-tour-packages/from-panchkula,kashmir-tour-packages,,2013,14,NOCITY panchkula,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-panipat,kashmir-tour-packages,,2018,14,NOCITY panipat,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-patiala,kashmir-tour-packages,,2006,14,NOCITY patiala,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-patna,kashmir-tour-packages,,2039,14,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-patna-by-flight,kashmir-tour-packages,by-flight,2061,15,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-patna-by-train,kashmir-tour-packages,by-train,2054,15,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-patna-for-couple,kashmir-tour-packages,for-couple,2038,14,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-patna-for-family,kashmir-tour-packages,for-family,2029,15,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-patna-honeymoon,kashmir-tour-packages,honeymoon,2034,15,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-patna-price,kashmir-tour-packages,price,1888,14,/tour-packages/from-patna-to-kashmir,3855,16,WIN,3855,16,WIN
+/kashmir-tour-packages/from-prayagraj,kashmir-tour-packages,,2012,14,NOCITY allahabad,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-puducherry,kashmir-tour-packages,,1972,14,/tour-packages/from-puducherry-to-kashmir,2116,6,TRAIL-FAQ,2116,9,TRAIL-FAQ
+/kashmir-tour-packages/from-pune,kashmir-tour-packages,,2032,14,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-pune-by-flight,kashmir-tour-packages,by-flight,2054,15,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-pune-by-train,kashmir-tour-packages,by-train,2047,15,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-pune-for-couple,kashmir-tour-packages,for-couple,2031,14,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-pune-for-family,kashmir-tour-packages,for-family,2022,15,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-pune-honeymoon,kashmir-tour-packages,honeymoon,2027,15,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-pune-price,kashmir-tour-packages,price,1879,14,/tour-packages/from-pune-to-kashmir,2728,9,TRAIL-FAQ,2728,15,WIN
+/kashmir-tour-packages/from-raipur,kashmir-tour-packages,,2034,14,/tour-packages/from-raipur-to-kashmir,3719,16,WIN,3719,16,WIN
+/kashmir-tour-packages/from-raipur-by-flight,kashmir-tour-packages,by-flight,2056,15,/tour-packages/from-raipur-to-kashmir,3719,16,WIN,3719,16,WIN
+/kashmir-tour-packages/from-raipur-for-couple,kashmir-tour-packages,for-couple,2033,14,/tour-packages/from-raipur-to-kashmir,3719,16,WIN,3719,16,WIN
+/kashmir-tour-packages/from-raipur-for-family,kashmir-tour-packages,for-family,2024,15,/tour-packages/from-raipur-to-kashmir,3719,16,WIN,3719,16,WIN
+/kashmir-tour-packages/from-raipur-honeymoon,kashmir-tour-packages,honeymoon,2029,15,/tour-packages/from-raipur-to-kashmir,3719,16,WIN,3719,16,WIN
+/kashmir-tour-packages/from-raipur-price,kashmir-tour-packages,price,1883,14,/tour-packages/from-raipur-to-kashmir,3719,16,WIN,3719,16,WIN
+/kashmir-tour-packages/from-rajkot,kashmir-tour-packages,,1993,14,NOCITY rajkot,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-ranchi,kashmir-tour-packages,,2037,14,/tour-packages/from-ranchi-to-kashmir,2127,6,TRAIL-FAQ,2127,15,WIN
+/kashmir-tour-packages/from-ranchi-by-flight,kashmir-tour-packages,by-flight,2059,15,/tour-packages/from-ranchi-to-kashmir,2127,6,TRAIL-FAQ,2127,15,WIN
+/kashmir-tour-packages/from-ranchi-for-couple,kashmir-tour-packages,for-couple,2036,14,/tour-packages/from-ranchi-to-kashmir,2127,6,TRAIL-FAQ,2127,15,WIN
+/kashmir-tour-packages/from-ranchi-for-family,kashmir-tour-packages,for-family,2027,15,/tour-packages/from-ranchi-to-kashmir,2127,6,TRAIL-FAQ,2127,15,WIN
+/kashmir-tour-packages/from-ranchi-honeymoon,kashmir-tour-packages,honeymoon,2032,15,/tour-packages/from-ranchi-to-kashmir,2127,6,TRAIL-FAQ,2127,15,WIN
+/kashmir-tour-packages/from-ranchi-price,kashmir-tour-packages,price,1886,14,/tour-packages/from-ranchi-to-kashmir,2127,6,TRAIL-FAQ,2127,15,WIN
+/kashmir-tour-packages/from-rohtak,kashmir-tour-packages,,2013,14,NOCITY rohtak,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-rourkela,kashmir-tour-packages,,1985,14,NOCITY rourkela,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-salem,kashmir-tour-packages,,1988,14,NOCITY salem,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-shillong,kashmir-tour-packages,,1970,14,/tour-packages/from-shillong-to-kashmir,2140,6,TRAIL-FAQ,2140,9,TRAIL-FAQ
+/kashmir-tour-packages/from-shimla,kashmir-tour-packages,,1988,14,/tour-packages/from-shimla-to-kashmir,2193,6,TRAIL-FAQ,2193,9,TRAIL-FAQ
+/kashmir-tour-packages/from-siliguri,kashmir-tour-packages,,1981,14,/blog/kashmir-tour-packages-from-siliguri,3922,18,WIN,3922,18,WIN
+/kashmir-tour-packages/from-solapur,kashmir-tour-packages,,1983,14,NOCITY solapur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-srinagar,kashmir-tour-packages,,1282,10,NOCITY srinagar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-andhra-pradesh,kashmir-tour-packages,,1621,12,NOCITY state-andhra-pradesh,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-assam,kashmir-tour-packages,,1569,12,NOCITY state-assam,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-bihar,kashmir-tour-packages,,1610,12,NOCITY state-bihar,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-chhattisgarh,kashmir-tour-packages,,1577,12,NOCITY state-chhattisgarh,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-gujarat,kashmir-tour-packages,,1645,12,NOCITY state-gujarat,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-haryana,kashmir-tour-packages,,1681,12,NOCITY state-haryana,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-jharkhand,kashmir-tour-packages,,1593,12,NOCITY state-jharkhand,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-karnataka,kashmir-tour-packages,,1627,12,NOCITY state-karnataka,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-kerala,kashmir-tour-packages,,1627,12,NOCITY state-kerala,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-madhya-pradesh,kashmir-tour-packages,,1654,12,NOCITY state-madhya-pradesh,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-maharashtra,kashmir-tour-packages,,1696,12,NOCITY state-maharashtra,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-odisha,kashmir-tour-packages,,1593,12,NOCITY state-odisha,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-punjab,kashmir-tour-packages,,1647,12,NOCITY state-punjab,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-rajasthan,kashmir-tour-packages,,1662,12,NOCITY state-rajasthan,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-tamil-nadu,kashmir-tour-packages,,1653,12,NOCITY state-tamil-nadu,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-telangana,kashmir-tour-packages,,1578,12,NOCITY state-telangana,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-uttar-pradesh,kashmir-tour-packages,,1775,12,NOCITY state-uttar-pradesh,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-uttarakhand,kashmir-tour-packages,,1570,12,NOCITY state-uttarakhand,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-state-west-bengal,kashmir-tour-packages,,1634,12,NOCITY state-west-bengal,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-surat,kashmir-tour-packages,,2040,14,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,WIN
+/kashmir-tour-packages/from-surat-by-flight,kashmir-tour-packages,by-flight,2062,15,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,TRAIL-FAQ
+/kashmir-tour-packages/from-surat-by-train,kashmir-tour-packages,by-train,2055,15,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,TRAIL-FAQ
+/kashmir-tour-packages/from-surat-for-couple,kashmir-tour-packages,for-couple,2039,14,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,WIN
+/kashmir-tour-packages/from-surat-for-family,kashmir-tour-packages,for-family,2030,15,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,TRAIL-FAQ
+/kashmir-tour-packages/from-surat-honeymoon,kashmir-tour-packages,honeymoon,2035,15,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,TRAIL-FAQ
+/kashmir-tour-packages/from-surat-price,kashmir-tour-packages,price,1887,14,/tour-packages/from-surat-to-kashmir,2216,6,TRAIL-FAQ,2216,14,WIN
+/kashmir-tour-packages/from-thane,kashmir-tour-packages,,1984,14,NOCITY thane,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-thiruvananthapuram,kashmir-tour-packages,,2016,14,/tour-packages/from-thiruvananthapuram-to-kashmir,2159,6,TRAIL-FAQ,2159,15,WIN
+/kashmir-tour-packages/from-thiruvananthapuram-by-flight,kashmir-tour-packages,by-flight,2038,15,/tour-packages/from-thiruvananthapuram-to-kashmir,2159,6,TRAIL-FAQ,2159,15,WIN
+/kashmir-tour-packages/from-thiruvananthapuram-for-couple,kashmir-tour-packages,for-couple,2015,14,/tour-packages/from-thiruvananthapuram-to-kashmir,2159,6,TRAIL-FAQ,2159,15,WIN
+/kashmir-tour-packages/from-thiruvananthapuram-for-family,kashmir-tour-packages,for-family,2006,15,/tour-packages/from-thiruvananthapuram-to-kashmir,2159,6,TRAIL-FAQ,2159,15,WIN
+/kashmir-tour-packages/from-thiruvananthapuram-honeymoon,kashmir-tour-packages,honeymoon,2011,15,/tour-packages/from-thiruvananthapuram-to-kashmir,2159,6,TRAIL-FAQ,2159,15,WIN
+/kashmir-tour-packages/from-thiruvananthapuram-price,kashmir-tour-packages,price,1861,14,/tour-packages/from-thiruvananthapuram-to-kashmir,2159,6,TRAIL-FAQ,2159,15,WIN
+/kashmir-tour-packages/from-thrissur,kashmir-tour-packages,,1982,14,NOCITY thrissur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-tiruchirappalli,kashmir-tour-packages,,1993,14,NOCITY tiruchirappalli,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-tirupati,kashmir-tour-packages,,1987,14,NOCITY tirupati,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-udaipur,kashmir-tour-packages,,1982,14,NOCITY udaipur,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-ujjain,kashmir-tour-packages,,1999,14,NOCITY ujjain,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-vadodara,kashmir-tour-packages,,2027,14,/tour-packages/from-vadodara-to-kashmir,2750,9,TRAIL-FAQ,2750,15,WIN
+/kashmir-tour-packages/from-vadodara-by-flight,kashmir-tour-packages,by-flight,2049,15,/tour-packages/from-vadodara-to-kashmir,2750,9,TRAIL-FAQ,2750,15,WIN
+/kashmir-tour-packages/from-vadodara-for-couple,kashmir-tour-packages,for-couple,2026,14,/tour-packages/from-vadodara-to-kashmir,2750,9,TRAIL-FAQ,2750,15,WIN
+/kashmir-tour-packages/from-vadodara-for-family,kashmir-tour-packages,for-family,2017,15,/tour-packages/from-vadodara-to-kashmir,2750,9,TRAIL-FAQ,2750,15,WIN
+/kashmir-tour-packages/from-vadodara-honeymoon,kashmir-tour-packages,honeymoon,2022,15,/tour-packages/from-vadodara-to-kashmir,2750,9,TRAIL-FAQ,2750,15,WIN
+/kashmir-tour-packages/from-vadodara-price,kashmir-tour-packages,price,1874,14,/tour-packages/from-vadodara-to-kashmir,2750,9,TRAIL-FAQ,2750,15,WIN
+/kashmir-tour-packages/from-varanasi,kashmir-tour-packages,,2007,14,/tour-packages/from-varanasi-to-kashmir,2174,6,TRAIL-FAQ,2174,9,TRAIL-FAQ
+/kashmir-tour-packages/from-vijayawada,kashmir-tour-packages,,1992,14,NOCITY vijayawada,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/from-visakhapatnam,kashmir-tour-packages,,2039,14,/tour-packages/from-visakhapatnam-to-kashmir,2125,6,TRAIL-FAQ,2125,15,WIN
+/kashmir-tour-packages/from-visakhapatnam-by-flight,kashmir-tour-packages,by-flight,2061,15,/tour-packages/from-visakhapatnam-to-kashmir,2125,6,TRAIL-FAQ,2125,15,WIN
+/kashmir-tour-packages/from-visakhapatnam-for-couple,kashmir-tour-packages,for-couple,2038,14,/tour-packages/from-visakhapatnam-to-kashmir,2125,6,TRAIL-FAQ,2125,15,WIN
+/kashmir-tour-packages/from-visakhapatnam-for-family,kashmir-tour-packages,for-family,2029,15,/tour-packages/from-visakhapatnam-to-kashmir,2125,6,TRAIL-FAQ,2125,15,WIN
+/kashmir-tour-packages/from-visakhapatnam-honeymoon,kashmir-tour-packages,honeymoon,2034,15,/tour-packages/from-visakhapatnam-to-kashmir,2125,6,TRAIL-FAQ,2125,15,WIN
+/kashmir-tour-packages/from-visakhapatnam-price,kashmir-tour-packages,price,1888,14,/tour-packages/from-visakhapatnam-to-kashmir,2125,6,TRAIL-FAQ,2125,15,WIN
+/kashmir-tour-packages/from-warangal,kashmir-tour-packages,,1986,14,NOCITY warangal,,,NOCITY,,,NOCITY
+/kashmir-tour-packages/group-tour,kashmir-tour-packages,,1243,10,/group-tour-packages/kashmir,2245,17,WIN,2245,17,WIN
+/kashmir-tour-packages/gulmarg,kashmir-tour-packages,,1334,10,/tour-packages/gulmarg,2477,28,WIN,2477,28,WIN
+/kashmir-tour-packages/gurez,kashmir-tour-packages,,1333,10,/tour-packages/gurez,2114,14,WIN,2114,14,WIN
+/kashmir-tour-packages/honeymoon,kashmir-tour-packages,,1298,11,/honeymoon-packages/kashmir,3839,31,WIN,3839,31,WIN
+/kashmir-tour-packages/houseboat-stay,kashmir-tour-packages,,1258,10,/blog/srinagar-houseboat-guide,3976,27,WIN,3976,27,WIN
+/kashmir-tour-packages/kashmir-tour-package-price,kashmir-tour-packages,,1442,10,/blog/kashmir-trip-cost-guide,2650,13,WIN,2994,13,WIN
+/kashmir-tour-packages/leh-ladakh,kashmir-tour-packages,,1338,10,/blog/kashmir-ladakh-combo-trip,4509,24,WIN,4509,24,WIN
+/kashmir-tour-packages/luxury,kashmir-tour-packages,,1259,10,/luxury-tour-packages/kashmir,2115,15,WIN,2436,15,WIN
+/kashmir-tour-packages/new-year,kashmir-tour-packages,,1170,10,/blog/kashmir-christmas-new-year-trip,3294,16,WIN,3294,16,WIN
+/kashmir-tour-packages/pahalgam,kashmir-tour-packages,,1326,10,/tour-packages/pahalgam,2075,5,TRAIL-FAQ,2075,7,TRAIL-FAQ
+/kashmir-tour-packages/senior-citizens,kashmir-tour-packages,,1264,10,/blog/kashmir-trip-for-senior-citizens,5651,42,WIN,5651,42,WIN
+/kashmir-tour-packages/sonamarg,kashmir-tour-packages,,1330,10,/tour-packages/sonamarg,1006,19,TRAIL-WORDS,1219,19,TRAIL-WORDS
+/kashmir-tour-packages/srinagar,kashmir-tour-packages,,1338,10,/tour-packages/srinagar,1852,7,TRAIL-FAQ,1852,11,WIN
+/kashmir-tour-packages/srinagar-gulmarg-pahalgam,kashmir-tour-packages,,1347,10,/blog/kashmir-itinerary-4-and-5-days,4636,31,WIN,4636,31,WIN
+/kashmir-tour-packages/srinagar-gulmarg-sonamarg-pahalgam,kashmir-tour-packages,,1325,10,/blog/kashmir-6-day-itinerary,3662,13,WIN,3662,13,WIN
+/kashmir-tour-packages/summer,kashmir-tour-packages,,1122,10,/blog/kashmir-in-summer,1333,6,TRAIL-FAQ,1465,10,WIN
+/kashmir-tour-packages/summer-vacation,kashmir-tour-packages,,1128,10,/blog/kashmir-in-summer,1333,6,TRAIL-FAQ,1465,10,WIN
+/kashmir-tour-packages/trip-cost-7-days,kashmir-tour-packages,,1545,10,/blog/kashmir-trip-cost-guide,2650,13,WIN,2994,13,WIN
+/kashmir-tour-packages/tulip-festival,kashmir-tour-packages,,1134,10,/blog/kashmir-tulip-festival-trip,4581,32,WIN,4581,32,WIN
+/kashmir-tour-packages/weekend,kashmir-tour-packages,,1348,10,/blog/kashmir-2-nights-3-days-itinerary,2917,11,WIN,2917,11,WIN
+/kashmir-tour-packages/winter-snow,kashmir-tour-packages,,1158,10,/winter-tour-packages/kashmir,4664,26,WIN,4664,26,WIN
+/kashmir-tour-packages/with-flight,kashmir-tour-packages,,1258,10,/tour-packages/kashmir,6141,30,WIN,6141,30,WIN
+/kashmir-tour-packages/with-vaishno-devi,kashmir-tour-packages,,1335,10,/blog/vaishno-devi-and-kashmir-trip-plan,3232,17,WIN,3232,17,WIN
+/kashmir-tour-packages/yusmarg,kashmir-tour-packages,,1317,10,/blog/yusmarg-travel-guide,2007,16,WIN,2007,16,WIN
+/news,page,,515,0,UTILITY,,,UTILITY,,,UTILITY
+/news/fresh-snowfall-in-kashmir-4-december-2026,news,,2210,0,/blog/kashmir-in-december,2681,11,WIN,2681,11,WIN
+/news/gulmarg-gondola-new-boarding-return-timings-2026,news,,3204,0,/blog/gulmarg-gondola-guide,3740,27,WIN,3740,27,WIN
+/news/gulmarg-snowfall-update-today,news,,1967,0,/blog/gulmarg-in-winter-guide,2033,12,WIN,2033,12,WIN
+/news/jammusrinagar-national-highway-nh-44-,news,,2224,0,/blog/jammu-srinagar-highway-guide,,,NEW,1627,11,TRAIL-WORDS
+/news/kashmir-snowfall-forecast-december-2026,news,,2329,0,/blog/kashmir-in-december,2681,11,WIN,2681,11,WIN
+/news/srinagar-flights-cancelled-due-to-fog,news,,2449,0,/blog/srinagar-flight-cancelled-fog-snow,,,NEW,1596,10,TRAIL-WORDS
+/news/winter-in-kashmir-weather-temperature-snowfall-and-complete-travel-guide,news,,3574,0,/winter-tour-packages/kashmir,4664,26,WIN,4664,26,WIN
+/packages,page,,1497,0,UTILITY,,,UTILITY,,,UTILITY
+/packages/-kashmir-grand-escape-6-nights-7-days--6n-7d,packages,,41,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/-kashmir-grand-valley-escape-4n-5d,packages,,38,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/beat-the-heat-in-kashmir-5n-6d,packages,,49,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/complete-ladakh-group-tour-package-5n-6d,packages,,121,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/diwali-special-kashmir-package,packages,,54,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/gulmarg-skiing-package,packages,,100,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-adventure-expedition-with-gurez-valley-7n-8d,packages,,43,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-autumn-retreat-5n-6d,packages,,41,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-elite-escape-5-nights-6-days-5n-6d,packages,,53,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-grand-escape-6-nights-7-days-6n-7d,packages,,51,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-honeymoon-package-6n-7d,packages,,662,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-imperial-escape-5-nights-6-days-5n-6d,packages,,43,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-luxury-escape-4-nights-5-days-4n-5d,packages,,58,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-luxury-escape-5-nights-6-days-5n-6d,packages,,48,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-new-year-retreat-6n-7d,packages,,48,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-paradise-escape-5-days-4-nights-5n-4d,packages,,51,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-republic-day-special-package--4n-5d,packages,,80,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-royal-escape-4-nights-5-days-4n-5d,packages,,47,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-snow-escape-5-nights-6-days-5n-6d,packages,,55,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-snowbound-elegance-5n-6d,packages,,79,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-valley-explorer-5-nights-6-days-5n-6d,packages,,44,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-valley-standard-escape-5-days-4-nights-4n-5d,packages,,56,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-winter-adventure-4n5d,packages,,36,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-winter-elegance-6n-7d,packages,,83,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-winter-package-5-nights-6-days-5n-6d,packages,,55,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir-winter-retreat-5n-6d,packages,,80,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/kashmir_classic_packages_5n_6d,packages,,43,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/ladakh-package--7n-8d,packages,,46,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/paradise-new-year-getaway-5n-6d,packages,,41,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/paradise-uncovered-6n-7d,packages,,42,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/paradise-undiscovered-6n-7d,packages,,50,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/premium-kashmir-winter-family-escape-5-nights-6-days-5n-6d,packages,,102,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/the-luxury-valley-retreat-4-nights-5-days-5n-6d,packages,,46,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/packages/ultimate-5-day-ladakh-adventure-leh-nubra-valley-pangong-tso-4n-5d,packages,,84,12,PRODUCT,,,PRODUCT,,,PRODUCT
+/privacy,page,,397,0,UTILITY,,,UTILITY,,,UTILITY
+/refund-policy,page,,296,0,UTILITY,,,UTILITY,,,UTILITY
+/terms,page,,455,0,UTILITY,,,UTILITY,,,UTILITY
