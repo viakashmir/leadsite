@@ -66,6 +66,19 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // One address for the whole site: the bare domain answered 200 with a
+      // full copy of every page (Search Console: "Alternate page with proper
+      // canonical tag"). /api is left alone because webhook senders do not
+      // follow redirects, /_next so tabs already open keep their fonts and
+      // scripts, /.well-known for certificate checks. Matched on
+      // x-forwarded-host: Hostinger's proxy always sets it to the address the
+      // visitor used (checked live 2026-12-24), so www can never loop.
+      {
+        source: "/:path((?!api/|_next/|\\.well-known/).*)",
+        has: [{ type: "header" as const, key: "x-forwarded-host", value: "tavelpackage\\.in" }],
+        destination: "https://www.tavelpackage.in/:path",
+        permanent: true,
+      },
       // Thin blog posts replaced by full guides on the same topic.
       ...Object.entries(SUPERSEDED_POSTS).map(([from, to]) => ({
         source: `/blog/${from}`,
