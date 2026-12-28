@@ -50,6 +50,7 @@ import {
 import { SITE_URL } from "@/lib/site";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { ogImages } from "@/lib/og";
+import { livePackagesPath, redirectDraft, redirectEmptySlice } from "@/lib/unpublished";
 import { indexablePaths, linkableTest, onlyIndexable } from "@/lib/indexable";
 
 type Theme = (typeof THEMES)[number];
@@ -92,6 +93,17 @@ function sliceContent(c: GuideContent, v: PackagesPageVariant) {
   return c.packages;
 }
 
+// A theme or departure-city page is a real page with its own copy or enough
+// packages. Minor departure cities need their own copy.
+async function sliceReady(t: Target, v: PackagesPageVariant): Promise<boolean> {
+  if (!v.theme && !v.origin) return true;
+  const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
+  if (sliceContent(own, v)?.intro) return true;
+  if (v.origin && !v.origin.major) return false;
+  const found = await getPackagesFor(t, { themeTag: v.theme?.tag, take: MIN_PACKAGES_FOR_SLICE });
+  return found.length >= MIN_PACKAGES_FOR_SLICE;
+}
+
 export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): Promise<Metadata> {
   const base = `${packagesPageTitle(t, v)} ${travelYear()}`;
   // Live listings: the lowest price goes in the title only where the page
@@ -107,15 +119,8 @@ export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): P
         ? [`${base} from ${price}: Compare Quotes`, `${base} from ${price}`, base]
         : [`${base}: Itineraries & Free Quotes`, `${base}: Compare Free Quotes`, `${base}: Free Quotes`, base],
   );
-  const isSlice = Boolean(v.theme || v.origin);
   const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
   const sliceCopy = sliceContent(own, v);
-  const sliceReady =
-    !isSlice ||
-    Boolean(sliceCopy?.intro) ||
-    // Minor departure cities are indexable only with their own copy.
-    (!(v.origin && !v.origin.major) && (await getPackagesFor(t, { themeTag: v.theme?.tag, take: MIN_PACKAGES_FOR_SLICE })).length >=
-      MIN_PACKAGES_FOR_SLICE);
   const name = targetName(t);
   const stops =
     t.type === "city"
@@ -150,7 +155,7 @@ export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): P
     description,
     alternates: { canonical: path },
     openGraph: { title, description, url: path, images: ogImages(title, t.type === "city" ? t.city.heroImage : null, t.destination.heroImage) },
-    robots: sliceReady ? robotsFor(statusOf(t)) : { index: false, follow: true },
+    robots: (await sliceReady(t, v)) ? robotsFor(statusOf(t)) : { index: false, follow: true },
   };
 }
 
@@ -161,6 +166,9 @@ export default async function TargetPackagesPage({
   target: Target;
   variant: PackagesPageVariant;
 }) {
+  if (!(await sliceReady(t, v))) redirectEmptySlice(t);
+  // Unpublished: only a destination's or circuit's own hub stays up as a quote page.
+  if (statusOf(t) !== "READY" && (t.type === "city" || v.theme || v.origin)) redirectDraft(livePackagesPath(t));
   const name = targetName(t);
   const slug = targetSlug(t);
   const dest = t.destination;
@@ -172,7 +180,7 @@ export default async function TargetPackagesPage({
     v.origin ? Promise.resolve([]) : getMorePackageLinks(t, { themeTag: v.theme?.tag }),
     v.theme || v.origin ? Promise.resolve([] as number[]) : packageNightsFor(t),
   ]);
-  const durationChips = v.theme || v.origin ? [] : indexableDurations(content, packageNights);
+  const durationChips = v.theme || v.origin ? [] : indexableDurations(content, packageNights, tourPackagesUrl(slug));
   // State hubs link every major departure city; city and circuit hubs link the
   // departure cities they have their own copy for (other origin pages 404 there).
   const originLinks = ORIGIN_CITIES.filter(

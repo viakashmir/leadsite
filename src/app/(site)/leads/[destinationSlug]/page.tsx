@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import LeadCard from "@/components/LeadCard";
 import { getLeadPricing, leadPrice } from "@/lib/leadPricing";
@@ -68,6 +68,9 @@ export default async function DestinationLeadsPage({
   const data = await getData(destinationSlug);
   if (!data) notFound();
   const { destination, leads } = data;
+  // No enquiries yet: the full list instead of an empty page. A new lead
+  // refreshes this path (refreshPublicLeadPages), which brings the page back.
+  if (leads.length === 0) redirect("/leads");
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">

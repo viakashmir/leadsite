@@ -11,6 +11,7 @@ import { durationBySlug, durationsFor, indexableDurations, type Duration } from 
 import { webPageSchema } from "@/lib/schema";
 import { guideUrl, tourPackagesUrl } from "@/lib/urls";
 import { ogImages } from "@/lib/og";
+import { livePackagesPath, redirectDraft, redirectEmptySlice } from "@/lib/unpublished";
 import { prerenderParams } from "@/lib/prerender";
 import PageDepth from "@/components/location/PageDepth";
 import { withDepthFaqs } from "@/data/page-depth";
@@ -40,6 +41,10 @@ const title = (t: Target, d: Duration) => `${targetName(t)} ${d.nights} Nights $
 const path = (t: Target, d: Duration) =>
   `${tourPackagesUrl(t.type === "city" ? t.city.slug : t.destination.slug)}/${d.slug}`;
 
+const statusOf = (t: Target) => (t.type === "city" ? t.city.contentStatus : t.destination.contentStatus);
+const realDurations = async (t: Target, content: ReturnType<typeof readContent>) =>
+  indexableDurations(content, await packageNightsFor(t), tourPackagesUrl(t.type === "city" ? t.city.slug : t.destination.slug));
+
 export async function generateMetadata({ params }: PageProps<"/tour-packages/[slug]/[duration]">): Promise<Metadata> {
   const { slug, duration } = await params;
   const r = await resolve(slug, duration);
@@ -53,8 +58,7 @@ export async function generateMetadata({ params }: PageProps<"/tour-packages/[sl
     "Compare up to 3 free quotes from verified local agents.",
     "Compare up to 3 free quotes.",
   ]);
-  const status = r.target.type === "city" ? r.target.city.contentStatus : r.target.destination.contentStatus;
-  const indexable = indexableDurations(r.content, await packageNightsFor(r.target)).some((d) => d.slug === r.duration.slug);
+  const indexable = (await realDurations(r.target, r.content)).some((d) => d.slug === r.duration.slug);
   return {
     title: { absolute: fitTitle(t) },
     description,
@@ -65,7 +69,7 @@ export async function generateMetadata({ params }: PageProps<"/tour-packages/[sl
       url: path(r.target, r.duration),
       images: ogImages(t, r.target.type === "city" ? r.target.city.heroImage : null, r.target.destination.heroImage),
     },
-    robots: indexable ? robotsFor(status) : { index: false, follow: true },
+    robots: indexable ? robotsFor(statusOf(r.target)) : { index: false, follow: true },
   };
 }
 
@@ -74,6 +78,9 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
   const r = await resolve(slug, duration);
   if (!r) notFound();
   const { target: t, duration: d, content } = r;
+  const real = await realDurations(t, content);
+  if (!real.some((x) => x.slug === d.slug)) redirectEmptySlice(t);
+  if (statusOf(t) !== "READY") redirectDraft(livePackagesPath(t));
   const name = targetName(t);
   const dest = t.destination;
   const all = await getPackagesFor(t);
@@ -81,7 +88,7 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
   const itinerary = content.packages?.itineraries?.find((it) => it.title.startsWith(`${d.days}-day`));
   const places =
     t.type === "city" ? t.city.places.filter((p) => p.kind === "PLACE").map((p) => p.name) : dest.cities.map((c) => c.name);
-  const others = indexableDurations(content, await packageNightsFor(t)).filter((o) => o.slug !== d.slug);
+  const others = real.filter((o) => o.slug !== d.slug);
   const updated = t.type === "city" ? t.city.updatedAt : dest.updatedAt;
 
   // Kashmir duration pages open with a direct answer from live listings and

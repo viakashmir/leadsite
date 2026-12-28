@@ -46,6 +46,7 @@ import { ogImages } from "@/lib/og";
 import PageDepth from "@/components/location/PageDepth";
 import { withDepthFaqs } from "@/data/page-depth";
 import { linkableTest, onlyIndexable } from "@/lib/indexable";
+import { liveGuidePath, redirectDraft } from "@/lib/unpublished";
 
 type SectionSlug = (typeof GUIDE_SECTIONS)[number]["slug"];
 
@@ -430,6 +431,8 @@ async function quickAnswer(r: GuideRoute, c: GuideContent, where: string): Promi
 
 export default async function GuidePage({ route: r }: { route: GuideRoute }) {
   const d = r.destination;
+  // Not written yet (or an empty section): the nearest published guide instead.
+  if (!(await indexable(r))) redirectDraft(liveGuidePath(d, r.city));
   if (r.kind === "route") {
     return (
       <RoutePage

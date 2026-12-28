@@ -231,6 +231,8 @@ export default async function Home() {
     image: d.heroImage,
     tagline: fromPrice.has(d.slug) ? `From ${formatINR(fromPrice.get(d.slug)!)} / person` : d.isInternational ? "International" : "India",
     international: d.isInternational,
+    // Guide not published yet (noindex): visitors can open it, crawlers skip it.
+    draft: d.contentStatus !== "READY",
   }));
 
   // Real catalogue numbers, rounded down so every "+" stays true.
@@ -374,7 +376,7 @@ export default async function Home() {
             {popular.length > 0 && (
               <div className="mt-4 flex flex-wrap justify-center gap-2 text-[13px]">
                 {popular.map((d) => (
-                  <Link key={d.id} href={tourPackagesUrl(d.slug)} className="rounded-full bg-white/15 px-3 py-1 font-medium backdrop-blur-sm transition hover:bg-white hover:text-ink">
+                  <Link key={d.id} href={tourPackagesUrl(d.slug)} rel={d.contentStatus === "READY" ? undefined : "nofollow"} className="rounded-full bg-white/15 px-3 py-1 font-medium backdrop-blur-sm transition hover:bg-white hover:text-ink">
                     {d.name}
                     {fromPrice.has(d.slug) && <span className="font-bold"> from {formatINR(fromPrice.get(d.slug)!)}</span>}
                   </Link>

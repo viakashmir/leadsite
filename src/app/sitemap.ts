@@ -14,7 +14,7 @@ import { HUB_PATH, HUB_TOPICS, topicUrl } from "@/data/kashmir-faq";
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
 
 // Only pages whose content is READY are listed; DRAFT location pages render but
-// are noindex (see robotsFor in lib/locations.ts), so they stay out of here too.
+// are noindex or redirect (see lib/unpublished.ts), so they stay out of here too.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [destinations, cities, places, packages, leadDestinations, leadCities] = await Promise.all([
     prisma.destination.findMany({
@@ -155,7 +155,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return [
       ...[...origins].map((o) => fromToUrl(o, slug)),
       ...[...themes].map((t) => themeUrl(t, slug)),
-      ...indexableDurations(readContent(content), nightsIn.get(key) ?? []).map((d) => `${tourPackagesUrl(slug)}/${d.slug}`),
+      ...indexableDurations(readContent(content), nightsIn.get(key) ?? [], tourPackagesUrl(slug)).map((d) => `${tourPackagesUrl(slug)}/${d.slug}`),
     ].map((path) => ({ url: url(path), lastModified, changeFrequency: "weekly" as const, priority: 0.7 }));
   };
 

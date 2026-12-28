@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import LeadCard from "@/components/LeadCard";
 import { getLeadPricing, leadPrice } from "@/lib/leadPricing";
@@ -71,6 +71,12 @@ export default async function CityLeadsPage({
   const data = await getData(destinationSlug, citySlug);
   if (!data) notFound();
   const { destination, city, leads } = data;
+  // No enquiries yet: the state's leads, or the full list, instead of an empty
+  // page. A new lead refreshes this path, which brings the page back.
+  if (leads.length === 0) {
+    const any = await prisma.lead.count({ where: { destinationId: destination.id } });
+    redirect(any > 0 ? `/leads/${destination.slug}` : "/leads");
+  }
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">

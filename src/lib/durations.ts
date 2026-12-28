@@ -1,4 +1,5 @@
 import type { GuideContent } from "@/lib/locations";
+import { pageDepth } from "@/data/page-depth";
 
 // Fixed-length package pages: /tour-packages/{slug}/{n}-nights-{n+1}-days.
 // A length is offered only where it suits the place (from idealDuration),
@@ -28,17 +29,25 @@ export function durationsFor(c: GuideContent): Duration[] {
   return DURATIONS.filter((d) => d.days >= r[0] - 1 && d.days <= r[1] + 3);
 }
 
-// A length page is a real page only with its own day plan or at least one
-// published package of that length; the rest are near-identical templates
-// (401 pages, 26 with either, 2026-12-20), so they are noindex, left out of
-// the sitemap and not linked from chips.
+// A length page is a real page only with its own day plan, its own written copy
+// or at least one published package of that length; the rest are near-identical templates
+// (401 pages, 26 with either, 2026-12-20), so they redirect to the place's
+// packages page, and are left out of the sitemap and the chips.
 export function hasOwnItinerary(c: GuideContent, d: Duration): boolean {
   return Boolean(c.packages?.itineraries?.some((it) => it.title.startsWith(`${d.days}-day`)));
 }
 
-export function indexableDurations(c: GuideContent, packageNights: Iterable<number>): Duration[] {
+// Copy written for this one length: in the database (packages.durations) or in
+// code (data/page-depth, keyed by page path). Without this check the Ladakh and
+// Tso Moriri length guides were noindex from 2026-12-20 to 2026-12-28.
+function hasWrittenCopy(c: GuideContent, d: Duration, basePath: string): boolean {
+  return Boolean(c.packages?.durations?.[d.slug]?.intro || pageDepth(`${basePath}/${d.slug}`)?.sections.length);
+}
+
+/** `basePath` is the place's packages page, e.g. "/tour-packages/ladakh". */
+export function indexableDurations(c: GuideContent, packageNights: Iterable<number>, basePath: string): Duration[] {
   const nights = new Set(packageNights);
-  return durationsFor(c).filter((d) => nights.has(d.nights) || hasOwnItinerary(c, d));
+  return durationsFor(c).filter((d) => nights.has(d.nights) || hasOwnItinerary(c, d) || hasWrittenCopy(c, d, basePath));
 }
 
 export const durationBySlug = (slug: string) => DURATIONS.find((d) => d.slug === slug);

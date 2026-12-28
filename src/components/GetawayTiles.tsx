@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 
-export type Getaway = { id: string; name: string; href: string; image: string; tagline: string; international: boolean };
+export type Getaway = { id: string; name: string; href: string; image: string; tagline: string; international: boolean; draft?: boolean };
 
 const FILTERS = [
   { key: "all", label: "All" },
@@ -44,6 +44,7 @@ export default function GetawayTiles({ items }: { items: Getaway[] }) {
           <Link
             key={d.id}
             href={d.href}
+            rel={d.draft ? "nofollow" : undefined}
             className="group relative aspect-[4/5] w-[62%] shrink-0 snap-start overflow-hidden rounded-2xl bg-zinc-200 sm:w-[calc((100%-2.5rem)/3)] lg:w-[calc((100%-3.75rem)/4)]"
           >
             <Image
