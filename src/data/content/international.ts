@@ -1,4 +1,5 @@
 import type { GuideContent } from "@/lib/locations";
+import { MALDIVES } from "./maldives";
 
 // International destinations for Indian travellers. Visa and entry rules
 // change often: pages state the rule type and send readers to the official
@@ -8,6 +9,7 @@ const visaNote = (country: string, source: string) =>
   `Entry rules for Indian passport holders visiting ${country} change from time to time; check ${source} before booking.`;
 
 export const INTL_DESTINATIONS: Record<string, Partial<GuideContent>> = {
+  maldives: MALDIVES,
   vietnam: {
     intro: "Vietnam is a long coastal country in South-East Asia, popular with Indian travellers for Hanoi and Ha Long Bay in the north, Hoi An and Da Nang in the centre, and Ho Chi Minh City and the Mekong Delta in the south. Direct flights connect Delhi, Mumbai and other Indian cities with Hanoi and Ho Chi Minh City.",
     highlights: ["Ha Long Bay cruise", "Hanoi old quarter", "Hoi An lantern town", "Ba Na Hills and the Golden Bridge near Da Nang", "Cu Chi tunnels and the Mekong Delta"],

@@ -235,6 +235,16 @@ async function guideSearchCopy(r: Exclude<GuideRoute, { kind: "route" }>, own: G
         ]),
       };
     case "how-to-reach":
+      // Island countries: no train or road leg to promise in the title.
+      if (own.howToReach?.air && !own.howToReach.rail && !own.howToReach.road)
+        return {
+          search: [`${title}: Flights & Local Transfers ${y}`, `${title}: Flights & Transfers`, title],
+          description: fitDescription([
+            gateway ? `How to reach ${where}: fly to ${own.gateway}.` : `How to reach ${where} by air.`,
+            "Direct flights, flight times and the transfer to where you stay.",
+            ideal,
+          ]),
+        };
       return {
         search: [`${title}: Flight, Train & Road ${y}`, `${title}: Flight, Train & Road`, title],
         description: fitDescription([

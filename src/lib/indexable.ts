@@ -12,7 +12,10 @@ import sitemap from "@/app/sitemap";
 // Shared data cache, one rebuild an hour, plus a per-instance memo.
 const cachedPaths = unstable_cache(
   async () => (await sitemap()).map((e) => new URL(e.url).pathname),
-  ["indexable-paths-v1"],
+  // Hosts keep this cache between builds, and pages are cached until the next
+  // deploy, so a deploy that publishes new places would freeze the old link list
+  // into them. Bump the version in that deploy.
+  ["indexable-paths-v2"],
   { revalidate: 3600, tags: ["indexable-paths"] },
 );
 
