@@ -124,7 +124,7 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const [destinations, packages, stats, cityGuideCount, cityPhotos, assets] = await Promise.all([
+  const [destinations, allPackages, stats, cityGuideCount, cityPhotos, assets] = await Promise.all([
     getDestinationsWithCitiesAndLeadCounts({ tier: 1 }),
     getHomePackages(),
     getSiteStats(),
@@ -133,6 +133,8 @@ export default async function Home() {
     prisma.mediaAsset.findMany({ select: { slug: true } }),
   ]);
 
+  // Everything below that prints or sorts by a price uses priced packages.
+  const packages = allPackages.filter((p) => p.price > 0);
   const snowSeason = isKashmirSnowSeason();
   const photoDestinations = destinations.filter((d) => isPhoto(d.heroImage));
   const heroPhoto = snowSeason ? WINTER_HERO : photoDestinations[0]?.heroImage;
@@ -185,6 +187,18 @@ export default async function Home() {
     }
   }
   const [leadRow, ...moreRows] = rows;
+
+  // Written plans priced on request: one trip per place in turn.
+  const onRequest = new Map<string, HomePackage[]>();
+  for (const p of allPackages.filter((p) => p.price <= 0)) onRequest.set(p.destinationId, [...(onRequest.get(p.destinationId) ?? []), p]);
+  if (onRequest.size >= 3)
+    moreRows.push({
+      key: "planned",
+      title: "Yatras, hills, beaches and trips abroad",
+      subtitle: "Full day-by-day plans. Tell us your dates and compare up to 3 free quotes.",
+      href: "/tour-packages",
+      items: pick(interleave([...onRequest.values()], 12), 12),
+    });
 
   // Budget hook: the cheapest real Kashmir trips, cheapest first.
   const BUDGET_CAP = 15000;

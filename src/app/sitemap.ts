@@ -51,6 +51,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         heroImage: true,
         theme: true,
         durationNights: true,
+        price: true,
         city: { select: { slug: true, heroImage: true } },
         destination: { select: { slug: true, heroImage: true } },
       },
@@ -132,6 +133,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Package lengths per scope, for the length pages that are real pages.
   const nightsIn = new Map<string, Set<number>>();
   for (const p of packages) {
+    if (p.price <= 0) continue; // price on request: same rule as sliceReady()
     // "d:" and "c:" keys: a destination and a city can share a slug.
     const scopes = [p.destination?.slug && `d:${p.destination.slug}`, p.city?.slug && `c:${p.city.slug}`].filter(Boolean) as string[];
     for (const scope of scopes) {

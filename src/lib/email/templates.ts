@@ -185,7 +185,7 @@ ${pic ? `<tr><td><a href="${esc(href)}" target="_blank"><img src="${esc(pic)}" w
 <tr><td style="padding:14px;">
 <p style="margin:0 0 4px;font-family:${FONT};font-size:11px;font-weight:700;color:${C.gold};text-transform:uppercase;letter-spacing:1px;">${p.durationNights}N / ${p.durationDays}D</p>
 <a href="${esc(href)}" target="_blank" style="font-family:${FONT};font-size:14px;font-weight:700;line-height:19px;color:${C.ink};text-decoration:none;">${esc(p.title)}</a>
-<p style="margin:8px 0 0;font-family:${FONT};font-size:12px;color:${C.inkSoft};">from <strong style="font-size:15px;color:${C.brand};">${inr(p.price)}</strong></p>
+<p style="margin:8px 0 0;font-family:${FONT};font-size:12px;color:${C.inkSoft};">${p.price > 0 ? `from <strong style="font-size:15px;color:${C.brand};">${inr(p.price)}</strong>` : "Price on request"}</p>
 </td></tr></table></td>`;
     })
     .join("");

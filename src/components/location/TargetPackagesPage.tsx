@@ -108,7 +108,7 @@ async function sliceReady(t: Target, v: PackagesPageVariant): Promise<boolean> {
   const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
   if (sliceContent(own, v)?.intro) return true;
   if (v.origin && !v.origin.major) return false;
-  return (await scopeStats(t, v.theme?.tag)).count >= MIN_PACKAGES_FOR_SLICE;
+  return (await scopeStats(t, v.theme?.tag)).pricedCount >= MIN_PACKAGES_FOR_SLICE;
 }
 
 export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): Promise<Metadata> {
@@ -218,7 +218,7 @@ export default async function TargetPackagesPage({
   // the grid, so the badges and the answer line never disagree.
   const totals = packages.length > 0 ? await scopeStats(t, v.theme?.tag) : null;
   const packageCount = totals?.count ?? packages.length;
-  const fromPrice = totals?.fromPrice ?? (packages.length > 0 ? Math.min(...packages.map((p) => p.price)) : null);
+  const fromPrice = totals?.fromPrice ?? null;
   // Kashmir hubs open with a direct answer built from live listings (the
   // five-competitor study, 2026-11-15): how many packages, how long, from what price.
   const stats = dest.slug === "kashmir" && !v.origin ? totals : null;
@@ -366,7 +366,7 @@ export default async function TargetPackagesPage({
         badges={[
           dest.isInternational ? "International" : "India",
           ...(dest.premium ? ["Premium destination"] : []),
-          ...(packageCount > 0 ? [`${packageCount} ready packages`] : []),
+          ...(packageCount > 0 ? [`${packageCount} ready ${packageCount === 1 ? "package" : "packages"}`] : []),
           ...(fromPrice ? [`From ${formatINR(fromPrice)}`] : []),
         ]}
       >

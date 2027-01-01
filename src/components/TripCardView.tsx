@@ -33,7 +33,7 @@ export default function TripCardView({
   tier?: string;
   route: [nights: number, place: string][];
   more: number;
-  price: string;
+  price?: string; // missing: price on request
   priority?: boolean;
 }) {
   const waText = `Hi ${SITE_NAME}, I'd like a quote for "${title}" (${pageUrl})`;
@@ -77,9 +77,15 @@ export default function TripCardView({
       </p>
 
       <p className="trip-price">
-        <span>From </span>
-        <b>{price}</b>
-        <small> / person</small>
+        {price ? (
+          <>
+            <span>From </span>
+            <b>{price}</b>
+            <small> / person</small>
+          </>
+        ) : (
+          <b>Price on request</b>
+        )}
       </p>
 
       <div className="trip-actions">

@@ -63,7 +63,7 @@ export async function GET() {
     // Ready-made packages with live starting prices, so AI answers about
     // "{place} package price" can cite a real page.
     prisma.package.findMany({
-      where: { published: true, price: { gt: 0 } },
+      where: { published: true },
       orderBy: [{ destination: { tier: "asc" } }, { price: "asc" }],
       select: { slug: true, title: true, price: true, durationDays: true, durationNights: true, destination: { select: { name: true } } },
       take: 300,
@@ -106,10 +106,10 @@ export async function GET() {
     "",
     ...(packages.length
       ? [
-          "## Ready-made packages (starting price per person)",
+          "## Ready-made packages (starting price per person, where one is listed)",
           ...packages.map(
             (p) =>
-              `- [${p.title}](${u(`/packages/${p.slug}`)}): ${p.destination.name}, ${p.durationNights} nights / ${p.durationDays} days, from ${inr(p.price)} per person`,
+              `- [${p.title}](${u(`/packages/${p.slug}`)}): ${p.destination.name}, ${p.durationNights} nights / ${p.durationDays} days, ${p.price > 0 ? `from ${inr(p.price)} per person` : "price on request"}`,
           ),
           "",
         ]

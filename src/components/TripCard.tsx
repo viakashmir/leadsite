@@ -39,7 +39,7 @@ export default function TripCard({
   const tags = theme.split(",").map((t) => t.trim()).filter(Boolean);
   const tier = tags.find((t) => TIERS.includes(t));
   const style = tags.find((t) => STYLE_TAGS.includes(t)) ?? tags[0];
-  const valuePick = Boolean(referencePrice && referencePrice > price);
+  const valuePick = Boolean(price > 0 && referencePrice && referencePrice > price);
   const route = routeFromSummary(summary);
   const shown = route.slice(0, 2);
   const more = route.length - shown.length;
@@ -58,7 +58,7 @@ export default function TripCard({
       tier={tier && TIER_LABEL[tier]}
       route={shown.map((r): [number, string] => [r.nights, r.place])}
       more={more}
-      price={formatINR(price)}
+      price={price > 0 ? formatINR(price) : undefined}
       priority={priority || undefined}
     />
   );

@@ -10,7 +10,7 @@ const getMenuPackages = sharedQuery("menu-packages", async () => {
   const [prices, packages, ids] = await Promise.all([
     // Cheapest published package per place, so the menu shows a live
     // "from" price instead of a typed one.
-    prisma.package.groupBy({ by: ["destinationId"], where: { published: true }, _min: { price: true } }),
+    prisma.package.groupBy({ by: ["destinationId"], where: { published: true, price: { gt: 0 } }, _min: { price: true } }),
     prisma.package.findMany({
       where: { published: true },
       orderBy: [{ destination: { tier: "asc" } }, { price: "asc" }],
@@ -46,7 +46,7 @@ export default async function Header() {
   const packageColumns = new Map<string, { title: string; slug: string; links: NavMenu["columns"][number]["links"] }>();
   for (const p of packages) {
     const col = packageColumns.get(p.destination.slug) ?? { title: p.destination.name, slug: p.destination.slug, links: [] };
-    if (col.links.length < 8) col.links.push({ label: p.title, href: `/packages/${p.slug}`, price: p.price });
+    if (col.links.length < 8) col.links.push({ label: p.title, href: `/packages/${p.slug}`, price: p.price || undefined });
     packageColumns.set(p.destination.slug, col);
   }
 

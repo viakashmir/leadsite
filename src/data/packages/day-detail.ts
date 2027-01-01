@@ -11,7 +11,7 @@ export type Place = "srinagar" | "houseboat" | "gulmarg" | "pahalgam" | "sonamar
 export type DayDetail = {
   more: string; // a paragraph on how the day actually runs
   optional?: string; // add-ons, usually paid locally
-  sleep: Place; // where the night is spent
+  sleep?: Place; // where the night is spent
 };
 
 export const DAY_DETAIL: Record<DayKey, DayDetail> = {

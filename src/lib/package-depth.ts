@@ -5,6 +5,8 @@
 // that the itinerary does not include. No typed fares, no em dashes.
 
 import { D, type DayKey } from "@/data/packages/kashmir";
+import { tripPlan } from "@/data/packages/trip-plans";
+import { buildTripPlanDepth } from "@/lib/trip-plan-depth";
 import { CATALOG_DAYS, DAY_DETAIL, DAY_KEYWORDS, type DayDetail, type Place } from "@/data/packages/day-detail";
 
 type Pkg = {
@@ -17,7 +19,7 @@ type Pkg = {
   destination: { slug: string; name: string };
 };
 
-export type DepthDay = { label: string; text: string; detail?: DayDetail; sleep?: Place };
+export type DepthDay = { label: string; text: string; detail?: DayDetail; sleep?: Place; bed?: string }; // bed: the stop's own name, for written plans
 export type DepthSection = { h: string; p?: string[]; list?: string[] };
 export type PackageDepth = {
   days: DepthDay[];
@@ -186,6 +188,8 @@ export function packageLabel(pkg: { slug: string; title: string; durationNights:
 }
 
 export function buildPackageDepth(pkg: Pkg, label?: string): PackageDepth | null {
+  const plan = tripPlan(pkg.slug);
+  if (plan) return buildTripPlanDepth(plan);
   if (pkg.destination.slug !== "kashmir") return null;
   const tags = pkg.theme.split(",").map((t) => t.trim()).filter(Boolean);
   const lines = pkg.itinerary.split("\n").filter(Boolean);

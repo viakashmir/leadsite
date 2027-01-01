@@ -38,28 +38,30 @@ const TOOLS: Record<AgentToolName, (args: unknown) => Promise<string>> = {
     const rows = await prisma.package.findMany({
       where: {
         published: true,
-        price: { gt: 0, ...(a.max_price && { lte: Math.floor(a.max_price) }) },
+        // A price limit leaves out trips that are priced on request.
+        ...(a.max_price && { price: { gt: 0, lte: Math.floor(a.max_price) } }),
         ...(a.nights && { durationNights: a.nights }),
         ...(a.theme && { theme: like(a.theme) }),
         ...(a.destination && {
           OR: [{ destination: { name: like(a.destination) } }, { city: { name: like(a.destination) } }, { title: like(a.destination) }, { summary: like(a.destination) }],
         }),
       },
-      orderBy: { price: "asc" },
-      take: a.limit,
       select: { slug: true, title: true, price: true, durationNights: true, durationDays: true, theme: true, destination: { select: { name: true } } },
     });
+    // Cheapest first, then the trips priced on request.
+    rows.sort((x, y) => (x.price || Infinity) - (y.price || Infinity) || 0);
+    rows.length = Math.min(rows.length, a.limit ?? rows.length);
     return JSON.stringify({
       count: rows.length,
       currency: "INR",
-      price_basis: "per person, starting price",
+      price_basis: "per person, starting price; null means price on request",
       packages: rows.map((p) => ({
         slug: p.slug,
         title: p.title,
         destination: p.destination.name,
         nights: p.durationNights,
         days: p.durationDays,
-        from_price: p.price,
+        from_price: p.price > 0 ? p.price : null,
         themes: p.theme.split(",").map((t) => t.trim()).filter(Boolean),
         url: `${SITE_URL}/packages/${p.slug}`,
       })),

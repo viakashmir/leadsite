@@ -19,6 +19,8 @@ import { buildPackageDepth, packageLabel } from "@/lib/package-depth";
 import { titleCase } from "@/lib/text";
 import { ogImages } from "@/lib/og";
 import { tourPackagesUrl } from "@/lib/urls";
+import { tripPlan } from "@/data/packages/trip-plans";
+import { postsForPlace } from "@/lib/topicLinks";
 
 // No timed rebuilds: every timed ISR rebuild is a billed ISR write, and
 // crawlers hitting thousands of pages hourly blocked the Vercel account.
@@ -59,7 +61,8 @@ export async function generateMetadata({
   const description =
     fitDescription([
       `${pkg.title}${pkg.price > 0 ? `, from ${formatINR(pkg.price)} per person` : ""}.`,
-      leadSentences(pkg.summary, 95),
+      // Written plans: the sentence that sells the route, not the list of nights.
+      leadSentences(tripPlan(pkg.slug)?.intro ?? pkg.summary, 100),
       "Day-by-day plan, stays and what is included.",
       "Fully customisable; compare up to 3 free quotes.",
       "Compare up to 3 free quotes.",
@@ -112,7 +115,7 @@ export default async function PackagePage({
   const faqs = [
     {
       q: `How much does the ${pkg.title} cost?`,
-      a: `It starts from ${formatINR(pkg.price)} per person for ${pkg.durationNights} nights and ${pkg.durationDays} days. The final price depends on your dates, hotel category and group size; up to 3 verified agents send you quotes to compare.`,
+      a: pkg.price <= 0 ? `We do not print a price for this trip, because it changes with your dates, hotels, group size and starting city. Send your dates once and up to 3 verified agents quote it in writing, free, so you can compare the full cost before paying anything.` : `It starts from ${formatINR(pkg.price)} per person for ${pkg.durationNights} nights and ${pkg.durationDays} days. The final price depends on your dates, hotel category and group size; up to 3 verified agents send you quotes to compare.`,
     },
     {
       q: `How many days do I need for this ${pkg.destination.name} trip?`,
@@ -139,6 +142,8 @@ export default async function PackagePage({
   const depth = buildPackageDepth(pkg, packageLabel(pkg, siblings));
   if (depth) faqs.splice(1, faqs.length - 1, ...depth.faqs);
   const dayDetail = depth?.days;
+  // Written plans link the guides that back them up (visa, weather, routes).
+  const guides = tripPlan(pkg.slug) ? postsForPlace({ destination: pkg.destination.slug, city: pkg.city?.slug, limit: 5 }) : [];
 
   return (
     <article>
@@ -186,14 +191,17 @@ export default async function PackagePage({
           provider: pkg.agent
             ? { "@type": "TravelAgency", name: pkg.agent.companyName }
             : { "@id": ORG_ID },
-          offers: {
-            "@type": "Offer",
-            priceCurrency: "INR",
-            price: pkg.price,
-            availability: "https://schema.org/InStock",
-            url: `${SITE_URL}/packages/${pkg.slug}`,
-            description: "Starting price per person",
-          },
+          // An Offer without a price is invalid: leave it out for "price on request".
+          ...(pkg.price > 0 && {
+            offers: {
+              "@type": "Offer",
+              priceCurrency: "INR",
+              price: pkg.price,
+              availability: "https://schema.org/InStock",
+              url: `${SITE_URL}/packages/${pkg.slug}`,
+              description: "Starting price per person",
+            },
+          }),
         }}
       />
 
@@ -267,6 +275,7 @@ export default async function PackagePage({
                         )}
                       </>
                     )}
+                    {dayDetail?.[i]?.bed && <p className="text-xs font-semibold text-ink-soft">Overnight: {dayDetail[i].bed}</p>}
                     {dayDetail?.[i]?.sleep && dayDetail[i].sleep !== "home" && (
                       <p className="text-xs font-semibold text-ink-soft">
                         Overnight: {dayDetail[i].sleep === "houseboat" ? "Houseboat on the lake" : titleCase(dayDetail[i].sleep!)}
@@ -299,6 +308,24 @@ export default async function PackagePage({
             <Faqs faqs={faqs} />
           </section>
 
+          {guides.length > 0 && (
+            <section className="mt-5">
+              <h2 className="mb-2 text-xl font-bold tracking-tight text-ink sm:text-2xl">Guides for This Trip</h2>
+              <ul className="list-disc space-y-1.5 pl-5">
+                <li>
+                  <Link href={tourPackagesUrl(pkg.city?.slug ?? pkg.destination.slug)} className="font-semibold text-brand hover:underline">
+                    {pkg.city?.name ?? pkg.destination.name} tour packages
+                  </Link>
+                </li>
+                {guides.map((g) => (
+                  <li key={g.href}>
+                    <Link href={g.href} className="font-semibold text-brand hover:underline">{g.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {tags.length > 0 && (
             <div className="mt-5 flex flex-wrap gap-1.5">
               {tags.map((tag) => (
@@ -317,9 +344,18 @@ export default async function PackagePage({
         <div id="get-quotes" className="scroll-mt-20 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:self-start lg:overflow-y-auto">
           <div className="mb-2.5 flex items-center justify-between gap-3 rounded-[14px] bg-zinc-50 px-4 py-2.5">
             <p className="text-ink">
-              <span className="block text-[11px] text-ink-soft">Starting price</span>
-              <span className="text-xl font-bold">{formatINR(pkg.price)}</span>{" "}
-              <span className="text-xs text-ink-soft">/ person</span>
+              {pkg.price > 0 ? (
+                <>
+                  <span className="block text-[11px] text-ink-soft">Starting price</span>
+                  <span className="text-xl font-bold">{formatINR(pkg.price)}</span>{" "}
+                  <span className="text-xs text-ink-soft">/ person</span>
+                </>
+              ) : (
+                <>
+                  <span className="block text-[11px] text-ink-soft">Price on request</span>
+                  <span className="text-base font-bold">Up to 3 free quotes</span>
+                </>
+              )}
             </p>
             <p className="text-right text-xs text-ink-soft">
               <span className="block font-semibold text-ink">

@@ -108,17 +108,20 @@ async function factsFor(t: Target, themeTag?: string) {
   return tag ? rows.filter((r) => r.theme.toLowerCase().includes(tag)) : rows;
 }
 const lowest = (xs: number[]) => (xs.length ? Math.min(...xs) : null);
+// Price 0 means "price on request": it never counts as the lowest price.
+const lowestPrice = (rows: { price: number }[]) => lowest(rows.map((r) => r.price).filter((x) => x > 0));
 
-// Distinct lengths (nights) of the published packages in scope.
+// Distinct lengths (nights) of the priced packages in scope. Each length
+// becomes its own page, which a single price-on-request plan cannot fill.
 export async function packageNightsFor(t: Target): Promise<number[]> {
-  return [...new Set((await factsFor(t)).map((r) => r.durationNights))];
+  return [...new Set((await factsFor(t)).filter((r) => r.price > 0).map((r) => r.durationNights))];
 }
 
 // Live count and lowest price of published packages of one length, for the
 // answer line on duration pages (the grid itself shows only the newest 24).
 export async function durationStats(t: Target, nights: number) {
   const rows = (await factsFor(t)).filter((r) => r.durationNights === nights);
-  return { count: rows.length, fromPrice: lowest(rows.map((r) => r.price)) };
+  return { count: rows.length, fromPrice: lowestPrice(rows) };
 }
 
 // Live count, length range and lowest price of every published package in
@@ -128,7 +131,9 @@ export async function scopeStats(t: Target, themeTag?: string) {
   const nights = rows.map((r) => r.durationNights);
   return {
     count: rows.length,
-    fromPrice: lowest(rows.map((r) => r.price)),
+    // Theme and departure-city pages open up on priced packages only.
+    pricedCount: rows.filter((r) => r.price > 0).length,
+    fromPrice: lowestPrice(rows),
     minNights: lowest(nights),
     maxNights: nights.length ? Math.max(...nights) : null,
   };
