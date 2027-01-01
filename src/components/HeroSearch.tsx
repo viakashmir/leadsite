@@ -5,6 +5,14 @@ import { useRouter } from "next/navigation";
 
 export type SearchDestination = { name: string; href: string };
 
+// WebMCP form annotations: an agent in the browser can fill this form in.
+// Spread because React's types do not know these attributes yet.
+const WEBMCP_FORM = {
+  toolname: "open_destination",
+  tooldescription: "Open the holiday packages page for a destination, for example Kashmir, Kerala or the Maldives.",
+};
+const WEBMCP_INPUT = { toolparamdescription: "State, country or town to travel to" };
+
 // Homepage hero search: type a destination, land on its packages page.
 // A name we don't cover goes to the full destinations list instead.
 export default function HeroSearch({ destinations }: { destinations: SearchDestination[] }) {
@@ -25,6 +33,7 @@ export default function HeroSearch({ destinations }: { destinations: SearchDesti
     <form
       onSubmit={go}
       role="search"
+      {...WEBMCP_FORM}
       className="flex w-full max-w-xl items-center gap-2 rounded-2xl bg-white p-2 pl-4 shadow-2xl shadow-black/30"
     >
       <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0 text-brand" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
@@ -33,6 +42,8 @@ export default function HeroSearch({ destinations }: { destinations: SearchDesti
       <label className="min-w-0 flex-1">
         <span className="block text-[11px] font-semibold uppercase tracking-wider text-ink-soft">Where to?</span>
         <input
+          name="destination"
+          {...WEBMCP_INPUT}
           value={q}
           onChange={(e) => setQ(e.target.value)}
           list={listId}

@@ -44,6 +44,36 @@
   }
 }
 
+/* Package card (components/TripCardView.tsx). Named classes because a page
+   holds up to 40 cards; utilities on the element would still win over these. */
+@layer components {
+  .trip { @apply flex h-full flex-col; }
+  .trip-photo { @apply relative block aspect-[4/3] overflow-hidden rounded-2xl bg-gradient-to-br from-royal to-royal-2; }
+  .trip-img { @apply object-cover transition duration-500 group-hover:scale-105; }
+  .trip-nophoto { @apply absolute inset-0 flex items-center justify-center text-xl font-bold text-white/50; }
+  .trip-tags { @apply absolute left-2.5 top-2.5 flex gap-1.5; }
+  .trip-tags > span { @apply rounded-md px-2 py-1 text-[11px] font-semibold text-white shadow-sm; }
+  .trip-meta { @apply mt-2.5 flex items-center gap-2 text-xs; }
+  .trip-meta > span { @apply rounded-md bg-zinc-100 px-2 py-1 font-semibold text-ink; }
+  .trip-meta > i { @apply not-italic text-ink-soft; }
+  .trip-title { @apply mt-1.5 line-clamp-2 min-h-[2.6em] text-[15px] font-semibold leading-snug text-ink; }
+  .trip-title > a { @apply hover:text-brand; }
+  .trip-route { @apply mt-2 truncate rounded-md bg-brand-tint px-2 py-1 text-xs text-ink-soft; }
+  .trip-route i { @apply mx-1 not-italic text-brand; }
+  .trip-route b { @apply font-semibold text-ink; }
+  .trip-route em { @apply ml-1 font-semibold not-italic text-brand; }
+  .trip-price { @apply mt-2 text-ink; }
+  .trip-price > span { @apply text-[11px] text-ink-soft; }
+  .trip-price > b { @apply text-lg font-bold; }
+  .trip-price > small { @apply text-xs text-ink-soft; }
+  .trip-actions { @apply mt-auto flex items-center gap-2 pt-2.5; }
+  .trip-call { @apply grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-brand/40 text-brand hover:bg-brand-tint; }
+  .trip-call > svg { @apply h-4 w-4; }
+  .trip-wa { @apply grid h-9 w-9 shrink-0 place-items-center rounded-lg text-[#25D366] hover:bg-[#25D366]/10; }
+  .trip-wa > svg { @apply h-7 w-7; }
+  .trip-go { @apply flex h-9 flex-1 items-center justify-center rounded-lg bg-brand px-3 text-[13px] font-semibold text-white hover:bg-brand-dark; }
+}
+
 /* Swipeable rows (chip navigation) without a visible scrollbar. */
 .no-scrollbar {
   scrollbar-width: none;

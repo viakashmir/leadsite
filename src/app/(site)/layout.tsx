@@ -5,6 +5,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import MobileQuoteBar from "@/components/MobileQuoteBar";
+import CardIcons from "@/components/CardIcons";
+import WebMcp from "@/components/WebMcp";
 import Analytics from "@/components/Analytics";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import GoogleTag from "@/components/GoogleTag";
@@ -60,6 +62,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-full flex flex-col bg-white pb-20 text-ink lg:pb-0">
         <NavigationProgress />
+        <CardIcons />
         <JsonLd data={siteGraph()} />
         <Header />
         <main className="flex-1">{children}</main>
@@ -67,6 +70,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <MobileQuoteBar fallback={await quotePlaces()} />
         <WhatsAppButton />
         <Analytics />
+        <WebMcp />
       </body>
     </html>
   );

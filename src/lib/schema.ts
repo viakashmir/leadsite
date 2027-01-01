@@ -1,7 +1,7 @@
 // Shared schema.org graph pieces. Organization and WebSite are emitted once per
 // page by the site layout; page-level nodes point at them by @id so Google and
 // AI crawlers see one consistent publisher behind every guide and package page.
-import { EDITORIAL_TEAM, ORG, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+import { EDITORIAL_TEAM, ORG, SITE_DESCRIPTION, SITE_NAME, SITE_URL, WHATSAPP_DIGITS } from "@/lib/site";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -10,8 +10,13 @@ export const LOGO_URL = `${SITE_URL}/logo.png`;
 const ref = (id: string) => ({ "@id": id });
 
 export function organizationSchema() {
+  // The number on every page's call and WhatsApp buttons, unless a separate
+  // office number is set.
+  const phone = ORG.phone || `+${WHATSAPP_DIGITS}`;
   return {
-    "@type": "TravelAgency",
+    // TravelAgency is a kind of Organization; both are named because many
+    // readers look for the word "Organization" and do not know the subtypes.
+    "@type": ["Organization", "TravelAgency"],
     "@id": ORG_ID,
     name: SITE_NAME,
     url: SITE_URL,
@@ -22,20 +27,19 @@ export function organizationSchema() {
     knowsAbout: ["India tour packages", "International holiday packages", "Honeymoon packages", "Travel planning"],
     ...(ORG.legalName && { legalName: ORG.legalName }),
     ...(ORG.email && { email: ORG.email }),
-    ...(ORG.phone && { telephone: ORG.phone }),
+    telephone: phone,
     ...(ORG.foundingDate && { foundingDate: ORG.foundingDate }),
     ...(ORG.address && { address: { "@type": "PostalAddress", ...ORG.address } }),
     ...(ORG.sameAs.length > 0 && { sameAs: ORG.sameAs }),
-    ...((ORG.email || ORG.phone) && {
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "customer support",
-        areaServed: "IN",
-        availableLanguage: ["English", "Hindi"],
-        ...(ORG.email && { email: ORG.email }),
-        ...(ORG.phone && { telephone: ORG.phone }),
-      },
-    }),
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      url: `${SITE_URL}/contact-us`,
+      telephone: phone,
+      areaServed: "IN",
+      availableLanguage: ["English", "Hindi"],
+      ...(ORG.email && { email: ORG.email }),
+    },
   };
 }
 

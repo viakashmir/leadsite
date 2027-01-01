@@ -13,6 +13,16 @@ const SECURITY_HEADERS = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
 ];
 
+// Where agents find the site map for assistants, the Markdown twin of a page
+// and the MCP server (RFC 8288). md is the page's own Markdown address.
+const agentLinks = (md?: string) =>
+  [
+    `</llms.txt>; rel="describedby"; type="text/markdown"`,
+    ...(md ? [`<${md}>; rel="alternate"; type="text/markdown"`] : []),
+    `</.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"`,
+  ].join(", ");
+const WANTS_MARKDOWN = [{ type: "header" as const, key: "accept", value: ".*text/markdown.*" }];
+
 const PRIVATE_HEADERS = [
   { key: "X-Robots-Tag", value: "noindex, nofollow" },
   { key: "Cache-Control", value: "private, no-store" },
@@ -44,6 +54,14 @@ const nextConfig: NextConfig = {
       // Photos exported to public/media at build (scripts/export-media.ts).
       // URLs change whenever a photo changes, so they never need revalidating.
       { source: "/media/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, s-maxage=31536000, immutable" }] },
+      // These addresses answer in HTML or Markdown. Next.js writes its own Vary
+      // header on HTML pages, so a CDN that caches pages (Hostinger's does not)
+      // would have to be told to keep the two apart by Accept.
+      { source: "/", headers: [{ key: "Link", value: agentLinks("/index.md") }] },
+      {
+        source: "/:kind(blog|packages)/:slug([a-z0-9-]+)",
+        headers: [{ key: "Link", value: agentLinks("/:kind/:slug.md") }],
+      },
       { source: "/admin/:path*", headers: PRIVATE_HEADERS },
       { source: "/agent/dashboard/:path*", headers: PRIVATE_HEADERS },
       { source: "/api/:path*", headers: PRIVATE_HEADERS },
@@ -64,7 +82,17 @@ const nextConfig: NextConfig = {
   },
   // IndexNow expects the key at /{key}.txt on the site root.
   async rewrites() {
-    return [{ source: `/${INDEXNOW_KEY}.txt`, destination: "/indexnow.txt" }];
+    return {
+      // Before the pages themselves, or the HTML page would answer first.
+      beforeFiles: [
+        { source: "/", has: WANTS_MARKDOWN, destination: "/md" },
+        { source: "/index.md", destination: "/md" },
+        { source: "/:kind(blog|packages)/:slug([a-z0-9-]+)\\.md", destination: "/md/:kind/:slug" },
+        { source: "/:kind(blog|packages)/:slug([a-z0-9-]+)", has: WANTS_MARKDOWN, destination: "/md/:kind/:slug" },
+      ],
+      afterFiles: [{ source: `/${INDEXNOW_KEY}.txt`, destination: "/indexnow.txt" }],
+      fallback: [],
+    };
   },
   async redirects() {
     return [
