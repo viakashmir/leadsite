@@ -8,8 +8,8 @@ import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
 import { HUB_PATH, HUB_TOPICS, faqCount, topicUrl } from "@/data/kashmir-faq";
 
 const QUICK_ANSWERS: [string, string, string][] = [
-  ["Is Kashmir open for tourists?", "Yes. Srinagar, Gulmarg, Pahalgam town, Betaab Valley, Aru Valley and Sonamarg town are open.", "kashmir-travel-updates"],
-  ["Which places in Kashmir are closed?", "Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top and Tosamaidan are on the official list dated 7 July 2026. Doodhpathri and Yusmarg have been shut since 4 September 2026.", "kashmir-travel-updates"],
+  ["Is Kashmir open for tourists?", "Yes, but heavy snow has brought curbs. On 31 December 2026 police barred tourists from Sonamarg until further notice, Gurez is out of bounds, and the Gulmarg Gondola was shut on 1 January 2027 over avalanche risk. Flights and the Jammu to Srinagar highway run with limits. Check before you travel.", "kashmir-travel-updates"],
+  ["Which places in Kashmir are closed?", "Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top and Tosamaidan are on the official list dated 7 July 2026. That order ran to 31 December 2026, and no renewal or reopening notice had been found by 1 January 2027. Doodhpathri and Yusmarg have been shut since 4 September 2026.", "kashmir-travel-updates"],
   ["What is the emergency number in Kashmir?", "112. The Tourist Police in Srinagar is on 0194-2477224 and the national tourist helpline is 1363.", "emergency-numbers-kashmir-tourists"],
   ["Is alcohol allowed in Kashmir?", "Yes. It is legal but sold only in licensed shops and some hotel bars. One person may hold up to 12 bottles of 750 ml of spirits.", "alcohol-in-kashmir-rules"],
   ["How long are power cuts in Srinagar in winter?", "About half an hour to 3 hours a day under the October 2026 plan. Some rural areas face 6 to 8 hours.", "power-cuts-and-heating-in-kashmir"],

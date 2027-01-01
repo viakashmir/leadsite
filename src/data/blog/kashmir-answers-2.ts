@@ -504,7 +504,7 @@ export const KASHMIR_ANSWERS_2: BlogPost[] = [
       {
         h: "Which sites are closed at the moment?",
         p: [
-          "The official list of closed tourist destinations dated 7 July 2026 includes the prehistoric site at Burzahom and the Buddhist monastery at Harwan, both on the edge of Srinagar. Martand, Awantipora, Naranag and Parihaspora are not on that list. The Anantnag notice runs to 31 December 2026 and can be extended, so ask your driver or the Tourist Reception Centre before a special trip.",
+          "The official list of closed tourist destinations dated 7 July 2026 includes the prehistoric site at Burzahom and the Buddhist monastery at Harwan, both on the edge of Srinagar. Martand, Awantipora, Naranag and Parihaspora are not on that list. The Anantnag notice ran to 31 December 2026, and we found no reopening notice on 1 January 2027, so ask your driver or the Tourist Reception Centre before a special trip.",
         ],
       },
       {

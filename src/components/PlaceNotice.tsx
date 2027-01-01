@@ -1,14 +1,18 @@
 import Link from "@/components/SiteLink";
-import { STATUS_CHECKED, STATUS_CHECKED_LABEL, STATUS_PAGE, closedMentions, statusFor } from "@/data/place-status";
+import WeatherAlert from "@/components/WeatherAlert";
+import { STATUS_CHECKED, STATUS_CHECKED_LABEL, STATUS_PAGE, closedMentions, isKashmirPath, statusFor } from "@/data/place-status";
 
 // Shown under the heading of any page about a place that is closed to visitors.
 // With `text`, also names any other closed place the page mentions.
 export default function PlaceNotice({ path, text }: { path: string; text?: string }) {
   const s = statusFor(path);
   const others = text ? closedMentions(path, text) : [];
-  if (!s && others.length === 0) return null;
+  const alert = isKashmirPath(path) ? <WeatherAlert /> : null;
+  if (!s && others.length === 0) return alert;
   const list = others.length > 1 ? `${others.slice(0, -1).join(", ")} and ${others.at(-1)}` : others[0];
   return (
+    <>
+    {alert}
     <section className="mx-auto max-w-7xl px-4 pt-4" aria-label="Visitor status">
       <div className="max-w-3xl rounded-[14px] border border-amber-300 bg-amber-50 p-4 text-sm leading-relaxed text-ink">
         {s && (
@@ -33,5 +37,6 @@ export default function PlaceNotice({ path, text }: { path: string; text?: strin
         </p>
       </div>
     </section>
+    </>
   );
 }
