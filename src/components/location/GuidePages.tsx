@@ -758,6 +758,8 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
           description: (await guideMetadata(r)).description ?? undefined,
           datePublished: published,
           dateModified: updated,
+          // The place's own photo, else its town's or state's, as on the share card.
+          image: [r.kind === "place" ? r.place.heroImage : null, r.city?.heroImage, d.heroImage].filter(isPhoto).map(absoluteUrl)[0],
           about: subject,
         })}
       />
