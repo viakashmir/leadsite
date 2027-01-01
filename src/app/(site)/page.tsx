@@ -1,3 +1,4 @@
+import { tripPlan } from "@/data/packages/trip-plans";
 import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import Image from "next/image";
@@ -152,7 +153,7 @@ export default async function Home() {
   // catalogue, and theme rows (winter, honeymoon, family...) for the biggest
   // one. Rows need 3+ packages so none looks empty.
   const byDestination = new Map<string, HomePackage[]>();
-  for (const p of packages) byDestination.set(p.destinationId, [...(byDestination.get(p.destinationId) ?? []), p]);
+  for (const p of packages.filter((p) => !tripPlan(p.slug))) byDestination.set(p.destinationId, [...(byDestination.get(p.destinationId) ?? []), p]);
   const groups = [...byDestination.values()].sort((a, b) => b.length - a.length);
   type Row = { key: string; title: string; subtitle?: string; href: string; items: HomePackage[] };
   const rows: Row[] = [];
@@ -188,16 +189,16 @@ export default async function Home() {
   }
   const [leadRow, ...moreRows] = rows;
 
-  // Written plans priced on request: one trip per place in turn.
-  const onRequest = new Map<string, HomePackage[]>();
-  for (const p of allPackages.filter((p) => p.price <= 0)) onRequest.set(p.destinationId, [...(onRequest.get(p.destinationId) ?? []), p]);
-  if (onRequest.size >= 3)
+  // Written trip plans: one trip per place in turn.
+  const planned = new Map<string, HomePackage[]>();
+  for (const p of allPackages.filter((p) => tripPlan(p.slug))) planned.set(p.destinationId, [...(planned.get(p.destinationId) ?? []), p]);
+  if (planned.size >= 3)
     moreRows.push({
       key: "planned",
       title: "Yatras, hills, beaches and trips abroad",
       subtitle: "Full day-by-day plans. Tell us your dates and compare up to 3 free quotes.",
       href: "/tour-packages",
-      items: pick(interleave([...onRequest.values()], 12), 12),
+      items: pick(interleave([...planned.values()], 12), 12),
     });
 
   // Budget hook: the cheapest real Kashmir trips, cheapest first.

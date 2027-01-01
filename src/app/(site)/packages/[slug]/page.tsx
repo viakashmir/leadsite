@@ -19,7 +19,7 @@ import { buildPackageDepth, packageLabel } from "@/lib/package-depth";
 import { titleCase } from "@/lib/text";
 import { ogImages } from "@/lib/og";
 import { tourPackagesUrl } from "@/lib/urls";
-import { tripPlan } from "@/data/packages/trip-plans";
+import { planPriceBasis, tripPlan } from "@/data/packages/trip-plans";
 import { postsForPlace } from "@/lib/topicLinks";
 
 // No timed rebuilds: every timed ISR rebuild is a billed ISR write, and
@@ -112,10 +112,11 @@ export default async function PackagePage({
   // Answer-style FAQ built only from this package's own data, so it is always
   // accurate. Search and AI answer engines quote this format directly.
   const place = pkg.city?.name ?? pkg.destination.name;
+  const basis = planPriceBasis(pkg.slug);
   const faqs = [
     {
       q: `How much does the ${pkg.title} cost?`,
-      a: pkg.price <= 0 ? `We do not print a price for this trip, because it changes with your dates, hotels, group size and starting city. Send your dates once and up to 3 verified agents quote it in writing, free, so you can compare the full cost before paying anything.` : `It starts from ${formatINR(pkg.price)} per person for ${pkg.durationNights} nights and ${pkg.durationDays} days. The final price depends on your dates, hotel category and group size; up to 3 verified agents send you quotes to compare.`,
+      a: pkg.price <= 0 ? `We do not print a price for this trip, because it changes with your dates, hotels, group size and starting city. Send your dates once and up to 3 verified agents quote it in writing, free, so you can compare the full cost before paying anything.` : `It starts from ${formatINR(pkg.price)} per person for ${pkg.durationNights} nights and ${pkg.durationDays} days${basis ? `, with ${basis}` : ""}. The final price depends on your dates, hotel category and group size; up to 3 verified agents send you quotes to compare.`,
     },
     {
       q: `How many days do I need for this ${pkg.destination.name} trip?`,
@@ -199,7 +200,7 @@ export default async function PackagePage({
               price: pkg.price,
               availability: "https://schema.org/InStock",
               url: `${SITE_URL}/packages/${pkg.slug}`,
-              description: "Starting price per person",
+              description: basis ? `Starting price per person: ${basis}` : "Starting price per person",
             },
           }),
         }}
@@ -349,6 +350,7 @@ export default async function PackagePage({
                   <span className="block text-[11px] text-ink-soft">Starting price</span>
                   <span className="text-xl font-bold">{formatINR(pkg.price)}</span>{" "}
                   <span className="text-xs text-ink-soft">/ person</span>
+                  {basis && <span className="mt-0.5 block text-[11px] leading-snug text-ink-soft">{basis}</span>}
                 </>
               ) : (
                 <>

@@ -108,7 +108,7 @@ async function sliceReady(t: Target, v: PackagesPageVariant): Promise<boolean> {
   const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
   if (sliceContent(own, v)?.intro) return true;
   if (v.origin && !v.origin.major) return false;
-  return (await scopeStats(t, v.theme?.tag)).pricedCount >= MIN_PACKAGES_FOR_SLICE;
+  return (await scopeStats(t, v.theme?.tag)).catalogueCount >= MIN_PACKAGES_FOR_SLICE;
 }
 
 export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): Promise<Metadata> {

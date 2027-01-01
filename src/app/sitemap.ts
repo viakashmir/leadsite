@@ -4,6 +4,7 @@ import { SITE_URL, absoluteUrl } from "@/lib/site";
 import { isPhoto, packagePhoto } from "@/lib/media";
 import { allRoutes } from "@/data/routes";
 import { indexableDurations } from "@/lib/durations";
+import { tripPlan } from "@/data/packages/trip-plans";
 import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { readContent } from "@/lib/locations";
@@ -133,7 +134,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Package lengths per scope, for the length pages that are real pages.
   const nightsIn = new Map<string, Set<number>>();
   for (const p of packages) {
-    if (p.price <= 0) continue; // price on request: same rule as sliceReady()
+    if (p.price <= 0 || tripPlan(p.slug)) continue; // same rule as sliceReady()
     // "d:" and "c:" keys: a destination and a city can share a slug.
     const scopes = [p.destination?.slug && `d:${p.destination.slug}`, p.city?.slug && `c:${p.city.slug}`].filter(Boolean) as string[];
     for (const scope of scopes) {

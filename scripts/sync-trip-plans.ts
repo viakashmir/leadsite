@@ -1,6 +1,6 @@
 // Build step: adds the written trip plans (src/data/packages/trip-plans.ts) to
-// the database the first time a deploy carries them. It only ever creates
-// missing rows, and does nothing once any plan exists, so prices, photos and
+// the database the first time a deploy carries them, and a starting price to
+// plans that have none. It never changes anything else, so prices, photos and
 // text edited in the admin panel (or a plan deleted there) are never touched.
 // Like export-media.ts it never fails or hangs the build.
 //
@@ -15,8 +15,15 @@ const DEADLINE_MS = 60 * 1000;
 async function main() {
   if (!process.env.DATABASE_URL) return console.log("[trip-plans] skipped (no DATABASE_URL)");
   const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL, max: 1, connectionTimeoutMillis: 20000, query_timeout: 30000 }) });
+  let priced = 0;
   try {
     const have = new Set((await prisma.package.findMany({ where: { slug: { in: TRIP_PLANS.map((p) => p.slug) } }, select: { slug: true } })).map((p) => p.slug));
+    // Give a price to plans still on request; any other price is left alone.
+    for (const p of TRIP_PLANS) {
+      const { price } = planRow(p);
+      if (have.has(p.slug) && price > 0) priced += (await prisma.package.updateMany({ where: { slug: p.slug, price: 0 }, data: { price } })).count;
+    }
+    if (priced) console.log(`[trip-plans] priced ${priced} packages`);
     if (have.size > 0 && !process.argv.includes("--add")) return console.log(`[trip-plans] already loaded (${have.size})`);
     const [dests, cities] = await Promise.all([
       prisma.destination.findMany({ select: { id: true, slug: true } }),

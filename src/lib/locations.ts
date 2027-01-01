@@ -1,3 +1,4 @@
+import { tripPlan } from "@/data/packages/trip-plans";
 import type { GUIDE_SECTIONS } from "@/data/locations";
 import { correctContent } from "@/data/content-corrections";
 import { cache } from "react";
@@ -111,10 +112,10 @@ const lowest = (xs: number[]) => (xs.length ? Math.min(...xs) : null);
 // Price 0 means "price on request": it never counts as the lowest price.
 const lowestPrice = (rows: { price: number }[]) => lowest(rows.map((r) => r.price).filter((x) => x > 0));
 
-// Distinct lengths (nights) of the priced packages in scope. Each length
-// becomes its own page, which a single price-on-request plan cannot fill.
+// Distinct lengths (nights) of the catalogue packages in scope. Each length
+// becomes its own page, which a single written trip plan cannot fill.
 export async function packageNightsFor(t: Target): Promise<number[]> {
-  return [...new Set((await factsFor(t)).filter((r) => r.price > 0).map((r) => r.durationNights))];
+  return [...new Set((await factsFor(t)).filter((r) => r.price > 0 && !tripPlan(r.slug)).map((r) => r.durationNights))];
 }
 
 // Live count and lowest price of published packages of one length, for the
@@ -124,6 +125,13 @@ export async function durationStats(t: Target, nights: number) {
   return { count: rows.length, fromPrice: lowestPrice(rows) };
 }
 
+// A circuit page also lists trips to just one of its stops (a Kedarnath trip on
+// the Char Dham page). Their price must not be quoted as the circuit's own.
+function mixesPartTrips(t: Target, rows: { slug: string; title: string }[]) {
+  const name = targetName(t).replace(/ Yatra$/, "");
+  return t.type === "circuit" && rows.some((r) => tripPlan(r.slug) && !r.title.includes(name));
+}
+
 // Live count, length range and lowest price of every published package in
 // scope (not only the newest 24 in the grid), for the hub answer line.
 export async function scopeStats(t: Target, themeTag?: string) {
@@ -131,9 +139,10 @@ export async function scopeStats(t: Target, themeTag?: string) {
   const nights = rows.map((r) => r.durationNights);
   return {
     count: rows.length,
-    // Theme and departure-city pages open up on priced packages only.
-    pricedCount: rows.filter((r) => r.price > 0).length,
-    fromPrice: lowestPrice(rows),
+    // Theme and departure-city pages open up on catalogue packages only: a few
+    // written trip plans would make dozens of near-identical pages.
+    catalogueCount: rows.filter((r) => r.price > 0 && !tripPlan(r.slug)).length,
+    fromPrice: mixesPartTrips(t, rows) ? null : lowestPrice(rows),
     minNights: lowest(nights),
     maxNights: nights.length ? Math.max(...nights) : null,
   };
@@ -164,7 +173,7 @@ const stats = (xs: number[]) => ({ count: xs.length, from: Math.min(...xs), medi
 
 export async function getPriceGuide(t: Target, opts: { themeTag?: string } = {}): Promise<PriceGuide | null> {
   const rows = (await factsFor(t, opts.themeTag)).filter((r) => r.price > 0);
-  if (rows.length < 3) return null; // too few to say anything useful
+  if (rows.length < 3 || mixesPartTrips(t, rows)) return null; // too few to say anything useful
   const nights = [...new Set(rows.map((r) => r.durationNights))].sort((a, b) => a - b);
   const tierOf = (theme: string) => {
     const tags = theme.split(",").map((x) => x.trim().toLowerCase());

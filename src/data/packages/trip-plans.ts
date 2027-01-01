@@ -1,11 +1,17 @@
 import { NORTH_PLANS } from "./trip-plans-north";
 import { INDIA_PLANS } from "./trip-plans-india";
 import { ABROAD_PLANS } from "./trip-plans-abroad";
+import { TRIP_PLAN_PRICES } from "./trip-plan-prices";
 import type { TripPlan } from "./trip-plans-type";
 
 export const TRIP_PLANS: TripPlan[] = [...NORTH_PLANS, ...INDIA_PLANS, ...ABROAD_PLANS];
 const bySlug = new Map(TRIP_PLANS.map((p) => [p.slug, p]));
 export const tripPlan = (slug: string) => bySlug.get(slug);
+// What a plan's starting price assumes, said next to the price on its page.
+export function planPriceBasis(slug: string): string | undefined {
+  const p = TRIP_PLAN_PRICES[slug];
+  return p && `${p.group} adults travelling together, two to a room, flights and GST/TCS extra`;
+}
 
 // The package row built from a plan. "N nights across A 2N, B 1N." is the form
 // routeFromSummary() reads for the route strip on the cards.
@@ -19,7 +25,7 @@ export function planRow(p: TripPlan) {
     heroImage: "",
     durationNights: nights,
     durationDays: nights + 1,
-    price: 0,
+    price: TRIP_PLAN_PRICES[p.slug]?.price ?? 0,
     theme: p.theme,
   };
 }
