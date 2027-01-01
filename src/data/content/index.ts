@@ -21,6 +21,7 @@ import { INTL_CITIES, INTL_DESTINATIONS } from "./international";
 import { FINAL_CITIES, FINAL_DESTINATIONS, FINAL_NEW_CITIES, FINAL_PLACES } from "./final-gaps";
 import { REST_CITIES, REST_CITY_FAQS, REST_DESTINATIONS, REST_PLACES } from "./remaining-states";
 import { EAST_CITIES, EAST_DESTINATIONS, EAST_PLACES } from "./east-ne";
+import { YATRA_CIRCUITS, YATRA_CITIES } from "./yatra";
 import { GUP_CITIES, GUP_CITY_FAQS, GUP_DESTINATION_FAQS, GUP_DESTINATIONS, GUP_PLACES } from "./gj-uk-up";
 import { KASHMIR_CITIES, KASHMIR_PLACES } from "./kashmir";
 import { KASHMIR_ORIGIN_DESTINATION } from "./kashmir-origins";
@@ -81,7 +82,7 @@ const BASE: Record<string, GuideContent> = {
 };
 
 const DESTINATION_CONTENT_BASE: Record<string, GuideContent> = Object.fromEntries(
-  Object.entries({ ...Object.fromEntries([...Object.keys(RJ_DESTINATIONS), ...Object.keys(TN_MH_DESTINATIONS), ...Object.keys(GUP_DESTINATIONS), ...Object.keys(EAST_DESTINATIONS), ...Object.keys(INTL_DESTINATIONS), ...Object.keys(REST_DESTINATIONS)].map((k) => [k, {}])), ...BASE, ...CIRCUIT_CONTENT } as Record<string, GuideContent>).map(([slug, c]) => [
+  Object.entries({ ...Object.fromEntries([...Object.keys(RJ_DESTINATIONS), ...Object.keys(TN_MH_DESTINATIONS), ...Object.keys(GUP_DESTINATIONS), ...Object.keys(EAST_DESTINATIONS), ...Object.keys(INTL_DESTINATIONS), ...Object.keys(REST_DESTINATIONS)].map((k) => [k, {}])), ...BASE, ...CIRCUIT_CONTENT, ...YATRA_CIRCUITS } as Record<string, GuideContent>).map(([slug, c]) => [
     slug,
     [DESTINATION_EXTRAS, DESTINATION_SUPPLEMENTS, { ...CULTURE_DESTINATIONS, goa: GOA_DESTINATION }, SOUTH_DESTINATIONS, RJ_DESTINATIONS, TN_MH_DESTINATIONS, KASHMIR_ORIGIN_DESTINATION, KASHMIR_WINTER_DESTINATION, KASHMIR_PACKAGES_DESTINATION, GUP_DESTINATIONS, GUP_DESTINATION_FAQS, EAST_DESTINATIONS, INTL_DESTINATIONS, REST_DESTINATIONS, FINAL_DESTINATIONS].reduce(
       (acc: GuideContent, extra: Record<string, Partial<GuideContent>>) => mergeContent(acc, extra[slug]),
@@ -95,7 +96,7 @@ const CITY_CONTENT_BASE: Record<string, GuideContent> = mergeAll( mergeAll(
   mergeAll(
   mergeAll(
   mergeAll(
-    mergeAll({ ...MANALI_CITIES, ...HIMACHAL_CITIES, ...LADAKH_CITIES, ...GOA_CITIES, ...SOUTH_CITIES, ...RJ_CITIES, ...TN_MH_CITIES, ...KASHMIR_CITIES, ...GUP_CITIES, ...EAST_CITIES, ...INTL_CITIES, ...REST_CITIES, ...FINAL_NEW_CITIES }, { ...CITY_SUPPLEMENTS, ...LADAKH_CITY_SUPPLEMENTS }),
+    mergeAll({ ...MANALI_CITIES, ...HIMACHAL_CITIES, ...LADAKH_CITIES, ...GOA_CITIES, ...SOUTH_CITIES, ...RJ_CITIES, ...TN_MH_CITIES, ...KASHMIR_CITIES, ...GUP_CITIES, ...YATRA_CITIES, ...EAST_CITIES, ...INTL_CITIES, ...REST_CITIES, ...FINAL_NEW_CITIES }, { ...CITY_SUPPLEMENTS, ...LADAKH_CITY_SUPPLEMENTS }),
     CULTURE_CITIES,
   ),
   { ...RJ_ORIGIN_COPY, ...GUP_CITY_FAQS },

@@ -4,7 +4,7 @@ import { withDepthFaqs } from "@/data/page-depth";
 import type { Metadata } from "next";
 import PlaceNotice from "@/components/PlaceNotice";
 import { fitDescription, leadSentences, nameList, packageFactLine, travelYear } from "@/lib/search-copy";
-import { postsForPlace, THEME_CATEGORIES } from "@/lib/topicLinks";
+import { postsForPlace, THEME_CATEGORIES, yatraPosts } from "@/lib/topicLinks";
 import { TopicArticles } from "@/components/location/TopicArticles";
 import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
@@ -31,9 +31,10 @@ import {
   PriceGuideBlock,
   priceFaqs,
 } from "@/components/location/blocks";
+import { QuoteTarget } from "@/components/QuoteButton";
 import TrustTicks from "@/components/TrustTicks";
 import { formatINR } from "@/lib/format";
-import { GUIDE_SECTIONS, ORIGIN_CITIES, THEMES } from "@/data/locations";
+import { CIRCUITS, GUIDE_SECTIONS, ORIGIN_CITIES, THEMES } from "@/data/locations";
 import {
   getMorePackageLinks,
   getPackagesFor,
@@ -63,8 +64,15 @@ type Origin = (typeof ORIGIN_CITIES)[number];
 export type PackagesPageVariant = { theme?: Theme; origin?: Origin };
 
 
+// People search for these as a yatra ("Kedarnath yatra package"), not a tour.
+const YATRA = new Set(["char-dham", "do-dham", "kedarnath", "badrinath"]);
+
 export function packagesPageTitle(t: Target, v: PackagesPageVariant) {
   const name = targetName(t);
+  if (!v.theme && YATRA.has(targetSlug(t))) {
+    const yatra = / Yatra$/.test(name) ? name : `${name} Yatra`;
+    return `${yatra} Packages${v.origin ? ` from ${v.origin.name}` : ""}`;
+  }
   if (v.theme) return `${name} ${v.theme.name} Packages`;
   if (v.origin) return `${name} Tour Packages from ${v.origin.name}`;
   return `${name} Tour Packages`;
@@ -128,7 +136,9 @@ export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): P
         ? t.destination.circuitStops.flatMap((x) => (x.city ? [x.city.name] : x.destination ? [x.destination.name] : []))
         : t.destination.cities.map((c) => c.name);
   const covering = nameList(stops, 52, 4);
-  const what = `${name} ${v.theme ? `${v.theme.name.toLowerCase()} ` : "tour "}packages`;
+  const what = YATRA.has(targetSlug(t)) && !v.theme && !v.origin
+    ? packagesPageTitle(t, v).replace(/ Packages$/, " packages")
+    : `${name} ${v.theme ? `${v.theme.name.toLowerCase()} ` : "tour "}packages`;
   // What makes this departure city's page different: how people get there.
   const originLine = v.origin
     ? (sliceCopy?.intro ?? "")
@@ -198,6 +208,12 @@ export default async function TargetPackagesPage({
     priceGuide && !v.origin ? [...priceFaqs(v.theme ? `${name} ${v.theme.name}` : name, priceGuide), ...(baseFaqs ?? [])] : baseFaqs,
   );
   const isCircuit = t.type === "circuit";
+  // The quote form lists states, not circuits: a circuit inside one state
+  // (Char Dham) opens on that state instead of an empty "Where to?".
+  const stopStates = new Map(
+    isCircuit ? dest.circuitStops.flatMap((s) => (s.city ? [s.city.destination] : s.destination ? [s.destination] : [])).map((d) => [d.id, d]) : [],
+  );
+  const formDestination = stopStates.size === 1 ? [...stopStates.values()][0] : null;
   // Totals over every published package in scope, not only the newest 24 in
   // the grid, so the badges and the answer line never disagree.
   const totals = packages.length > 0 ? await scopeStats(t, v.theme?.tag) : null;
@@ -253,7 +269,11 @@ export default async function TargetPackagesPage({
   const explore = await onlyIndexable(
     t.type === "destination"
       ? dest.cities.length > 0
-        ? dest.cities.map((c) => ({
+        ? [
+            // Circuits that stay inside this state, e.g. Char Dham in Uttarakhand.
+            ...CIRCUITS.filter((x) => x.covers.every((slug) => dest.cities.some((c) => c.slug === slug))),
+            ...dest.cities,
+          ].map((c) => ({
             title: c.name,
             href: tourPackagesUrl(c.slug),
             meta: "Packages",
@@ -291,7 +311,7 @@ export default async function TargetPackagesPage({
   // Topic cluster: the articles about this place, matched to the page's
   // theme (honeymoon, family...) or, for "from {city}" pages, to routes.
   const articles = isCircuit
-    ? []
+    ? (YATRA.has(slug) ? yatraPosts(slug) : [])
     : postsForPlace({
         destination: dest.slug,
         city: guideCity,
@@ -305,6 +325,7 @@ export default async function TargetPackagesPage({
 
   return (
     <div>
+      {formDestination && <QuoteTarget slugs={[formDestination.slug]} />}
       <JsonLd
         data={webPageSchema({
           path: packagesPagePath(t, v),
@@ -527,7 +548,7 @@ export default async function TargetPackagesPage({
         }
         side={
           <QuoteBox
-            destinationId={dest.id}
+            destinationId={formDestination?.id ?? dest.id}
             cityId={t.type === "city" ? t.city.id : undefined}
             title={`Get ${name} quotes from verified agents`}
           />

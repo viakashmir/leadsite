@@ -53,6 +53,8 @@ export function readMinutes(post: BlogPost) {
 // related links, so internal links concentrate on the page meant to rank
 // (Kashmir site study, 2026-12-20: the pillars had 1 to 9 internal links).
 const PILLARS: { destination: string; pillar: string; match: RegExp }[] = [
+  { destination: "uttarakhand", pillar: "char-dham-yatra-plan", match: /dham|kedarnath|badrinath|gangotri|haridwar/ },
+  { destination: "uttarakhand", pillar: "char-dham-yatra-2027-opening-dates", match: /dham|kedarnath|badrinath|gangotri/ },
   { destination: "kashmir", pillar: "kashmir-in-winter-snow-trip-guide", match: /snow|winter|december|january|february|chillai|ski|christmas|new-year|gulmarg/ },
   { destination: "kashmir", pillar: "gulmarg-gondola-guide", match: /gondola|gulmarg|apharwat|kongdori|cable-car/ },
   { destination: "kashmir", pillar: "best-time-to-visit-kashmir", match: /kashmir-in-|weather|temperature|season|best-time|packing/ },
@@ -91,6 +93,15 @@ function pairHash(a: string, b: string): number {
   for (const ch of `${a}|${b}`) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
   return h >>> 0;
 }
+
+// Yatra package pages an article should send readers to, most specific first.
+export const yatraHubs = (slug: string): { name: string; slug: string }[] =>
+  [
+    { re: /kedarnath/, name: "Kedarnath Yatra", slug: "kedarnath" },
+    { re: /badrinath/, name: "Badrinath Yatra", slug: "badrinath" },
+    { re: /do-dham|kedarnath|badrinath/, name: "Do Dham Yatra", slug: "do-dham" },
+    { re: /char-dham|do-dham|kedarnath|badrinath|gangotri|haridwar/, name: "Char Dham Yatra", slug: "char-dham" },
+  ].filter((h) => h.re.test(slug));
 
 // Theme package page that matches a post's category, where one exists.
 // Winter, snow and New Year posts also link to the destination's winter packages page.

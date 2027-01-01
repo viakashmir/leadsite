@@ -9,6 +9,7 @@ import { Blocks, ChipLinks, Faqs, PackageGrid, PageHero, Prose, QuoteBox, Sectio
 import { durationStats, getPackagesFor, packageNightsFor, readContent, resolveTarget, robotsFor, targetName, type Target } from "@/lib/locations";
 import { durationBySlug, durationsFor, indexableDurations, type Duration } from "@/lib/durations";
 import { webPageSchema } from "@/lib/schema";
+import { QuoteTarget } from "@/components/QuoteButton";
 import { guideUrl, tourPackagesUrl } from "@/lib/urls";
 import { ogImages } from "@/lib/og";
 import { livePackagesPath, redirectDraft, redirectEmptySlice } from "@/lib/unpublished";
@@ -31,7 +32,7 @@ export async function generateStaticParams() {
 async function resolve(slug: string, durationSlug: string) {
   const target = await resolveTarget(slug);
   const duration = durationBySlug(durationSlug);
-  if (!target || !duration || target.type === "circuit") return null;
+  if (!target || !duration) return null;
   const content = readContent(target.type === "city" ? target.city.content : target.destination.content);
   if (!durationsFor(content).some((d) => d.slug === duration.slug)) return null;
   return { target, duration, content };
@@ -87,7 +88,9 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
   const fitting = all.filter((p) => p.durationNights === d.nights);
   const itinerary = content.packages?.itineraries?.find((it) => it.title.startsWith(`${d.days}-day`));
   const places =
-    t.type === "city" ? t.city.places.filter((p) => p.kind === "PLACE").map((p) => p.name) : dest.cities.map((c) => c.name);
+    t.type === "city" ? t.city.places.filter((p) => p.kind === "PLACE").map((p) => p.name) : t.type === "circuit"
+        ? dest.circuitStops.flatMap((x) => (x.city ? [x.city.name] : x.destination ? [x.destination.name] : []))
+        : dest.cities.map((c) => c.name);
   const others = real.filter((o) => o.slug !== d.slug);
   const updated = t.type === "city" ? t.city.updatedAt : dest.updatedAt;
 
@@ -133,6 +136,7 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
 
   return (
     <article>
+      {t.type === "circuit" && dest.circuitStops[0]?.city && <QuoteTarget slugs={[dest.circuitStops[0].city.destination.slug]} />}
       <JsonLd
         data={webPageSchema({
           path: path(t, d),
@@ -201,11 +205,17 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
                 See all{" "}
                 <Link href={tourPackagesUrl(t.type === "city" ? t.city.slug : dest.slug)} className="font-semibold text-brand hover:underline">
                   {name} tour packages
-                </Link>{" "}
-                and the{" "}
-                <Link href={guideUrl(dest.slug, t.type === "city" ? t.city.slug : undefined)} className="font-semibold text-brand hover:underline">
-                  {name} travel guide
                 </Link>
+                {/* Circuits have no travel guide of their own. */}
+                {t.type !== "circuit" && (
+                  <>
+                    {" "}
+                    and the{" "}
+                    <Link href={guideUrl(dest.slug, t.type === "city" ? t.city.slug : undefined)} className="font-semibold text-brand hover:underline">
+                      {name} travel guide
+                    </Link>
+                  </>
+                )}
                 .
               </p>
             </Section>
@@ -216,7 +226,7 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
         }
         side={
           <QuoteBox
-            destinationId={dest.id}
+            destinationId={(t.type === "circuit" && dest.circuitStops[0]?.city?.destinationId) || dest.id}
             cityId={t.type === "city" ? t.city.id : undefined}
             title={`Get ${d.label} ${name} quotes`}
           />

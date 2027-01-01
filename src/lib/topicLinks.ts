@@ -76,6 +76,16 @@ export function postsForPlace(opts: {
     .map((x) => toTopic(x.p));
 }
 
+/** Yatra articles for the Char Dham and Do Dham hubs, closest topic first. */
+export function yatraPosts(circuit: string, limit = 12): TopicPost[] {
+  return postsForDestination("uttarakhand")
+    .filter((p) => /dham|kedarnath|badrinath|gangotri/.test(p.slug))
+    .filter((p) => circuit !== "do-dham" || p.slug !== "gangotri-yamunotri-yatra-guide")
+    .sort((a, b) => Number(b.slug.includes(circuit)) - Number(a.slug.includes(circuit)))
+    .slice(0, limit)
+    .map(toTopic);
+}
+
 /** A destination's whole cluster, grouped by category, for its guide hub. */
 export function clusterByCategory(destinationSlug: string, city?: string | null) {
   const posts = postsForDestination(destinationSlug)

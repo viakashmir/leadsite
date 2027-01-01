@@ -15,7 +15,7 @@ import { isPhoto } from "@/lib/media";
 import { absoluteUrl } from "@/lib/site";
 import { webPageSchema } from "@/lib/schema";
 import { guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
-import { BLOG_PATH, CATEGORY_THEME, getPost, isWinterPost, metaTitle, postUrl, readMinutes, relatedPosts } from "@/lib/blog";
+import { BLOG_PATH, CATEGORY_THEME, getPost, isWinterPost, metaTitle, postUrl, readMinutes, relatedPosts, yatraHubs } from "@/lib/blog";
 import { createLinker, entitiesFor } from "@/lib/entityLinks";
 import { ogImages } from "@/lib/og";
 import { tableRows } from "@/lib/questionHeadings";
@@ -105,6 +105,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
   const theme = CATEGORY_THEME[post.category];
 
   const moneyLinks = await onlyIndexable([
+    ...(post.destination === "uttarakhand" ? yatraHubs(post.slug).map((h) => ({ label: `${h.name} packages`, href: tourPackagesUrl(h.slug) })) : []),
     ...(city ? [{ label: `${city.name} tour packages`, href: tourPackagesUrl(city.slug) }] : []),
     ...(destination ? [{ label: `${destination.name} tour packages`, href: tourPackagesUrl(destination.slug) }] : []),
     ...(destination && theme
