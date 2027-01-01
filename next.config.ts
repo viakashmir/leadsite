@@ -23,6 +23,8 @@ const PRIVATE_HEADERS = [
 const LOW_PROC_BUILD = process.env.NEXT_LOW_PROC_BUILD === "1";
 
 const nextConfig: NextConfig = {
+  // Names this build in shared cache keys (src/lib/shared-cache.ts).
+  env: { SITE_BUILD_ID: Date.now().toString(36) },
   poweredByHeader: false,
   ...(LOW_PROC_BUILD
     ? {

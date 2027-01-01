@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import Image from "next/image";
 import { isPhoto } from "@/lib/media";
 import { formatINR } from "@/lib/format";
@@ -21,6 +21,7 @@ export default function TripCard({
   destinationName,
   theme,
   heroImage,
+  priority = false,
 }: {
   slug: string;
   title: string;
@@ -32,6 +33,7 @@ export default function TripCard({
   destinationName: string;
   theme: string;
   heroImage?: string | null;
+  priority?: boolean;
 }) {
   const tags = theme.split(",").map((t) => t.trim()).filter(Boolean);
   const tier = tags.find((t) => TIERS.includes(t));
@@ -51,6 +53,7 @@ export default function TripCard({
             src={heroImage}
             alt={title}
             fill
+            priority={priority}
             sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 82vw"
             className="object-cover transition duration-500 group-hover:scale-105"
           />

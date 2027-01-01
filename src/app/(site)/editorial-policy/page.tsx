@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import InfoPage from "@/components/InfoPage";
 import { EDITORIAL_TEAM, SITE_NAME } from "@/lib/site";
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
 import HubFaqList from "@/components/location/HubFaqList";
 import { PageHero, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";

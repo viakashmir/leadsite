@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { STATUS_CHECKED, STATUS_CHECKED_LABEL, STATUS_PAGE, closedMentions, statusFor } from "@/data/place-status";
 
 // Shown under the heading of any page about a place that is closed to visitors.

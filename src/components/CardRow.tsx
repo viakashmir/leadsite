@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 
 // A titled row of cards: swipeable on phones (next card peeks in), a grid on
 // larger screens. Used for the homepage destination rows.

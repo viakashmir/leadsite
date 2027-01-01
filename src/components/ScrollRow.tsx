@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { Children, useRef } from "react";
 
 // Item widths per row type; literal strings so Tailwind generates them.

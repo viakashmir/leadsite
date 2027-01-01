@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
 import { formatDate } from "@/lib/format";
 import PlaceNotice from "@/components/PlaceNotice";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
+import { sharedQuery } from "@/lib/shared-cache";
 import JsonLd from "@/components/JsonLd";
 import QuoteButton, { QuoteTarget } from "@/components/QuoteButton";
 import TrustTicks from "@/components/TrustTicks";
@@ -40,8 +41,8 @@ const anchor = (h: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-async function placeFor(destinationSlug: string, citySlug?: string) {
-  const [destination, city] = await Promise.all([
+const placeFor = sharedQuery("post-place", async (destinationSlug: string, citySlug: string) => {
+  const [destination, city, towns] = await Promise.all([
     prisma.destination.findUnique({
       where: { slug: destinationSlug },
       select: { id: true, slug: true, name: true, heroImage: true, contentStatus: true },
@@ -52,9 +53,10 @@ async function placeFor(destinationSlug: string, citySlug?: string) {
           select: { id: true, slug: true, name: true, heroImage: true, contentStatus: true },
         })
       : null,
+    prisma.city.findMany({ where: { destination: { slug: destinationSlug } }, select: { name: true } }),
   ]);
-  return { destination, city };
-}
+  return { destination, city, towns };
+});
 
 export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): Promise<Metadata> {
   const { slug } = await params;
@@ -62,7 +64,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   if (!post) return {};
   const path = postUrl(post.slug);
   const title = fitTitle(metaTitle(post));
-  const { destination, city } = await placeFor(post.destination, post.city);
+  const { destination, city } = await placeFor(post.destination, post.city ?? "");
   return {
     // Absolute: the keyword-led title uses the full width Google shows, without the site suffix.
     title: { absolute: title },
@@ -85,14 +87,11 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
   const post = getPost(slug);
   if (!post) notFound();
 
-  const { destination, city } = await placeFor(post.destination, post.city);
+  const { destination, city, towns } = await placeFor(post.destination, post.city ?? "");
   // The place the post is about: its town only when the post names that town
   // and no other, so a Kashmir-wide guide tagged with Srinagar says "Kashmir"
   // and "Gulmarg vs Pahalgam vs Sonamarg" is not filed under one of them.
   const named = ` ${post.title} ${post.slug.replace(/-/g, " ")} `.toLowerCase();
-  const towns = destination
-    ? await prisma.city.findMany({ where: { destination: { slug: destination.slug } }, select: { name: true } })
-    : [];
   const townsNamed = towns.filter((c) => named.includes(` ${c.name.toLowerCase()}`)).length;
   const placeName =
     city && named.includes(` ${city.name.toLowerCase()}`) && townsNamed <= 1

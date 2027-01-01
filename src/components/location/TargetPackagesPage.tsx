@@ -6,7 +6,7 @@ import PlaceNotice from "@/components/PlaceNotice";
 import { fitDescription, leadSentences, nameList, packageFactLine, travelYear } from "@/lib/search-copy";
 import { postsForPlace, THEME_CATEGORIES } from "@/lib/topicLinks";
 import { TopicArticles } from "@/components/location/TopicArticles";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
 import { indexableDurations } from "@/lib/durations";
@@ -100,8 +100,7 @@ async function sliceReady(t: Target, v: PackagesPageVariant): Promise<boolean> {
   const own = readContent(t.type === "city" ? t.city.content : t.destination.content);
   if (sliceContent(own, v)?.intro) return true;
   if (v.origin && !v.origin.major) return false;
-  const found = await getPackagesFor(t, { themeTag: v.theme?.tag, take: MIN_PACKAGES_FOR_SLICE });
-  return found.length >= MIN_PACKAGES_FOR_SLICE;
+  return (await scopeStats(t, v.theme?.tag)).count >= MIN_PACKAGES_FOR_SLICE;
 }
 
 export async function packagesPageMetadata(t: Target, v: PackagesPageVariant): Promise<Metadata> {
@@ -207,6 +206,16 @@ export default async function TargetPackagesPage({
   // Kashmir hubs open with a direct answer built from live listings (the
   // five-competitor study, 2026-11-15): how many packages, how long, from what price.
   const stats = dest.slug === "kashmir" && !v.origin ? totals : null;
+  // Every other place opens with its own written facts when it has them.
+  const facts = [
+    content.idealDuration && `Ideal trip length: ${content.idealDuration}.`,
+    content.bestMonths && `Best months: ${content.bestMonths}.`,
+    content.gateway && t.type !== "circuit" && `Main gateway: ${content.gateway}.`,
+  ].filter(Boolean);
+  const plainAnswer =
+    !stats && facts.length >= 2
+      ? `${name}${heading.slice(name.length).toLowerCase()} are planned to order around your dates. ${facts.join(" ")} Up to 3 verified local agents send free quotes to compare.`
+      : undefined;
   const answer = stats
     ? [
         `${stats.count} ready ${name} ${v.theme ? `${v.theme.name.toLowerCase()} packages` : "tour packages"}${
@@ -218,7 +227,7 @@ export default async function TargetPackagesPage({
       ]
         .filter(Boolean)
         .join(" ")
-    : undefined;
+    : plainAnswer;
   // Last change to this page's copy or to any package listed on it.
   const updated = new Date(
     Math.max(
@@ -366,6 +375,7 @@ export default async function TargetPackagesPage({
             >
               <PackageGrid
                 compact={Boolean(v.origin)}
+                lead
                 packages={packages}
                 emptyText={`No ready-made ${name}${heading.slice(name.length).toLowerCase()} are listed yet. Share your dates, group and budget, and up to 3 verified local agents build one for you${
                   itineraries?.length ? ", or start from a sample plan below" : ""

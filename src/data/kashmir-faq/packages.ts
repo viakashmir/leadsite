@@ -7,7 +7,7 @@ export const FAQ_PACKAGES: HubTopic = {
   title: "Kashmir Tour Package FAQs: Choosing, Inclusions, Prices and Booking",
   short: "Kashmir tour packages",
   description:
-    "Kashmir tour package questions answered: which length to pick, what is included and excluded, how prices are set, hotels, cabs, payment, changes and cancellation.",
+    "Kashmir tour packages explained: which length to pick, what is included and excluded, how prices are set, hotels, cabs, payment, changes and cancellation.",
   intro: [
     "A Kashmir tour package is a bundle of hotel or houseboat nights, one cab with a driver for the whole trip, airport or station transfers and a planned route, usually with breakfast and dinner. Most first trips run 4 to 6 nights and cover Srinagar, Gulmarg, Pahalgam and Sonamarg. What changes the price is the hotel level, the season, the cab model and the number of nights in each town.",
     "The answers below are short. Each one links to the guide that explains the topic in full. For a price on your own dates, compare quotes for the same hotels and the same cab, because two packages with the same title can be very different trips.",

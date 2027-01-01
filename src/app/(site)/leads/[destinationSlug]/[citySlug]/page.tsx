@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { notFound, redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import LeadCard from "@/components/LeadCard";

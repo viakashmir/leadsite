@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
 import EnquiryForm from "@/components/EnquiryForm";
 import TripCard from "@/components/TripCard";
@@ -9,7 +9,7 @@ import { formatDate } from "@/lib/format";
 import { packagePhoto } from "@/lib/media";
 import { titleCase } from "@/lib/text";
 import {
-  getEnquiryOptions,
+  quotePlaces,
   type ContentBlock,
   type GuideContent,
   type Itinerary,
@@ -224,13 +224,18 @@ export async function CardLinks({
   );
 }
 
-type PackageWithDestination = Prisma.PackageGetPayload<{ include: { destination: true; city: true } }>;
+type PackageWithDestination = Prisma.PackageGetPayload<{
+  include: { destination: { omit: { content: true } }; city: { omit: { content: true } } };
+}>;
 
 export function PackageGrid({
   packages,
   emptyText,
   compact = false,
+  lead = false,
 }: {
+  /** The first content on the page: load its first photo at once. */
+  lead?: boolean;
   packages: PackageWithDestination[];
   emptyText: string;
   /** Phones: one swipeable row instead of a long stack, so the page's own copy stays near the top. */
@@ -260,8 +265,9 @@ export function PackageGrid({
           : "grid gap-x-4 gap-y-7 sm:grid-cols-2"
       }
     >
-      {packages.map((p) => (
+      {packages.map((p, i) => (
         <TripCard
+          priority={i === 0 && lead}
           key={p.id}
           slug={p.slug}
           title={p.title}
@@ -348,7 +354,7 @@ export async function QuoteBox({
   cityId?: string;
   title: string;
 }) {
-  const options = await getEnquiryOptions();
+  const options = await quotePlaces(destinationId);
   return (
     <div id="get-quotes" className="scroll-mt-20 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
       <EnquiryForm

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { requireAgent } from "@/lib/auth";
 import LogoutButton from "@/components/agent/LogoutButton";
 

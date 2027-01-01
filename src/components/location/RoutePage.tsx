@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
 import { Faqs, PageHero, QuoteBox, Section, TwoColumn, type Crumb } from "@/components/location/blocks";
 import { webPageSchema } from "@/lib/schema";

@@ -1,6 +1,7 @@
 import type { GUIDE_SECTIONS } from "@/data/locations";
 import { correctContent } from "@/data/content-corrections";
 import { cache } from "react";
+import { sharedQuery } from "@/lib/shared-cache";
 import { prisma } from "@/lib/prisma";
 import { ZONES, type Zone } from "@/data/locations";
 import { routesTo } from "@/data/routes";
@@ -31,11 +32,11 @@ export type Target =
   | { type: "circuit"; destination: DestinationWithTree }
   | { type: "city"; destination: DestinationWithTree; city: CityWithPlaces };
 
-export const getDestination = cache(async (slug: string) =>
+export const getDestination = sharedQuery("destination", async (slug: string) =>
   prisma.destination.findUnique({ where: { slug }, include: destinationInclude }),
 );
 
-export const getCity = cache(async (slug: string) =>
+export const getCity = sharedQuery("city", async (slug: string) =>
   prisma.city.findUnique({ where: { slug }, include: cityInclude }),
 );
 
@@ -82,63 +83,61 @@ export async function getPackagesFor(t: Target, opts: { themeTag?: string; take?
       ...packageScope(t),
       ...(opts.themeTag ? { theme: { contains: opts.themeTag, mode: "insensitive" } } : {}),
     },
-    include: { destination: true, city: true },
+    // Not the guide text: it is up to 300 KB and came along with every package.
+    include: { destination: { omit: { content: true } }, city: { omit: { content: true } } },
     orderBy: { createdAt: "desc" },
     take: opts.take ?? 24,
   });
 }
 
+// The few fields that counts, prices and links need, for every published
+// package in scope (newest first). Read once and shared by all the pages of a
+// place, instead of five separate database queries on each of them.
+const packageFacts = sharedQuery("package-facts", async (slug: string) => {
+  const t = await resolveTarget(slug);
+  if (!t) return [];
+  return prisma.package.findMany({
+    where: { published: true, ...packageScope(t) },
+    select: { slug: true, title: true, price: true, durationNights: true, theme: true },
+    orderBy: { createdAt: "desc" },
+  });
+});
+async function factsFor(t: Target, themeTag?: string) {
+  const rows = await packageFacts(targetSlug(t));
+  const tag = themeTag?.toLowerCase();
+  return tag ? rows.filter((r) => r.theme.toLowerCase().includes(tag)) : rows;
+}
+const lowest = (xs: number[]) => (xs.length ? Math.min(...xs) : null);
+
 // Distinct lengths (nights) of the published packages in scope.
 export async function packageNightsFor(t: Target): Promise<number[]> {
-  const rows = await prisma.package.findMany({
-    where: { published: true, ...packageScope(t) },
-    select: { durationNights: true },
-    distinct: ["durationNights"],
-  });
-  return rows.map((r) => r.durationNights);
+  return [...new Set((await factsFor(t)).map((r) => r.durationNights))];
 }
 
 // Live count and lowest price of published packages of one length, for the
 // answer line on duration pages (the grid itself shows only the newest 24).
 export async function durationStats(t: Target, nights: number) {
-  const where = { published: true, durationNights: nights, ...packageScope(t) };
-  const [count, min] = await Promise.all([
-    prisma.package.count({ where }),
-    prisma.package.aggregate({ where, _min: { price: true } }),
-  ]);
-  return { count, fromPrice: min._min.price ?? null };
+  const rows = (await factsFor(t)).filter((r) => r.durationNights === nights);
+  return { count: rows.length, fromPrice: lowest(rows.map((r) => r.price)) };
 }
 
 // Live count, length range and lowest price of every published package in
 // scope (not only the newest 24 in the grid), for the hub answer line.
 export async function scopeStats(t: Target, themeTag?: string) {
-  const where = {
-    published: true,
-    ...packageScope(t),
-    ...(themeTag ? { theme: { contains: themeTag, mode: "insensitive" as const } } : {}),
+  const rows = await factsFor(t, themeTag);
+  const nights = rows.map((r) => r.durationNights);
+  return {
+    count: rows.length,
+    fromPrice: lowest(rows.map((r) => r.price)),
+    minNights: lowest(nights),
+    maxNights: nights.length ? Math.max(...nights) : null,
   };
-  const a = await prisma.package.aggregate({
-    where,
-    _count: { _all: true },
-    _min: { price: true, durationNights: true },
-    _max: { durationNights: true },
-  });
-  return { count: a._count._all, fromPrice: a._min.price, minNights: a._min.durationNights, maxNights: a._max.durationNights };
 }
 
 // Titles and links of the published packages in scope that the main grid
 // (newest 24) does not show, so every package page has an internal link.
 export async function getMorePackageLinks(t: Target, opts: { themeTag?: string; skip?: number } = {}) {
-  return prisma.package.findMany({
-    where: {
-      published: true,
-      ...packageScope(t),
-      ...(opts.themeTag ? { theme: { contains: opts.themeTag, mode: "insensitive" } } : {}),
-    },
-    select: { slug: true, title: true },
-    orderBy: { createdAt: "desc" },
-    skip: opts.skip ?? 24,
-  });
+  return (await factsFor(t, opts.themeTag)).slice(opts.skip ?? 24).map(({ slug, title }) => ({ slug, title }));
 }
 
 // Live price guide for a packages page, from every published package in
@@ -159,15 +158,7 @@ const median = (xs: number[]) => {
 const stats = (xs: number[]) => ({ count: xs.length, from: Math.min(...xs), median: median(xs) });
 
 export async function getPriceGuide(t: Target, opts: { themeTag?: string } = {}): Promise<PriceGuide | null> {
-  const rows = await prisma.package.findMany({
-    where: {
-      published: true,
-      price: { gt: 0 },
-      ...packageScope(t),
-      ...(opts.themeTag ? { theme: { contains: opts.themeTag, mode: "insensitive" } } : {}),
-    },
-    select: { price: true, durationNights: true, theme: true },
-  });
+  const rows = (await factsFor(t, opts.themeTag)).filter((r) => r.price > 0);
   if (rows.length < 3) return null; // too few to say anything useful
   const nights = [...new Set(rows.map((r) => r.durationNights))].sort((a, b) => a - b);
   const tierOf = (theme: string) => {
@@ -194,7 +185,7 @@ export async function getPriceGuide(t: Target, opts: { themeTag?: string } = {})
 }
 
 // Zone -> destinations, for menus and index pages. Circuits excluded.
-export const getDestinationsByZone = cache(async () => {
+export const getDestinationsByZone = sharedQuery("destinations-by-zone", async () => {
   const all = await prisma.destination.findMany({
     where: { kind: { not: "CIRCUIT" } },
     orderBy: [{ tier: "asc" }, { sortOrder: "asc" }],
@@ -209,7 +200,7 @@ export const getDestinationsByZone = cache(async () => {
     .filter((z) => z.destinations.length > 0);
 });
 
-export const getCircuits = cache(async () =>
+export const getCircuits = sharedQuery("circuits", async () =>
   prisma.destination.findMany({
     where: { kind: "CIRCUIT" },
     orderBy: [{ tier: "asc" }, { sortOrder: "asc" }],
@@ -218,7 +209,7 @@ export const getCircuits = cache(async () =>
 );
 
 // Options for the enquiry form's destination picker.
-export const getEnquiryOptions = cache(async () => {
+export const getEnquiryOptions = sharedQuery("enquiry-options", async () => {
   const rows = await prisma.destination.findMany({
     orderBy: [{ isInternational: "asc" }, { name: "asc" }],
     where: { kind: { not: "CIRCUIT" } },
@@ -233,6 +224,13 @@ export const getEnquiryOptions = cache(async () => {
   });
   return rows;
 });
+
+// The place a page's quote form opens with (Kashmir when the page has none).
+// The form loads every other place itself, from /quote-places.json.
+export async function quotePlaces(destinationId?: string) {
+  const all = await getEnquiryOptions();
+  return toEnquiryOptions(all.filter((d) => (destinationId ? d.id === destinationId : d.slug === "kashmir")));
+}
 
 // The quote form only needs ids and names. Passing whole destination rows
 // (summaries, FAQs, page content) to it puts hundreds of KB into every page.
@@ -319,6 +317,16 @@ export function readContent(value: Prisma.JsonValue | null | undefined): GuideCo
     : {};
 }
 
+const placeCounts = sharedQuery("place-counts", async (destinationId: string, cityId: string) => {
+  const where = cityId ? { cityId } : { destinationId };
+  const [places, activities, city] = await Promise.all([
+    prisma.place.count({ where: { ...where, kind: "PLACE" } }),
+    prisma.place.count({ where: { ...where, kind: "ACTIVITY" } }),
+    cityId ? prisma.city.findUnique({ where: { id: cityId }, select: { slug: true } }) : null,
+  ]);
+  return { places, activities, city };
+});
+
 // Which guide sections of a destination or city have something real to show.
 // Tabs, links, the sitemap and routing all use this, so no visitor or crawler
 // is ever sent to an empty "being written" page.
@@ -329,12 +337,7 @@ export async function availableSections(
 ): Promise<Set<(typeof GUIDE_SECTIONS)[number]["slug"]>> {
   const c = readContent(content);
   const intro = (s: keyof NonNullable<GuideContent["sections"]>) => Boolean(c.sections?.[s]?.intro);
-  const where = cityId ? { cityId } : { destinationId };
-  const [places, activities, city] = await Promise.all([
-    prisma.place.count({ where: { ...where, kind: "PLACE" } }),
-    prisma.place.count({ where: { ...where, kind: "ACTIVITY" } }),
-    cityId ? prisma.city.findUnique({ where: { id: cityId }, select: { slug: true } }) : null,
-  ]);
+  const { places, activities, city } = await placeCounts(destinationId, cityId ?? "");
   // A city with "Delhi to X" route pages always gets the How to Reach page
   // that lists them (their breadcrumbs link to it).
   const hasRoutePages = Boolean(city && routesTo(city.slug).length > 0);

@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/location/blocks";
 import { webPageSchema } from "@/lib/schema";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { prisma } from "@/lib/prisma";
 import LeadCard from "@/components/LeadCard";
 import { getLeadPricing, leadPrice } from "@/lib/leadPricing";

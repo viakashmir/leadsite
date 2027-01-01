@@ -1,37 +1,55 @@
-# After each production deploy, request every sitemap page once so Vercel
-# builds and caches it before a visitor arrives (otherwise the first visit
-# to each page after a deploy waits for it to be rendered).
+# After each push to main, wait until Hostinger serves the new build, then
+# request every sitemap page once. Pages render on their first visit after a
+# deploy (scripts/next-build.sh), so without this a visitor or crawler waits
+# for each one.
+#
+# It used to start on Vercel's commit status, which can finish before the
+# Hostinger deploy, so it could warm the version about to be replaced.
 name: Warm cache after deploy
 
-# Vercel reports each finished build as a commit status ("Vercel - leadsite",
-# success, "Deployment has completed"). Only builds of commits on main are
-# production deploys.
-on: status
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+# A newer push makes the older warm-up pointless.
+concurrency:
+  group: warm-cache
+  cancel-in-progress: true
+
+permissions: {}
 
 jobs:
   warm:
-    if: >-
-      github.event.state == 'success' &&
-      startsWith(github.event.context, 'Vercel') &&
-      contains(github.event.description, 'completed') &&
-      contains(join(github.event.branches.*.name, ','), 'main')
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    env:
+      SITE: https://www.tavelpackage.in
     steps:
+      - name: Wait for the new build
+        if: github.event_name == 'push'
+        run: |
+          # Next.js writes its build id into every page; it is new on each deploy.
+          build() { curl -s -m 30 "$SITE/about-us" | grep -oE '\\"b\\":\\"[A-Za-z0-9_-]+' | head -1; }
+          old=$(build); echo "Now serving: $old"
+          for i in $(seq 1 60); do
+            sleep 15
+            now=$(build)
+            if [ -n "$now" ] && [ "$now" != "$old" ]; then echo "New build: $now"; exit 0; fi
+          done
+          echo "No new build seen in 15 minutes; warming what is live."
       - name: Request every sitemap page
         run: |
-          # Let fresh server instances start before sending traffic.
-          sleep 45
-          curl -sf https://www.tavelpackage.in/sitemap.xml | grep -o '<loc>[^<]*</loc>' | sed -e 's/<loc>//' -e 's/<\/loc>//' > urls.txt
+          curl -sf "$SITE/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed -e 's/<loc>//' -e 's/<\/loc>//' > all.txt
+          # Money pages first: they are the ones people land on.
+          { echo "$SITE/"; grep -E '/(tour-packages|packages|[a-z-]+-packages)(/|$)' all.txt; grep -vE '/(tour-packages|packages|[a-z-]+-packages)(/|$)' all.txt; } | awk '!seen[$0]++' > urls.txt
           echo "Pages to warm: $(wc -l < urls.txt)"
-          # Gentle: 3 at a time, so a cold deploy is not flooded with renders.
-          xargs -P 3 -n 1 curl -s -o /dev/null -w '%{http_code} %{url_effective}\n' < urls.txt > pass1.txt
+          # Gentle: 3 at a time, because the server is shared with other sites.
+          xargs -P 3 -n 1 curl -s -m 60 -o /dev/null -w '%{http_code} %{time_starttransfer} %{url_effective}\n' < urls.txt > pass1.txt
           awk '{print $1}' pass1.txt | sort | uniq -c
-          awk '$1 != 200 && $1 != 404 {print $2}' pass1.txt > retry.txt
+          awk '{t+=$2} END {print "average seconds:", t/NR}' pass1.txt
+          awk '$1 != 200 && $1 != 404 {print $3}' pass1.txt > retry.txt
           if [ -s retry.txt ]; then
-            echo "Retrying $(wc -l < retry.txt) pages"
             sleep 15
-            xargs -P 2 -n 1 curl -s -o /dev/null -w '%{http_code} %{url_effective}\n' < retry.txt > pass2.txt
-            awk '{print $1}' pass2.txt | sort | uniq -c
-            awk '$1 != 200 {print}' pass2.txt | head -20
+            xargs -P 2 -n 1 curl -s -m 60 -o /dev/null -w '%{http_code} %{url_effective}\n' < retry.txt | sort | uniq -c | head -20
           fi

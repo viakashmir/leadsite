@@ -1,5 +1,6 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { prisma } from "@/lib/prisma";
+import { sharedQuery } from "@/lib/shared-cache";
 import { guideUrl } from "@/lib/urls";
 
 // In-text links from an article to the guide pages of the places it names:
@@ -13,9 +14,9 @@ export type Entity = { name: string; href: string; type: "City" | "TouristAttrac
 
 const MAX_LINKS = 8;
 
-export async function entitiesFor(destinationSlug: string, selfHref?: string): Promise<Entity[]> {
-  const destination = await prisma.destination.findUnique({
-    where: { slug: destinationSlug },
+const linkedPlaces = sharedQuery("linked-places", async (slug: string) =>
+  prisma.destination.findUnique({
+    where: { slug },
     select: {
       slug: true,
       name: true,
@@ -23,7 +24,11 @@ export async function entitiesFor(destinationSlug: string, selfHref?: string): P
       cities: { where: { contentStatus: "READY" }, select: { slug: true, name: true } },
       places: { where: { contentStatus: "READY" }, select: { path: true, name: true } },
     },
-  });
+  }),
+);
+
+export async function entitiesFor(destinationSlug: string, selfHref?: string): Promise<Entity[]> {
+  const destination = await linkedPlaces(destinationSlug);
   if (!destination) return [];
   const counts = new Map<string, number>();
   for (const p of destination.places) counts.set(p.name.toLowerCase(), (counts.get(p.name.toLowerCase()) ?? 0) + 1);

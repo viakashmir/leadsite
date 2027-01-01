@@ -9,7 +9,7 @@ import Analytics from "@/components/Analytics";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import GoogleTag from "@/components/GoogleTag";
 import NavigationProgress from "@/components/NavigationProgress";
-import { getEnquiryOptions } from "@/lib/locations";
+import { quotePlaces } from "@/lib/locations";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import { LOGO_URL, siteGraph } from "@/lib/schema";
 
@@ -50,7 +50,6 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const enquiryOptions = await getEnquiryOptions();
   return (
     <html
       lang="en-IN"
@@ -65,7 +64,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
-        <MobileQuoteBar options={enquiryOptions} />
+        <MobileQuoteBar fallback={await quotePlaces()} />
         <WhatsAppButton />
         <Analytics />
       </body>

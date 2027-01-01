@@ -1,11 +1,13 @@
+import { cache } from "react";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import Image from "next/image";
 import { packagePhoto } from "@/lib/media";
 import { notFound, permanentRedirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
-import { getEnquiryOptions } from "@/lib/locations";
+import { quotePlaces } from "@/lib/locations";
+import { fitDescription, leadSentences } from "@/lib/search-copy";
 import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
 import { formatDate, formatINR } from "@/lib/format";
@@ -23,14 +25,19 @@ import { tourPackagesUrl } from "@/lib/urls";
 // Pages refresh on deploy and on demand (admin edits, new leads, unlocks).
 export const revalidate = false;
 
-async function getPackage(slug: string) {
+// cache(): the metadata and the page share one read.
+const getPackage = cache(async (slug: string) => {
   // Unpublished packages (e.g. from agents awaiting verification) stay hidden.
   // Only the agent's public name is loaded — never their account row.
   return prisma.package.findFirst({
     where: { slug, published: true },
-    include: { destination: true, city: true, agent: { select: { companyName: true } } },
+    include: {
+      destination: { omit: { content: true } },
+      city: { omit: { content: true } },
+      agent: { select: { companyName: true } },
+    },
   });
-}
+});
 
 export async function generateStaticParams() {
   // Same switch as lib/prerender.ts: render on first visit instead of at build.
@@ -47,12 +54,22 @@ export async function generateMetadata({
   const { slug } = await params;
   const pkg = await getPackage(slug);
   if (!pkg) return {};
+  // Google cuts descriptions near 160 characters and summaries run longer, so
+  // lead with what people compare: the trip (titles are unique) and its price.
+  const description =
+    fitDescription([
+      `${pkg.title}${pkg.price > 0 ? `, from ${formatINR(pkg.price)} per person` : ""}.`,
+      leadSentences(pkg.summary, 95),
+      "Day-by-day plan, stays and what is included.",
+      "Fully customisable; compare up to 3 free quotes.",
+      "Compare up to 3 free quotes.",
+    ]) || pkg.summary;
 
   return {
     title: { absolute: fitTitle(pkg.title) },
-    description: pkg.summary,
+    description,
     alternates: { canonical: `/packages/${pkg.slug}` },
-    openGraph: { title: pkg.title, description: pkg.summary, url: `/packages/${pkg.slug}`, images: ogImages(pkg.title, pkg.heroImage) },
+    openGraph: { title: pkg.title, description, url: `/packages/${pkg.slug}`, images: ogImages(pkg.title, pkg.heroImage) },
   };
 }
 
@@ -75,11 +92,9 @@ export default async function PackagePage({
     notFound();
   }
 
-  const options = await getEnquiryOptions();
+  const own = await quotePlaces(pkg.destinationId);
   // Circuit destinations are left out of the form list; keep this package's own.
-  const allDestinations = options.some((d) => d.id === pkg.destinationId)
-    ? options
-    : [{ id: pkg.destination.id, slug: pkg.destination.slug, name: pkg.destination.name, cities: [] }, ...options];
+  const formPlaces = own.length ? own : [{ id: pkg.destination.id, slug: pkg.destination.slug, name: pkg.destination.name, cities: [] }];
   const photo = packagePhoto(pkg);
   const tags = pkg.theme.split(",").map((t) => t.trim()).filter(Boolean);
   // Lines are usually "Day 1: ..."; split the label off so it can be styled.
@@ -314,7 +329,7 @@ export default async function PackagePage({
             </p>
           </div>
           <EnquiryForm
-            destinations={allDestinations}
+            destinations={formPlaces}
             defaultDestinationId={pkg.destinationId}
             defaultCityId={pkg.cityId ?? undefined}
             sourcePackageId={pkg.id}

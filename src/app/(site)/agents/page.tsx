@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { prisma } from "@/lib/prisma";
 import { Breadcrumbs, QuoteBox } from "@/components/location/blocks";
 import JsonLd from "@/components/JsonLd";

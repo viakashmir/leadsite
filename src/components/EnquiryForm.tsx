@@ -4,6 +4,7 @@ import { useId, useState } from "react";
 import { titleCase } from "@/lib/text";
 import { trackEvent } from "@/components/Analytics";
 import { CheckIcon } from "@/components/TrustTicks";
+import { useQuotePlaces } from "@/lib/useQuotePlaces";
 import AskExpertWhatsApp from "@/components/AskExpertWhatsApp";
 import { BrandDatePicker, BrandSelect, BrandSuggestInput, fieldClass } from "@/components/form/BrandPickers";
 
@@ -53,7 +54,7 @@ const DIAL_CODES: [string, string][] = [
 // group, hotel), contact last, optional details folded away. Travel date is
 // required so every lead carries a real plan.
 export default function EnquiryForm({
-  destinations,
+  destinations: ownPlaces,
   defaultDestinationId,
   defaultCityId,
   sourcePackageId,
@@ -63,7 +64,7 @@ export default function EnquiryForm({
   dense = false,
   brand = false,
 }: {
-  destinations: DestinationOption[];
+  destinations: DestinationOption[]; // the page's own place (quotePlaces()); the rest load later
   defaultDestinationId?: string;
   defaultCityId?: string;
   sourcePackageId?: string;
@@ -73,6 +74,7 @@ export default function EnquiryForm({
   dense?: boolean; // the same tight layout on a plain card, for page sidebars
   brand?: boolean; // traveller-facing homepage copy: our trip experts, no quotes/agents talk
 }) {
+  const destinations = useQuotePlaces(ownPlaces);
   const field = fieldClass;
   const uid = useId();
   const id = (name: string) => `${uid}-${name}`;

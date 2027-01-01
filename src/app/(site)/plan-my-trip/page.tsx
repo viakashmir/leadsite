@@ -3,7 +3,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
 import TrustTicks from "@/components/TrustTicks";
 import { Breadcrumbs } from "@/components/location/blocks";
-import { getEnquiryOptions, toEnquiryOptions } from "@/lib/locations";
+import { quotePlaces } from "@/lib/locations";
 import { webPageSchema } from "@/lib/schema";
 import { SITE_NAME, WHATSAPP_DIGITS, WHATSAPP_NUMBER } from "@/lib/site";
 
@@ -26,8 +26,6 @@ const STEPS = [
 ];
 
 export default async function PlanMyTripPage() {
-  const destinations = await getEnquiryOptions();
-
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:py-10">
       <JsonLd data={webPageSchema({ path: "/plan-my-trip", name: title, description, type: "WebPage" })} />
@@ -65,7 +63,7 @@ export default async function PlanMyTripPage() {
         </div>
 
         <div id="get-quotes" className="scroll-mt-20">
-          <EnquiryForm destinations={toEnquiryOptions(destinations)} brand title="Plan My Trip" />
+          <EnquiryForm destinations={await quotePlaces()} brand title="Plan My Trip" />
         </div>
       </div>
     </div>

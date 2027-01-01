@@ -97,7 +97,16 @@ export async function GET() {
       return items.length ? ["## Package collections by theme and departure city", ...items, ""] : [];
     })(),
     "## Travel guides",
-    ...destinations.map((d) => `- [${d.name} tourism guide](${u(guideUrl(d.slug))})`),
+    // With the facts assistants are asked for most, from the guide itself.
+    ...destinations.map((d) => {
+      const c = readContent(d.content);
+      const facts = [
+        c.bestMonths && `best months ${c.bestMonths}`,
+        c.idealDuration && `ideal trip ${c.idealDuration}`,
+        c.gateway && `main gateway ${c.gateway}`,
+      ].filter(Boolean);
+      return `- [${d.name} tourism guide](${u(guideUrl(d.slug))})${facts.length ? `: ${facts.join("; ")}` : ""}`;
+    }),
     ...cities.map((c) => `- [${c.name}, ${c.destination.name} travel guide](${u(guideUrl(c.destination.slug, c.slug))})`),
     "",
     ...(HUB_TOPICS.length

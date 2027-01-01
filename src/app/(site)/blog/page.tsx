@@ -1,6 +1,6 @@
 import { travelYear } from "@/lib/search-copy";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import Image from "next/image";
 import { prisma } from "@/lib/prisma";
 import JsonLd from "@/components/JsonLd";
@@ -34,6 +34,10 @@ export const metadata: Metadata = {
   alternates: { canonical: BLOG_PATH },
   openGraph: { title: TITLE, description: DESCRIPTION, url: BLOG_PATH, images: ogImages(TITLE) },
 };
+
+// Photo cards per section; the rest are listed as plain links. Every guide as a
+// photo card made this page 2.2 MB (2026-12-28).
+const CARDS = 8;
 
 const anchor = (h: string) =>
   h
@@ -161,8 +165,9 @@ export default async function BlogIndex() {
               </Link>
             </div>
             <div className="mt-3 grid gap-x-4 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
-              {featured.map((p) => card(p))}
+              {featured.slice(0, CARDS).map((p) => card(p))}
             </div>
+            {rest(featured, `More ${FEATURED_DESTINATION.name} guides`)}
           </section>
         )}
         {groups.map((g) => (
@@ -175,13 +180,36 @@ export default async function BlogIndex() {
               {g.category} Guides
             </h2>
             <div className="mt-3 grid gap-x-4 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
-              {g.posts.map((p) => card(p))}
+              {g.posts.slice(0, CARDS).map((p) => card(p))}
             </div>
+            {rest(g.posts, `More ${g.category.toLowerCase()} guides`)}
           </section>
         ))}
       </div>
     </div>
   );
+
+  // Every other guide of the section, still one plain link away for readers and crawlers.
+  function rest(list: typeof posts, title: string) {
+    const more = list.slice(CARDS);
+    if (more.length === 0) return null;
+    return (
+      <details className="mt-5 rounded-xl border border-zinc-200 px-4 py-3" open={more.length <= 12}>
+        <summary className="cursor-pointer text-sm font-semibold text-brand">
+          {title} ({more.length})
+        </summary>
+        <ul className="mt-3 grid gap-x-6 gap-y-2 text-sm leading-snug sm:grid-cols-2 lg:grid-cols-3">
+          {more.map((p) => (
+            <li key={p.slug}>
+              <a href={postUrl(p.slug)} className="text-ink hover:text-brand hover:underline">
+                {p.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    );
+  }
 
   function card(p: (typeof posts)[number]) {
     const photo = photoFor(p.destination, p.city);

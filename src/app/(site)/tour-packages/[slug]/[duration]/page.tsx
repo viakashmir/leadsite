@@ -2,7 +2,7 @@ import { fitDescription } from "@/lib/search-copy";
 import { formatINR } from "@/lib/format";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import { Blocks, ChipLinks, Faqs, PackageGrid, PageHero, Prose, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";

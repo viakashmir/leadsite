@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import type { HubFaq } from "@/data/kashmir-faq";
 
 // FAQ accordion for the Kashmir FAQ hub: like Faqs, plus a link under each

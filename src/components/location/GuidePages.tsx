@@ -2,7 +2,7 @@ import PlaceNotice from "@/components/PlaceNotice";
 import { fitDescription, leadSentences, nameList, travelYear } from "@/lib/search-copy";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
 import RoutePage, { routeDescription, routeSearchTitle, routeTitle } from "@/components/location/RoutePage";
@@ -30,6 +30,7 @@ import {
 } from "@/components/location/blocks";
 import { GUIDE_SECTIONS } from "@/data/locations";
 import { prisma } from "@/lib/prisma";
+import { sharedQuery } from "@/lib/shared-cache";
 import {
   getCity,
   getDestination,
@@ -380,13 +381,14 @@ function autoIntro(r: GuideRoute): string | undefined {
   return undefined;
 }
 
-async function destinationWidePlaces(destinationId: string, kind: "PLACE" | "ACTIVITY") {
-  return prisma.place.findMany({
+const destinationWidePlaces = sharedQuery("destination-places", async (destinationId: string, kind: "PLACE" | "ACTIVITY") =>
+  prisma.place.findMany({
     where: { destinationId, kind },
-    include: { city: true },
+    omit: { content: true },
+    include: { city: { omit: { content: true } } },
     orderBy: [{ city: { tier: "asc" } }, { city: { sortOrder: "asc" } }, { sortOrder: "asc" }],
-  });
-}
+  }),
+);
 
 // First sentence of a written paragraph, trimmed for the answer line.
 function firstSentence(text?: string, maxWords = 40): string | undefined {
@@ -397,13 +399,15 @@ function firstSentence(text?: string, maxWords = 40): string | undefined {
   return sentence.split(" ").length <= maxWords ? sentence : undefined;
 }
 
-// Answer-first line under the H1 for Kashmir guide pages: the direct answer
+// Answer-first line under the H1 of guide pages: the direct answer
 // to the page's question, built only from facts this page already holds.
 async function quickAnswer(r: GuideRoute, c: GuideContent, where: string): Promise<string | undefined> {
   const parts: (string | undefined)[] = [];
   const sec = r.kind === "section" ? c.sections?.[r.section] : undefined;
   if (r.kind === "overview" || r.kind === "place") {
-    parts.push(firstSentence(c.intro));
+    // Only written copy: the automatic intro is already the first paragraph.
+    const written = readContent(r.kind === "place" ? r.place.content : r.city ? r.city.content : r.destination.content).intro;
+    parts.push(firstSentence(written));
     if (c.bestMonths) parts.push(`Best months: ${c.bestMonths}.`);
     if (c.idealDuration) parts.push(`Ideal stay: ${c.idealDuration}.`);
     if (r.kind === "overview" && c.gateway) parts.push(`Main gateway: ${c.gateway}.`);
@@ -462,8 +466,9 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
   const raw = readContent(r.kind === "place" ? r.place.content : r.city ? r.city.content : d.content);
   // Pages without written copy get a factual intro from our location data.
   const content = raw.intro || raw.highlights?.length ? raw : { ...raw, intro: autoIntro(r) };
-  // Kashmir guides open with a direct answer (the five-competitor study, 2026-11-15).
-  const answer = d.slug === "kashmir" ? await quickAnswer(r, content, where) : undefined;
+  // Every guide opens with a direct answer built from its own facts (Kashmir
+  // since the five-competitor study, 2026-11-15; everywhere since 2026-12-28).
+  const answer = await quickAnswer(r, content, where);
   const packagesSlug = r.city ? r.city.slug : d.slug;
   // Only indexable package pages; a place without packages yet links the state's.
   const planLinks = await onlyIndexable([

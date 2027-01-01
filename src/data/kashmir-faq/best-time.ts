@@ -5,7 +5,7 @@ export const FAQ_BEST_TIME: HubTopic = {
   title: "Best Time to Visit Kashmir FAQs: Month by Month, Snow, Tulips and Crowds",
   short: "Best time to visit",
   description:
-    "When to visit Kashmir, answered: each month's weather, when it snows, tulip and chinar seasons, crowds and prices, road openings, and the best time for each place.",
+    "When to visit Kashmir, answered: each month's weather, when it snows, tulip and chinar seasons, crowds, prices, road openings and the best time for each place.",
   intro: [
     "There is no single best time to visit Kashmir, because each season gives a different valley. From late December to February, Gulmarg is under reliable snow. From late March to April, the tulip garden opens and the orchards blossom. From May to August, the meadows are green, the days are long and every road is open. From September to November, the skies are clear and the chinar trees turn red. Choose the season for what you want to see, then choose the place and the week.",
     "Crowds and prices follow Indian holidays more than weather. The busiest weeks are Christmas to New Year, the tulip weeks, and the school holidays of May and June. The quietest, and usually best value, are March outside the tulip weeks, October after the festival holidays and November. Every answer below links to a month or place guide with more detail.",

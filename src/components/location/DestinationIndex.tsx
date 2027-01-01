@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { ChipLinks, Faqs, PageHero, QuoteBox, Section, TwoColumn, type Crumb } from "@/components/location/blocks";
 import { THEMES } from "@/data/locations";
 import { HUB_FAQS } from "@/data/hub-faqs";

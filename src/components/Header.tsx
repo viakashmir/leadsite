@@ -3,11 +3,11 @@ import { getCircuits, getDestinationsByZone } from "@/lib/locations";
 import { THEMES } from "@/data/locations";
 import { guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { prisma } from "@/lib/prisma";
+import { sharedQuery } from "@/lib/shared-cache";
 
-export default async function Header() {
-  const [zones, circuits, prices, packages] = await Promise.all([
-    getDestinationsByZone(),
-    getCircuits(),
+// Menu prices and packages: the same for every page, so read once per deploy.
+const getMenuPackages = sharedQuery("menu-packages", async () => {
+  const [prices, packages, ids] = await Promise.all([
     // Cheapest published package per place, so the menu shows a live
     // "from" price instead of a typed one.
     prisma.package.groupBy({ by: ["destinationId"], where: { published: true }, _min: { price: true } }),
@@ -16,8 +16,13 @@ export default async function Header() {
       orderBy: [{ destination: { tier: "asc" } }, { price: "asc" }],
       select: { slug: true, title: true, price: true, destination: { select: { name: true, slug: true } } },
     }),
+    prisma.destination.findMany({ select: { id: true, slug: true } }),
   ]);
-  const ids = await prisma.destination.findMany({ select: { id: true, slug: true } });
+  return { prices, packages, ids };
+});
+
+export default async function Header() {
+  const [zones, circuits, { prices, packages, ids }] = await Promise.all([getDestinationsByZone(), getCircuits(), getMenuPackages()]);
   const idBySlug = new Map(ids.map((d) => [d.slug, d.id]));
   const minById = new Map(prices.map((p) => [p.destinationId, p._min.price]));
   const fromPrice = (slug: string) => minById.get(idBySlug.get(slug) ?? "") ?? undefined;

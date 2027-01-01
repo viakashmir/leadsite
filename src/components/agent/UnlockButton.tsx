@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState } from "react";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { unlockLead } from "@/lib/actions";
 
 export default function UnlockButton({ leadId, price }: { leadId: string; price: number }) {

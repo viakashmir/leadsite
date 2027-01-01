@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import Image from "next/image";
 import { prisma } from "@/lib/prisma";
 import { getDestinationsWithCitiesAndLeadCounts, getSiteStats } from "@/lib/data";
@@ -14,7 +14,7 @@ import { formatINR } from "@/lib/format";
 import { isPhoto, packagePhoto } from "@/lib/media";
 import { themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { THEMES } from "@/data/locations";
-import { toEnquiryOptions } from "@/lib/locations";
+import { quotePlaces } from "@/lib/locations";
 import { SITE_NAME, WHATSAPP_DIGITS, WHATSAPP_NUMBER } from "@/lib/site";
 import { ORG_ID, webPageSchema } from "@/lib/schema";
 
@@ -119,7 +119,7 @@ const STORIES: { slug: string; kicker: string; title: string; body: string }[] =
 export const metadata: Metadata = {
   title: { absolute: `${SITE_NAME}: Holiday Packages for India and Abroad` },
   description:
-    "Handcrafted holiday packages for Kashmir, Ladakh, Kerala, Goa, the Maldives, Dubai and more. Every itinerary tailored day by day; talk to a trip expert on call or WhatsApp.",
+    "Handcrafted holiday packages for Kashmir, Ladakh, Kerala, Goa, Maldives, Dubai and more. Itineraries tailored day by day by trip experts on call or WhatsApp.",
   alternates: { canonical: "/" },
 };
 
@@ -569,7 +569,7 @@ export default async function Home() {
                 Prefer to chat? WhatsApp {WHATSAPP_NUMBER}
               </a>
             </div>
-            <EnquiryForm destinations={toEnquiryOptions(destinations)} brand title="Plan My Holiday" />
+            <EnquiryForm destinations={await quotePlaces()} brand title="Plan My Holiday" />
           </div>
         </section>
       </div>

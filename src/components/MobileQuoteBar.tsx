@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import EnquiryForm, { type DestinationOption } from "@/components/EnquiryForm";
+import { loadQuotePlaces, useAllPlaces } from "@/lib/useQuotePlaces";
 import { OPEN_QUOTE_EVENT, QUOTE_TARGET_EVENT, type QuoteTargetDetail } from "@/components/QuoteButton";
 
 // Paths where travellers are not the audience.
@@ -37,9 +38,18 @@ function inferTarget(pathname: string, options: DestinationOption[]) {
 
 // Phones: a slim bar fixed to the bottom of every traveller page that opens
 // the enquiry form as a sheet. Desktop uses the sidebar form instead.
-export default function MobileQuoteBar({ options }: { options: DestinationOption[] }) {
+export default function MobileQuoteBar({ fallback }: { fallback: DestinationOption[] }) {
+  const all = useAllPlaces();
+  const options = all ?? fallback;
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  // The form starts on the page's place, so it waits for the list (usually
+  // already here); if the list cannot load, it opens with the default place.
+  const [tried, setTried] = useState(false);
+  const openSheet = () => {
+    setOpen(true);
+    loadQuotePlaces().then(() => setTried(true));
+  };
   // Pages whose URL does not name the place (blog posts) announce it instead.
   const [pageTarget, setPageTarget] = useState<QuoteTargetDetail | null>(null);
   useEffect(() => {
@@ -50,7 +60,10 @@ export default function MobileQuoteBar({ options }: { options: DestinationOption
   }, []);
   // QuoteButton asks for the sheet on phones instead of jumping down the page.
   useEffect(() => {
-    const show = () => setOpen(true);
+    const show = () => {
+      setOpen(true);
+      loadQuotePlaces().then(() => setTried(true));
+    };
     window.addEventListener(OPEN_QUOTE_EVENT, show);
     return () => window.removeEventListener(OPEN_QUOTE_EVENT, show);
   }, []);
@@ -71,7 +84,7 @@ export default function MobileQuoteBar({ options }: { options: DestinationOption
       <div className="fixed inset-x-3 bottom-3 z-40 lg:hidden">
         <button
           type="button"
-          onClick={() => setOpen(true)}
+          onClick={openSheet}
           className="flex w-full items-center justify-between gap-3 rounded-2xl border border-zinc-200 bg-white py-2.5 pl-4 pr-2.5 text-left shadow-lg"
         >
           <span className="min-w-0 text-sm font-semibold text-ink">
@@ -96,7 +109,9 @@ export default function MobileQuoteBar({ options }: { options: DestinationOption
                 ×
               </button>
             </div>
+            {all || tried ? (
             <EnquiryForm
+              key={target?.cityId ?? target?.destinationId ?? "any"}
               brand={pathname === "/"}
               bare
               dense
@@ -105,6 +120,11 @@ export default function MobileQuoteBar({ options }: { options: DestinationOption
               defaultCityId={target?.cityId}
               title={target ? `Plan your ${target.name} trip` : "Plan your trip"}
             />
+            ) : (
+              <p role="status" className="flex h-[60vh] items-center justify-center text-sm text-ink-soft">
+                Loading the form...
+              </p>
+            )}
           </div>
         </div>
       )}
