@@ -12,7 +12,7 @@ import QuoteButton, { QuoteTarget } from "@/components/QuoteButton";
 import TrustTicks from "@/components/TrustTicks";
 import { Breadcrumbs, Byline, ChipLinks, DayList, Faqs, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
 import { isPhoto } from "@/lib/media";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, PHOTO_QUALITY } from "@/lib/site";
 import { webPageSchema } from "@/lib/schema";
 import { guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { BLOG_PATH, CATEGORY_THEME, getPost, isWinterPost, metaTitle, postUrl, readMinutes, relatedPosts, yatraHubs } from "@/lib/blog";
@@ -227,7 +227,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           <>
             {photo && (
               <div className="relative mb-5 aspect-[16/9] overflow-hidden rounded-[14px] bg-zinc-100">
-                <Image src={photo} alt={placeName} fill priority sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
+                <Image src={photo} alt={placeName} fill priority fetchPriority="high" quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 800px, 100vw" className="object-cover" />
               </div>
             )}
             <p className="text-[17px] leading-relaxed text-ink">{intro}</p>

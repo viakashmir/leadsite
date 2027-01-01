@@ -1,5 +1,6 @@
 import Link from "@/components/SiteLink";
 import Image from "next/image";
+import { PHOTO_QUALITY } from "@/lib/site";
 import { isPhoto } from "@/lib/media";
 
 // Photo card for a city or destination: square photo, name, one line about it
@@ -28,7 +29,7 @@ export default function PlaceCard({
             alt={name}
             fill
             priority={priority}
-            sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 85vw"
+            quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 85vw"
             className="object-cover transition duration-300 group-hover:scale-[1.03]"
           />
         ) : (

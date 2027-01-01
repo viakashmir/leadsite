@@ -2,7 +2,7 @@
 
 import Link from "@/components/SiteLink";
 import Image from "next/image";
-import { SITE_NAME, WHATSAPP_DIGITS, WHATSAPP_NUMBER } from "@/lib/site";
+import { SITE_NAME, WHATSAPP_DIGITS, WHATSAPP_NUMBER, PHOTO_QUALITY } from "@/lib/site";
 
 // Draws a TripCard. A page holds up to 40 of these, so the styles are the
 // .trip-* classes in globals.css and the icons are references to the shapes in
@@ -41,7 +41,7 @@ export default function TripCardView({
     <article className="trip group">
       <Link href={href} tabIndex={-1} className="trip-photo">
         {photo ? (
-          <Image src={photo} alt={title} fill priority={priority} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 82vw" className="trip-img" />
+          <Image src={photo} alt={title} fill priority={priority} fetchPriority={priority ? "high" : undefined} quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 82vw" className="trip-img" />
         ) : (
           <span className="trip-nophoto">{place}</span>
         )}

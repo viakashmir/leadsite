@@ -74,6 +74,20 @@
   .trip-go { @apply flex h-9 flex-1 items-center justify-center rounded-lg bg-brand px-3 text-[13px] font-semibold text-white hover:bg-brand-dark; }
 }
 
+/* Card rows far down the page: the browser skips laying them out until they come
+   near the screen. The side padding keeps the phone edge-to-edge swipe from
+   being clipped. The size is only a first guess; the real one is remembered. */
+.row-lazy {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}
+@media (width < 40rem) {
+  .row-lazy {
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+  }
+}
+
 /* Swipeable rows (chip navigation) without a visible scrollbar. */
 .no-scrollbar {
   scrollbar-width: none;

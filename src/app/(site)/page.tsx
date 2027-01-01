@@ -15,7 +15,7 @@ import { isPhoto, packagePhoto } from "@/lib/media";
 import { themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { THEMES } from "@/data/locations";
 import { quotePlaces } from "@/lib/locations";
-import { SITE_NAME, WHATSAPP_DIGITS, WHATSAPP_NUMBER } from "@/lib/site";
+import { SITE_NAME, WHATSAPP_DIGITS, WHATSAPP_NUMBER, PHOTO_QUALITY } from "@/lib/site";
 import { ORG_ID, webPageSchema } from "@/lib/schema";
 
 // No timed rebuilds: every timed ISR rebuild is a billed ISR write, and
@@ -341,7 +341,7 @@ export default async function Home() {
       <section className="mx-auto max-w-7xl px-4 pt-3 sm:pt-4">
         <div className="relative isolate overflow-hidden rounded-3xl bg-royal text-white">
           {heroPhoto && (
-            <Image src={heroPhoto} alt="" fill priority sizes="(min-width: 1280px) 1248px, 100vw" className="-z-20 object-cover object-[center_45%]" />
+            <Image src={heroPhoto} alt="" fill priority fetchPriority="high" quality={PHOTO_QUALITY} sizes="(min-width: 1280px) 1248px, 100vw" className="-z-20 object-cover object-[center_45%]" />
           )}
           <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/55 via-black/25 to-black/55" />
           <div className="flex min-h-[380px] flex-col items-center justify-center px-4 py-10 text-center sm:min-h-[420px] sm:py-12">
@@ -403,7 +403,7 @@ export default async function Home() {
           <section className={`grid grid-cols-2 gap-2.5 sm:gap-3 ${statTiles.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
             {statTiles.map((t) => (
               <Link key={t.label} href={t.href} className="group relative isolate flex h-24 items-end overflow-hidden rounded-2xl p-3 text-white sm:h-28 sm:p-4">
-                <Image src={t.photo!} alt="" fill sizes="(min-width: 1024px) 25vw, 50vw" className="-z-20 object-cover transition duration-500 group-hover:scale-105" />
+                <Image src={t.photo!} alt="" fill quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 25vw, 50vw" className="-z-20 object-cover transition duration-500 group-hover:scale-105" />
                 <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/70 to-black/20" />
                 <div>
                   <p className="text-2xl font-extrabold leading-none tracking-tight sm:text-3xl">{roundDown(t.n)}+</p>
@@ -422,7 +422,7 @@ export default async function Home() {
             <div className="grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-4">
               {escapes.map((m) => (
                 <Link key={m.tag} href={m.href} className="group relative isolate flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-2xl p-3 text-white sm:aspect-[4/3] sm:p-4">
-                  <Image src={m.photo} alt="" fill sizes="(min-width: 1024px) 25vw, 50vw" className="-z-20 object-cover transition duration-500 group-hover:scale-105" />
+                  <Image src={m.photo} alt="" fill quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 25vw, 50vw" className="-z-20 object-cover transition duration-500 group-hover:scale-105" />
                   <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
                   {m.from && (
                     <span className="absolute left-3 top-3 rounded-md bg-white px-2 py-0.5 text-[11px] font-bold text-ink shadow-sm">
@@ -446,7 +446,7 @@ export default async function Home() {
           <div className="grid grid-cols-3 gap-2">
             {aboutPhotos.map((src) => (
               <div key={src} className="relative aspect-[3/4] overflow-hidden rounded-xl">
-                <Image src={src} alt="" fill sizes="(min-width: 640px) 15vw, 33vw" className="object-cover" />
+                <Image src={src} alt="" fill quality={PHOTO_QUALITY} sizes="(min-width: 640px) 15vw, 33vw" className="object-cover" />
               </div>
             ))}
           </div>
@@ -472,7 +472,7 @@ export default async function Home() {
               return (
                 <div key={p.title} className="flex items-center gap-3 rounded-2xl bg-white p-2.5 ring-1 ring-zinc-200">
                   <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-brand-tint">
-                    {photo && <Image src={photo} alt="" fill sizes="64px" className="object-cover" />}
+                    {photo && <Image src={photo} alt="" fill quality={PHOTO_QUALITY} sizes="64px" className="object-cover" />}
                   </div>
                   <div className="min-w-0">
                     <p className="text-sm font-bold leading-snug text-ink">{p.title}</p>
@@ -491,7 +491,7 @@ export default async function Home() {
               {stories.map((s) => (
                 <Link key={s.slug} href={s.href} className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white ring-1 ring-zinc-200">
                   <div className="relative aspect-[16/9] overflow-hidden">
-                    <Image src={s.photo} alt={`${s.kicker} holiday`} fill sizes="(min-width: 1024px) 33vw, 82vw" className="object-cover transition duration-500 group-hover:scale-105" />
+                    <Image src={s.photo} alt={`${s.kicker} holiday`} fill quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 33vw, 82vw" className="object-cover transition duration-500 group-hover:scale-105" />
                     <span className="absolute left-3 top-3 rounded-md bg-white px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-brand">{s.kicker}</span>
                   </div>
                   <div className="flex flex-1 flex-col p-4">
@@ -551,7 +551,7 @@ export default async function Home() {
 
         {/* 10. PLAN: the page's one form, on a photo banner. */}
         <section id="get-quotes" className="relative isolate scroll-mt-20 overflow-hidden rounded-3xl bg-royal text-white">
-          {bannerPhoto && <Image src={bannerPhoto} alt="" fill sizes="(min-width: 1280px) 1248px, 100vw" className="-z-20 object-cover" />}
+          {bannerPhoto && <Image src={bannerPhoto} alt="" fill quality={PHOTO_QUALITY} sizes="(min-width: 1280px) 1248px, 100vw" className="-z-20 object-cover" />}
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/80 via-black/55 to-black/30" />
           <div className="grid gap-6 p-4 sm:p-8 lg:grid-cols-[1fr_400px] lg:items-center lg:gap-12">
             <div>

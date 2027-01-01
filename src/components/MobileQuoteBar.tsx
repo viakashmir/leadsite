@@ -2,9 +2,20 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import EnquiryForm, { type DestinationOption } from "@/components/EnquiryForm";
+import dynamic from "next/dynamic";
+import type { DestinationOption } from "@/components/EnquiryForm";
 import { loadQuotePlaces, useAllPlaces } from "@/lib/useQuotePlaces";
 import { OPEN_QUOTE_EVENT, QUOTE_TARGET_EVENT, type QuoteTargetDetail } from "@/components/QuoteButton";
+
+const FormLoading = () => (
+  <p role="status" className="flex h-[60vh] items-center justify-center text-sm text-ink-soft">
+    Loading the form...
+  </p>
+);
+
+// The sheet's form is downloaded when the bar is touched, not with every page.
+const loadForm = () => import("@/components/EnquiryForm");
+const EnquiryForm = dynamic(loadForm, { ssr: false, loading: FormLoading });
 
 // Paths where travellers are not the audience.
 const HIDDEN = /^\/(agent|admin|leads)(\/|$)/;
@@ -85,6 +96,7 @@ export default function MobileQuoteBar({ fallback }: { fallback: DestinationOpti
         <button
           type="button"
           onClick={openSheet}
+          onPointerDown={() => void loadForm().catch(() => {})}
           className="flex w-full items-center justify-between gap-3 rounded-2xl border border-zinc-200 bg-white py-2.5 pl-4 pr-2.5 text-left shadow-lg"
         >
           <span className="min-w-0 text-sm font-semibold text-ink">
@@ -121,9 +133,7 @@ export default function MobileQuoteBar({ fallback }: { fallback: DestinationOpti
               title={target ? `Plan your ${target.name} trip` : "Plan your trip"}
             />
             ) : (
-              <p role="status" className="flex h-[60vh] items-center justify-center text-sm text-ink-soft">
-                Loading the form...
-              </p>
+              <FormLoading />
             )}
           </div>
         </div>

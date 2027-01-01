@@ -1,5 +1,6 @@
 import Link from "@/components/SiteLink";
 import Image from "next/image";
+import { PHOTO_QUALITY } from "@/lib/site";
 import { isPhoto } from "@/lib/media";
 
 // Photo tile: the destination photo fills the card with its name over it.
@@ -28,7 +29,7 @@ export default function DestinationCard({
           src={heroImage!}
           alt={name}
           fill
-          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+          quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
           className="object-cover transition duration-300 group-hover:scale-[1.04]"
         />
       )}

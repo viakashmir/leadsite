@@ -38,7 +38,7 @@ export default function HeaderClient({ menus }: { menus: NavMenu[] }) {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:py-3 xl:gap-4">
         <Link href="/" aria-label={SITE_NAME} className="shrink-0">
-          <Image src="/logo.svg" priority alt={SITE_NAME} width={1202} height={164} className="h-6 w-auto sm:h-7 lg:h-6 xl:h-7" />
+          <Image src="/logo.svg" loading="eager" alt={SITE_NAME} width={1202} height={164} className="h-6 w-auto sm:h-7 lg:h-6 xl:h-7" />
         </Link>
 
         <nav className="hidden items-center gap-0.5 whitespace-nowrap text-[13px] font-semibold text-ink lg:flex xl:text-sm">

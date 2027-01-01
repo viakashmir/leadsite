@@ -2,6 +2,7 @@
 
 import Link from "@/components/SiteLink";
 import Image from "next/image";
+import { PHOTO_QUALITY } from "@/lib/site";
 import { useState } from "react";
 
 export type Getaway = { id: string; name: string; href: string; image: string; tagline: string; international: boolean; draft?: boolean };
@@ -51,7 +52,7 @@ export default function GetawayTiles({ items }: { items: Getaway[] }) {
               src={d.image}
               alt={`${d.name} tour packages`}
               fill
-              sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 62vw"
+              quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 62vw"
               className="object-cover transition duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />

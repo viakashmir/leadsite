@@ -33,7 +33,7 @@ export default function ScrollRow({
   };
 
   return (
-    <section className="py-5 sm:py-7">
+    <section className="row-lazy py-5 sm:py-7">
       <div className="flex items-end justify-between gap-3">
         <div className="min-w-0">
           <h2 className="text-xl font-bold tracking-tight text-ink sm:text-2xl">{title}</h2>

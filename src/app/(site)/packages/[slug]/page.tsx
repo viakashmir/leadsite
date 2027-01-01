@@ -11,7 +11,7 @@ import { fitDescription, leadSentences } from "@/lib/search-copy";
 import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
 import { formatDate, formatINR } from "@/lib/format";
-import { EDITORIAL_TEAM, SITE_URL } from "@/lib/site";
+import { EDITORIAL_TEAM, SITE_URL, PHOTO_QUALITY } from "@/lib/site";
 import { ORG_ID, webPageSchema } from "@/lib/schema";
 import TrustTicks from "@/components/TrustTicks";
 import { Faqs, QuickFacts } from "@/components/location/blocks";
@@ -200,7 +200,7 @@ export default async function PackagePage({
       {photo && (
         <div className="mx-auto max-w-6xl px-4 pt-4 sm:pt-6">
           <div className="relative aspect-[16/10] overflow-hidden rounded-[14px] bg-zinc-100 sm:aspect-[21/8]">
-            <Image src={photo} alt={pkg.title} fill sizes="(min-width: 1152px) 1120px, 100vw" priority className="object-cover" />
+            <Image src={photo} alt={pkg.title} fill quality={PHOTO_QUALITY} sizes="(min-width: 1152px) 1120px, 100vw" priority fetchPriority="high" className="object-cover" />
             {tags[0] && (
               <span className="absolute left-3 top-3 rounded-md bg-brand px-2 py-1 text-xs font-semibold text-white">{tags[0]}</span>
             )}

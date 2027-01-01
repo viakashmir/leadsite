@@ -11,6 +11,9 @@ function normalizeSiteUrl(value: string | undefined): string {
 
 export const SITE_URL = normalizeSiteUrl(process.env.SITE_URL);
 export const absoluteUrl = (path: string) => (/^https?:\/\//.test(path) ? path : `${SITE_URL}${path}`);
+// next/image quality for photos. The originals are already compressed (WebP 78),
+// so 75 on top of that only added about a fifth to every photo's size.
+export const PHOTO_QUALITY = 60;
 export const SITE_DESCRIPTION =
   "Tell us your trip once and get up to 3 customised quotes from verified local travel agents, for every state in India and top international destinations.";
 

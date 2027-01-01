@@ -76,6 +76,9 @@ const nextConfig: NextConfig = {
     // are stored at up to 1600px, so larger widths only waste bytes.
     deviceSizes: [640, 828, 1080, 1280, 1600],
     imageSizes: [64, 128, 256, 384],
+    // Photos ask for 60 (PHOTO_QUALITY in lib/site.ts). 75 stays allowed: image
+    // search and pages already open still request it.
+    qualities: [60, 75],
     // /media URLs change whenever a photo changes (new slug), so optimised
     // copies can safely stay cached for a year.
     minimumCacheTTL: 31536000,

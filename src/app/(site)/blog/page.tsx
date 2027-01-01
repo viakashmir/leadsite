@@ -6,7 +6,7 @@ import { prisma } from "@/lib/prisma";
 import JsonLd from "@/components/JsonLd";
 import { ChipLinks, PageHero } from "@/components/location/blocks";
 import { isPhoto } from "@/lib/media";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, PHOTO_QUALITY } from "@/lib/site";
 import { webPageSchema } from "@/lib/schema";
 import {
   BLOG_PATH,
@@ -222,7 +222,7 @@ export default async function BlogIndex() {
               src={photo}
               alt={place}
               fill
-              sizes="(min-width: 1024px) 23vw, (min-width: 640px) 45vw, 100vw"
+              quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 23vw, (min-width: 640px) 45vw, 100vw"
               className="object-cover transition duration-300 group-hover:scale-[1.03]"
             />
           ) : (
