@@ -17,7 +17,7 @@ export default function PlaceNotice({ path, text }: { path: string; text?: strin
       <div className="max-w-3xl rounded-[14px] border border-amber-300 bg-amber-50 p-4 text-sm leading-relaxed text-ink">
         {s && (
           <>
-            <p className="font-bold">{s.name}: closed to tourists for now</p>
+            <p className="font-bold">{s.name}: {s.headline ?? "closed to tourists for now"}</p>
             <p className="mt-1">
               {s.text} {s.instead}
             </p>

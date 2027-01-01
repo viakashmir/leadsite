@@ -21,7 +21,7 @@ export const WEATHER_ALERT = {
   title: "Kashmir snow alert: check before you travel",
   text: "Heavy snow has raised the avalanche risk. Tourists are barred from going to Sonamarg until further notice, Gurez is out of bounds, and the Gulmarg Gondola was shut on 1 January. More snow is forecast from 2 January. If you travel this week, confirm your flight, road and hotel first. Emergency number: 112.",
 };
-export const isKashmirPath = (path: string) => /kashmir|srinagar|gulmarg|pahalgam|sonamarg|gurez|dal-lake/.test(path);
+export const isKashmirPath = (path: string) => /kashmir|srinagar|gulmarg|pahalgam|sonamarg|gurez|dal-lake|naranag|gangbal|wular/.test(path);
 export const STATUS_PAGE = "/blog/kashmir-travel-updates";
 
 export type PlaceStatus = {
@@ -33,6 +33,8 @@ export type PlaceStatus = {
   // Shut by snow rather than by the closed list: shown on the place's own
   // pages only, not on every plan that mentions it.
   snow?: boolean;
+  // Heading when access is unclear, in place of "closed to tourists for now".
+  headline?: string;
 };
 
 const LISTED = "is on the official list of closed tourist destinations dated 7 July 2026";
@@ -43,6 +45,14 @@ export const PLACE_STATUS: PlaceStatus[] = [
     match: /sonamarg|sonmarg/,
     text: "On 31 December 2026 Ganderbal Police barred tourists from going towards Sonamarg until further notice, because of heavy snow and snow clearance.",
     instead: "This is a snow measure, not a permanent closure. You can still plan later dates: check again in the week you travel.",
+    snow: true,
+  },
+  {
+    name: "Kashmir Great Lakes and Gangbal treks",
+    headline: "access not confirmed",
+    match: /great-lakes|gangbal/,
+    text: "We found no official order confirming that these treks are open to tourists. The high routes were shut after April 2025, and reports through November 2026 still described the Great Lakes area as restricted.",
+    instead: "Ask the Ganderbal administration, and see the written permission before you pay an operator. Naranag village itself reopened in June 2026.",
     snow: true,
   },
   {

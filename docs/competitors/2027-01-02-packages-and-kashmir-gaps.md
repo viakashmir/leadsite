@@ -22,3 +22,10 @@ origin countries. Nothing of ours found in a title or URL search for:
 - ATMs and cash; shawls and how to spot a fake
 
 Check the body of existing guides before writing each one.
+
+**Written 2 January 2027** (src/data/blog/kashmir-gaps-2027-1.ts and -2.ts):
+Naranag, Gangbal, Wular, Tulail, Srinagar by month, airport hotels, cash and
+ATMs, real pashmina, Urbania and minibus, photography, heli-skiing.
+Left out: Banihal train and film locations (covered by existing guides),
+caravan hire (no operator could be verified), budget calculator (a tool, and
+the trip cost guide already answers the question).

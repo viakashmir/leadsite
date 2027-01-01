@@ -10,6 +10,8 @@ import { GOA_DEEP, GOA_UPGRADES } from "./goa-deep";
 import { UTTARAKHAND_DEEP, UTTARAKHAND_UPGRADES } from "./uttarakhand-deep";
 import { UTTARAKHAND_DEEP_2 } from "./uttarakhand-deep-2";
 import { YATRA_2027 } from "./yatra-2027";
+import { KASHMIR_GAPS_2027_1 } from "./kashmir-gaps-2027-1";
+import { KASHMIR_GAPS_2027_2 } from "./kashmir-gaps-2027-2";
 import { KERALA_DEEP, KERALA_UPGRADES } from "./kerala-deep";
 import { KERALA_DEEP_2 } from "./kerala-deep-2";
 import { RAJASTHAN_DEEP, RAJASTHAN_UPGRADES } from "./rajasthan-deep";
@@ -124,6 +126,8 @@ const ALL_POSTS: BlogPost[] = [
   ...UTTARAKHAND_DEEP,
   ...UTTARAKHAND_DEEP_2,
   ...YATRA_2027,
+  ...KASHMIR_GAPS_2027_1,
+  ...KASHMIR_GAPS_2027_2,
   ...KERALA_DEEP,
   ...KERALA_DEEP_2,
   ...RAJASTHAN_DEEP,
