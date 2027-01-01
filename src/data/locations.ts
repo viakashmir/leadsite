@@ -571,6 +571,11 @@ export const DESTINATIONS: DestinationDef[] = [
     c("shahdag", "Shahdag", "adventure", 3, ["Shahdag Mountain Resort"]),
   ]),
 
+  abroad("cambodia", "Cambodia", "asia", 2, [
+    c("siem-reap", "Siem Reap", "heritage", 1, ["Angkor Wat", "Bayon Temple", "Ta Prohm", "Banteay Srei", "Tonle Sap Lake"]),
+    c("phnom-penh", "Phnom Penh", "city", 2, ["Royal Palace and Silver Pagoda", "National Museum of Cambodia", "Tuol Sleng Genocide Museum"]),
+  ]),
+
   abroad("japan", "Japan", "asia", 2, [
     c("tokyo", "Tokyo", "city", 1, ["Shibuya Crossing", "Senso-ji Temple", "Tokyo Skytree", "teamLab Planets"]),
     c("kyoto", "Kyoto", "heritage", 1, ["Fushimi Inari Shrine", "Kinkaku-ji", "Arashiyama Bamboo Grove"]),

@@ -197,6 +197,8 @@ async function guideSearchCopy(r: Exclude<GuideRoute, { kind: "route" }>, own: G
     return {
       search: [`${title} ${y}: Places, Best Time & Trip Plan`, `${title} ${y}: Places & Best Time`, `${title} ${y}`],
       description: fitDescription([
+        // Country guides have a written line with the visa rule; it goes first.
+        !r.city && r.destination.isInternational && own.guideDescription,
         see ? `${where} travel guide: ${see}, and how to plan them.` : `${where} travel guide: what to see and how to plan it.`,
         best,
         ideal,

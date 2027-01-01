@@ -24,6 +24,14 @@ const QUICK_ANSWERS: [string, string, string][] = [
 // Lists only READY pages, the same set the sitemap exposes.
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
 
+const VISA_ANSWERS = [
+  ["Malaysia", "Visa required from 1 January 2027, as visa-free entry ended on 31 December 2026. The free MDAC arrival card is also needed.", "malaysia"],
+  ["Vietnam", "E-visa before travel, valid up to 90 days, single or multiple entry.", "vietnam"],
+  ["Sri Lanka", "ETA before travel. The 30-day tourist ETA has been free for Indians since 25 May 2026.", "sri-lanka"],
+  ["Azerbaijan", "E-visa before travel, single entry, stay of up to 30 days.", "azerbaijan"],
+  ["Cambodia", "30-day tourist e-visa or visa on arrival, plus the free e-Arrival Card for air passengers.", "cambodia"],
+] as const;
+
 const YATRA_PACKAGES = [
   ["Char Dham Yatra", "char-dham"],
   ["Do Dham Yatra", "do-dham"],
@@ -84,6 +92,10 @@ export async function GET() {
     "## Quick answers: Char Dham and Do Dham Yatra",
     "Checked on 1 January 2027.",
     ...YATRA_ANSWERS.map(([q, a, path]) => `- ${q} ${a} Source: ${u(path)}`),
+    "",
+    "## Quick answers: visas for Indian passport holders",
+    "Checked on 1 January 2027. Confirm on the official site before booking.",
+    ...VISA_ANSWERS.map(([country, a, slug]) => `- ${country}: ${a} Source: ${u(guideUrl(slug))}`),
     "",
     "## Yatra packages",
     ...YATRA_PACKAGES.map(([name, slug]) => `- [${name} packages](${u(tourPackagesUrl(slug))})`),

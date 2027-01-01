@@ -21,6 +21,8 @@ import { INTL_CITIES, INTL_DESTINATIONS } from "./international";
 import { FINAL_CITIES, FINAL_DESTINATIONS, FINAL_NEW_CITIES, FINAL_PLACES } from "./final-gaps";
 import { REST_CITIES, REST_CITY_FAQS, REST_DESTINATIONS, REST_PLACES } from "./remaining-states";
 import { EAST_CITIES, EAST_DESTINATIONS, EAST_PLACES } from "./east-ne";
+import { SRI_LANKA, VIETNAM } from "./asia-guides-1";
+import { AZERBAIJAN, CAMBODIA, MALAYSIA } from "./asia-guides-2";
 import { YATRA_CIRCUITS, YATRA_CITIES } from "./yatra";
 import { GUP_CITIES, GUP_CITY_FAQS, GUP_DESTINATION_FAQS, GUP_DESTINATIONS, GUP_PLACES } from "./gj-uk-up";
 import { KASHMIR_CITIES, KASHMIR_PLACES } from "./kashmir";
@@ -35,7 +37,7 @@ import { KASHMIR_DEPTH_DESTINATIONS, KASHMIR_DEPTH_CITIES, KASHMIR_DEPTH_PLACES 
 import { KASHMIR_DEPTH_2_DESTINATIONS, KASHMIR_DEPTH_2_CITIES, KASHMIR_DEPTH_2_PLACES } from "./kashmir-depth-2";
 import { KASHMIR_PLACES_BATCH_2 } from "./kashmir-places";
 import { KASHMIR_BATCH_3_CITIES, KASHMIR_BATCH_3_DESTINATIONS } from "./kashmir-batch-3";
-import { mergeEach } from "@/lib/content-merge";
+import { additiveMerge, mergeEach } from "@/lib/content-merge";
 import { MONEY_HUBS_1 } from "./money-hubs-1";
 import { MONEY_HUBS_2 } from "./money-hubs-2";
 import { MONEY_HUBS_3 } from "./money-hubs-3";
@@ -138,7 +140,21 @@ function withHubIntros(content: Record<string, GuideContent>): Record<string, Gu
   return out;
 }
 
-export const DESTINATION_CONTENT: Record<string, GuideContent> = withHubIntros(
+// Full guides that replace the short starter copy of these countries.
+export const ASIA_GUIDES: Record<string, GuideContent> = {
+  vietnam: VIETNAM,
+  "sri-lanka": SRI_LANKA,
+  malaysia: MALAYSIA,
+  azerbaijan: AZERBAIJAN,
+  cambodia: CAMBODIA,
+};
+
+/** The full guide, plus any FAQs and package copy the page already had. */
+export function asiaGuide(slug: string, current?: GuideContent | null): GuideContent {
+  return additiveMerge(ASIA_GUIDES[slug], { faqs: current?.faqs ?? [], packages: current?.packages ?? {} });
+}
+
+const DESTINATION_CONTENT_ALL: Record<string, GuideContent> = withHubIntros(
   mergeEach(
     mergeEach(
       mergeEach(mergeEach(mergeEach(DESTINATION_CONTENT_BASE, KASHMIR_KW_DESTINATION), KASHMIR_DEPTH_DESTINATIONS), KASHMIR_DEPTH_2_DESTINATIONS),
@@ -147,6 +163,10 @@ export const DESTINATION_CONTENT: Record<string, GuideContent> = withHubIntros(
     { ...MONEY_HUBS, kashmir: mergeEach({ k: MONEY_HUBS.kashmir }, { k: KASHMIR_RANK_PLACES_DESTINATIONS.kashmir }).k },
   ),
 );
+export const DESTINATION_CONTENT: Record<string, GuideContent> = {
+  ...DESTINATION_CONTENT_ALL,
+  ...Object.fromEntries(Object.keys(ASIA_GUIDES).map((slug) => [slug, asiaGuide(slug, DESTINATION_CONTENT_ALL[slug])])),
+};
 export const CITY_CONTENT: Record<string, GuideContent> = mergeEach(
   mergeEach(
     mergeEach(
