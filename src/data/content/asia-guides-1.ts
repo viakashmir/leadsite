@@ -86,7 +86,7 @@ export const VIETNAM: GuideContent = {
     "Apply for the e-visa on the official site, evisa.gov.vn, and allow at least a week. Processing normally takes 3 to 5 working days, longer around public holidays.",
     "Name, passport number and birth date must match your passport exactly. A small mistake can stop you at check-in.",
     "Enter through the airport or border gate you chose on the e-visa form.",
-    "A digital arrival card was introduced in April 2026 at prearrival.immigration.gov.vn. Check whether your airport asks for it.",
+    "A free online arrival form was introduced in April 2026 at prearrival.immigration.gov.vn. Reports in November 2026 described it as voluntary at the main airports, and the rule may change. Fill it in within three days before you land, and keep a screenshot.",
     "Declare cash above 5,000 US dollars, or 15 million dong, at customs.",
     "Many dishes use fish sauce. Say \"an chay\" for vegetarian food, and look for restaurants with the word \"chay\".",
     "Cross city roads slowly and steadily, and let the scooters move around you.",

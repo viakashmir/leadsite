@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && tsx scripts/export-media.ts && tsx scripts/sync-trip-plans.ts && sh scripts/next-build.sh",
+    "build": "prisma generate && tsx scripts/export-media.ts && tsx scripts/sync-trip-plans.ts && tsx scripts/sync-asia-guides.ts && sh scripts/next-build.sh",
     "start": "next start",
     "lint": "eslint",
     "postinstall": "prisma generate",

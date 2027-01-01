@@ -40,3 +40,10 @@ Near level: Karnataka, Uttar Pradesh, Singapore, Meghalaya.
 (four on weather and season, three on children). One strong page per question.
 Pony and palki rates and temple rules change each season: check the official
 source, and give no typed rates.
+
+**Country pages, later the same day.** Full guides for Vietnam, Sri Lanka,
+Malaysia, Azerbaijan and Cambodia were already in the code (5f66460) but never
+written to the live database. scripts/sync-asia-guides.ts now does it once, in
+the build. Words on the packages page after that, theirs in brackets: Vietnam
+1,454 (1,152), Sri Lanka 1,291 (936), Malaysia 1,168 (960), Azerbaijan 1,094
+(890), Cambodia 1,116 (940).
