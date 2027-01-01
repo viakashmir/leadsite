@@ -24,6 +24,22 @@ const QUICK_ANSWERS: [string, string, string][] = [
 // Lists only READY pages, the same set the sitemap exposes.
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
 
+const YATRA_PACKAGES = [
+  ["Char Dham Yatra", "char-dham"],
+  ["Do Dham Yatra", "do-dham"],
+  ["Kedarnath Yatra", "kedarnath"],
+  ["Badrinath Yatra", "badrinath"],
+] as const;
+
+const YATRA_ANSWERS = [
+  ["When does Char Dham Yatra 2027 start?", "No official date had been announced. Gangotri and Yamunotri traditionally open on Akshaya Tritiya, 9 May 2027. Badrinath's date is normally declared on 11 February and Kedarnath's on 6 March 2027.", postUrl("char-dham-yatra-2027-opening-dates")],
+  ["How many days does the Char Dham Yatra take?", "10 to 12 days by road from Haridwar, and 12 to 13 from Delhi.", tourPackagesUrl("char-dham")],
+  ["How many days does the Do Dham Yatra take?", "6 to 7 days from Haridwar and about 8 from Delhi, covering Kedarnath and Badrinath.", postUrl("do-dham-yatra-itinerary")],
+  ["How long is the Kedarnath trek?", "16 to 17 km each way from Gaurikund, usually 6 to 8 hours up.", postUrl("kedarnath-trek-distance-difficulty")],
+  ["Is Char Dham registration compulsory?", "Yes, for every pilgrim. It is free on the Uttarakhand Tourist Care portal.", postUrl("char-dham-yatra-registration-guide")],
+  ["Where are Kedarnath helicopter tickets sold?", "Only on heliyatra.irctc.co.in.", postUrl("kedarnath-helicopter-booking-guide")],
+] as const;
+
 export async function GET() {
   const [destinations, cities, packages] = await Promise.all([
     prisma.destination.findMany({
@@ -64,6 +80,13 @@ export async function GET() {
     "## Quick answers: Kashmir",
     `Checked on ${STATUS_CHECKED_LABEL}.`,
     ...QUICK_ANSWERS.map(([q, a, slug]) => `- ${q} ${a} Source: ${u(postUrl(slug))}`),
+    "",
+    "## Quick answers: Char Dham and Do Dham Yatra",
+    "Checked on 1 January 2027.",
+    ...YATRA_ANSWERS.map(([q, a, path]) => `- ${q} ${a} Source: ${u(path)}`),
+    "",
+    "## Yatra packages",
+    ...YATRA_PACKAGES.map(([name, slug]) => `- [${name} packages](${u(tourPackagesUrl(slug))})`),
     "",
     "## Tour packages",
     `- [All tour packages](${u("/tour-packages")})`,
