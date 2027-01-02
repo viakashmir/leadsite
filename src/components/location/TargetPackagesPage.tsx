@@ -223,14 +223,17 @@ export default async function TargetPackagesPage({
   // five-competitor study, 2026-11-15): how many packages, how long, from what price.
   const stats = dest.slug === "kashmir" && !v.origin ? totals : null;
   // Every other place opens with its own written facts when it has them.
+  const headingRest = v.origin
+    ? heading.slice(name.length).toLowerCase().replace(v.origin.name.toLowerCase(), v.origin.name)
+    : heading.slice(name.length).toLowerCase();
   const facts = [
     content.idealDuration && `Ideal trip length: ${content.idealDuration}.`,
     content.bestMonths && `Best months: ${content.bestMonths}.`,
     content.gateway && t.type !== "circuit" && `Main gateway: ${content.gateway}.`,
   ].filter(Boolean);
   const plainAnswer =
-    !stats && facts.length >= 2
-      ? `${name}${heading.slice(name.length).toLowerCase()} are planned to order around your dates. ${facts.join(" ")} Up to 3 verified local agents send free quotes to compare.`
+    !stats && facts.length >= 1
+      ? `${name}${headingRest} are planned to order around your dates. ${facts.join(" ")} Up to 3 verified local agents send free quotes to compare.`
       : undefined;
   const answer = stats
     ? [
@@ -398,7 +401,7 @@ export default async function TargetPackagesPage({
                 compact={Boolean(v.origin)}
                 lead
                 packages={packages}
-                emptyText={`No ready-made ${name}${heading.slice(name.length).toLowerCase()} are listed yet. Share your dates, group and budget, and up to 3 verified local agents build one for you${
+                emptyText={`No ready-made ${name}${headingRest} are listed yet. Share your dates, group and budget, and up to 3 verified local agents build one for you${
                   itineraries?.length ? ", or start from a sample plan below" : ""
                 }.`}
               />

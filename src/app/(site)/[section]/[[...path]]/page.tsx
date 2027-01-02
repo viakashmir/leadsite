@@ -8,6 +8,8 @@ import { THEMES } from "@/data/locations";
 import { resolveTarget } from "@/lib/locations";
 import { indexablePaths } from "@/lib/indexable";
 import { themeUrl, tourPackagesUrl } from "@/lib/urls";
+import { THEME_HUBS } from "@/data/theme-hubs";
+import { leadSentences } from "@/lib/search-copy";
 import { prerenderParams } from "@/lib/prerender";
 
 // No timed rebuilds: every timed ISR rebuild is a billed ISR write, and
@@ -58,7 +60,7 @@ export async function generateMetadata({ params }: PageProps<"/[section]/[[...pa
   if (r.type === "themeIndex") {
     return {
       title: { absolute: fitTitle(`${r.theme.name} Tour Packages: India & International`) },
-      description: `Browse ${r.theme.name.toLowerCase()} holiday packages by destination and get up to 3 customised quotes from verified local travel agents.`,
+      description: leadSentences(THEME_HUBS[r.theme.prefix]?.answer) || `Browse ${r.theme.name.toLowerCase()} holiday packages by destination.`,
       alternates: { canonical: themeUrl(r.theme.prefix) },
     };
   }

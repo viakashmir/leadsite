@@ -4,6 +4,7 @@ import { THEMES } from "@/data/locations";
 import { HUB_FAQS } from "@/data/hub-faqs";
 import PageDepth from "@/components/location/PageDepth";
 import { withDepthFaqs } from "@/data/page-depth";
+import { THEME_HUBS } from "@/data/theme-hubs";
 import JsonLd from "@/components/JsonLd";
 import { webPageSchema } from "@/lib/schema";
 import { getCircuits, getDestinationsByZone } from "@/lib/locations";
@@ -31,7 +32,9 @@ export default async function DestinationIndex({
   only?: Set<string>;
 }) {
   const pagePath = crumbs[crumbs.length - 1].href;
-  const faqs = withDepthFaqs(pagePath, HUB_FAQS[pagePath]);
+  // Trip-type pages open with a written answer and a comparison table.
+  const hub = THEME_HUBS[pagePath.slice(1)];
+  const faqs = withDepthFaqs(pagePath, [...(hub?.faqs ?? []), ...(HUB_FAQS[pagePath] ?? [])]);
   const [zones, circuits] = await Promise.all([getDestinationsByZone(), getCircuits()]);
   // Only destinations whose page is indexable (noindex pages are never linked).
   const linkable = await linkableTest();
@@ -47,7 +50,7 @@ export default async function DestinationIndex({
       <JsonLd
         data={webPageSchema({ path: crumbs[crumbs.length - 1].href, name: title, description: subtitle, type: "CollectionPage" })}
       />
-      <PageHero crumbs={crumbs} title={title} subtitle={subtitle}>
+      <PageHero crumbs={crumbs} title={title} subtitle={hub?.answer ?? subtitle}>
         {!scope && (
           <div className="mt-5 flex flex-wrap gap-2">
             <ChipLinks
@@ -62,6 +65,50 @@ export default async function DestinationIndex({
       <TwoColumn
         main={
           <>
+            {hub && (
+              <Section title={`Which place is best for ${title.toLowerCase().replace(/ (tour )?packages$/, "")} trips?`}>
+                <div className="overflow-x-auto rounded-xl border border-zinc-200">
+                  <table className="w-full min-w-[520px] text-left text-sm">
+                    <thead className="bg-zinc-50 text-xs text-ink-soft">
+                      <tr>
+                        {["Place", "Best for", "Best months", "Days"].map((h) => (
+                          <th key={h} scope="col" className="px-3 py-2.5 font-bold">
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-zinc-100 text-ink">
+                      {hub.picks.map((pick) => (
+                        <tr key={pick.slug}>
+                          <th scope="row" className="px-3 py-2.5 font-semibold">
+                            {linkable(tourPackagesUrl(pick.slug)) ? (
+                              <Link href={tourPackagesUrl(pick.slug)} className="text-brand hover:underline">
+                                {pick.name}
+                              </Link>
+                            ) : (
+                              pick.name
+                            )}
+                          </th>
+                          <td className="px-3 py-2.5">{pick.best}</td>
+                          <td className="px-3 py-2.5">{pick.months}</td>
+                          <td className="whitespace-nowrap px-3 py-2.5">{pick.days}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </Section>
+            )}
+            {hub && (
+              <Section title="How to choose and book">
+                <ul className="list-disc space-y-1.5 pl-5 text-ink">
+                  {hub.choose.map((tip) => (
+                    <li key={tip}>{tip}</li>
+                  ))}
+                </ul>
+              </Section>
+            )}
             {shownZones.map((z) => (
               <Section key={z.zone} title={z.name}>
                 <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">

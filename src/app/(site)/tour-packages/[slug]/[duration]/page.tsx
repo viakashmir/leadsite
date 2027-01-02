@@ -153,7 +153,16 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
           { name: d.label, href: path(t, d) },
         ]}
         title={title(t, d)}
-        subtitle={answer ?? `A ${d.nights} nights ${d.days} days (${d.label}) ${name} trip, customised by up to 3 verified local agents.`}
+        subtitle={
+          answer ??
+          [
+            `A ${d.nights} nights ${d.days} days ${name} trip usually covers hotels with breakfast and a private cab, and up to 3 verified local agents customise it for your dates.`,
+            content.idealDuration && `Most ${name} trips run ${content.idealDuration}.`,
+            content.bestMonths && `Best months: ${content.bestMonths}.`,
+          ]
+            .filter(Boolean)
+            .join(" ")
+        }
         updated={updated}
       >
         {others.length > 0 && (

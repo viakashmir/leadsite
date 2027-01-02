@@ -401,6 +401,42 @@ function firstSentence(text?: string, maxWords = 40): string | undefined {
   return sentence.split(" ").length <= maxWords ? sentence : undefined;
 }
 
+// Whole sentences from the start of written copy until there are about `min`
+// words, never more than 60.
+function openingLines(text?: string, min = 25): string | undefined {
+  const t = text?.split(/\n\s*\n/)[0]?.replace(/\s+/g, " ").trim();
+  const sentences = t?.match(/.+?[.!?](?=\s+[A-Z(]|$)/g) ?? [];
+  let out = "";
+  for (const s of sentences) {
+    const next = `${out} ${s.trim()}`.trim();
+    if (next.split(" ").length > 60) break;
+    out = next;
+    if (out.split(" ").length >= min) break;
+  }
+  return out || undefined;
+}
+
+// The question each section page answers, used as its first heading (the H1
+// already carries the plain title).
+function sectionQuestion(section: SectionSlug, where: string): string {
+  switch (section) {
+    case "places-to-visit":
+      return `Which are the best places to visit in ${where}?`;
+    case "things-to-do":
+      return `What are the best things to do in ${where}?`;
+    case "best-time-to-visit":
+      return `When is the best time to visit ${where}?`;
+    case "how-to-reach":
+      return `How do you reach ${where}?`;
+    case "travel-guide-tips":
+      return `What should you know before visiting ${where}?`;
+    case "local-food":
+      return `What food is ${where} known for?`;
+    case "culture-and-heritage":
+      return `What is the culture and heritage of ${where}?`;
+  }
+}
+
 // Answer-first line under the H1 of guide pages: the direct answer
 // to the page's question, built only from facts this page already holds.
 async function quickAnswer(r: GuideRoute, c: GuideContent, where: string): Promise<string | undefined> {
@@ -424,7 +460,7 @@ async function quickAnswer(r: GuideRoute, c: GuideContent, where: string): Promi
         break;
       case "how-to-reach":
         parts.push(firstSentence(sec?.intro) ?? firstSentence(c.howToReach?.air) ?? firstSentence(c.howToReach?.road));
-        if (c.gateway) parts.push(`Main gateway: ${c.gateway}.`);
+        if (c.gateway && !/main gateway/i.test(parts[0] ?? "")) parts.push(`Main gateway: ${c.gateway}.`);
         break;
       case "places-to-visit":
       case "things-to-do": {
@@ -441,6 +477,36 @@ async function quickAnswer(r: GuideRoute, c: GuideContent, where: string): Promi
         parts.push(firstSentence(sec?.intro));
     }
   }
+  // Short answers are filled up from the page's own facts, so the opening can
+  // stand alone when a search engine or an assistant quotes it.
+  const words = () => parts.filter(Boolean).join(" ").split(" ").length;
+  const said = (fact: string) => parts.some((p) => p?.includes(fact));
+  const source = readContent(r.kind === "place" ? r.place.content : r.city ? r.city.content : r.destination.content);
+  const written = sec?.intro ?? (r.kind === "section" ? undefined : source.intro);
+  if (words() < 25 && written) {
+    const lead = openingLines(written);
+    if (lead && !parts[0]) parts.unshift(lead);
+    else if (lead && parts[0] && lead.startsWith(parts[0])) parts[0] = lead;
+    else if (lead && !said(lead)) parts.push(lead);
+  }
+  if (r.kind === "section" && r.section === "travel-guide-tips" && c.thingsToKnow?.length && words() < 25)
+    parts.push(...c.thingsToKnow.slice(0, 2).map((t) => (/[.!?]$/.test(t) ? t : `${t}.`)));
+  if (r.kind === "section" && r.section === "how-to-reach" && words() < 25)
+    for (const t of [c.howToReach?.air, c.howToReach?.rail, c.howToReach?.road]) {
+      const lead = openingLines(t, 12);
+      if (!lead || words() >= 25 || said(lead)) continue;
+      // The opening may already be this text's first sentence: extend it.
+      const at = parts.findIndex((p) => p && lead.startsWith(p));
+      if (at >= 0) parts[at] = lead;
+      else parts.push(lead);
+    }
+  const atlas: [string | undefined, string][] = [
+    [c.bestMonths, `Best months: ${c.bestMonths}.`],
+    [c.idealDuration, `Ideal stay: ${c.idealDuration}.`],
+    [c.gateway, `Main gateway: ${c.gateway}.`],
+  ];
+  if (r.kind !== "place")
+    for (const [value, text] of atlas) if (value && words() < 25 && !said(value)) parts.push(text);
   const out = parts.filter(Boolean).join(" ");
   return out.split(" ").length >= 12 ? out : undefined;
 }
@@ -566,6 +632,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
     );
   } else if (r.kind === "section") {
     const sec = content.sections?.[r.section];
+    const question = sectionQuestion(r.section, where);
     if (r.section === "places-to-visit" || r.section === "things-to-do") {
       const kind = r.section === "places-to-visit" ? "PLACE" : "ACTIVITY";
       const items =
@@ -578,7 +645,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
               description: p.summary || undefined,
             }));
       main = (
-        <Section title={title}>
+        <Section title={question}>
           <Prose text={sec?.intro} />
           <div className={sec?.intro ? "mt-4" : undefined}>
             {items.length > 0 ? <CardLinks items={items} /> : <ContentPending topic={title.toLowerCase()} />}
@@ -588,7 +655,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
     } else if (r.section === "best-time-to-visit") {
       main = (
         <>
-          <Section title={title}>
+          <Section title={question}>
             {content.bestTimeToVisit || sec?.intro ? (
               <div className="space-y-4">
                 <Prose text={sec?.intro} />
@@ -610,7 +677,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
       const h = content.howToReach;
       main = (
         <>
-          <Section title={title}>
+          <Section title={question}>
             {h && (h.air || h.rail || h.road) ? (
               <div className="space-y-4">
                 <Prose text={sec?.intro} />
@@ -641,13 +708,13 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
       );
     } else if (r.section === "local-food" || r.section === "culture-and-heritage") {
       main = (
-        <Section title={title}>
+        <Section title={question}>
           {sec?.intro ? <Prose text={sec.intro} /> : <ContentPending topic={title.toLowerCase()} />}
         </Section>
       );
     } else {
       main = (
-        <Section title={title}>
+        <Section title={question}>
           <Prose text={sec?.intro} />
           {content.thingsToKnow && content.thingsToKnow.length > 0 ? (
             <ul className="list-disc space-y-1 pl-5 text-ink">
@@ -664,6 +731,11 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
     // Lateral links: the same guide for the other places in this destination
     // (only where that guide has content), so long-tail pages link to each other.
     const section = r.section;
+    const glance = [
+      { label: "Best months", value: content.bestMonths },
+      { label: "Ideal stay", value: content.idealDuration },
+      { label: "Main gateway", value: content.gateway },
+    ].filter((f) => f.value);
     const siblings = (
       await Promise.all(
         d.cities
@@ -673,6 +745,11 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
     ).filter((c): c is NonNullable<typeof c> => c !== null);
     main = (
       <>
+        {glance.length >= 2 && (
+          <Section title={`${where} at a glance`}>
+            <QuickFacts facts={glance} />
+          </Section>
+        )}
         {main}
         <Blocks blocks={sec?.blocks} />
         {siblings.length > 0 && (

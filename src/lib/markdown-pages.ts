@@ -1,5 +1,6 @@
 // Markdown versions of public pages, for agents that ask for text/markdown.
 // Built from the same data as the HTML pages, never from a second copy.
+import { publicDate } from "@/lib/format";
 import { prisma } from "@/lib/prisma";
 import { allPosts, getPost, postUrl, BLOG_PATH } from "@/lib/blog";
 import { formatINR } from "@/lib/format";
@@ -87,7 +88,7 @@ export function guideMarkdown(slug: string): string | null {
     post.intro,
     "",
     `Source: ${u(postUrl(post.slug))}`,
-    `Published ${post.date}${post.updated ? `, updated ${post.updated}` : ""}${post.checked ? `. Facts checked ${post.checked}` : ""}.`,
+    `Updated ${publicDate(post.updated ?? post.date)}${post.checked ? `. Facts checked ${publicDate(post.checked)}` : ""}.`,
     "",
     ...(post.destination === "kashmir" ? closedLines(postUrl(post.slug), JSON.stringify([post.intro, post.sections, post.faqs])) : []),
     ...(post.keyFacts?.length ? ["## Key facts", "", ...post.keyFacts.map((f) => `- ${f.label}: ${f.value}`), ""] : []),
