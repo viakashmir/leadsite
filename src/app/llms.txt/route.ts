@@ -6,6 +6,7 @@ import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 import { ORIGIN_CITIES, THEMES } from "@/data/locations";
 import { readContent } from "@/lib/locations";
 import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
+import { HOTELS, HOTELS_PATH, hotelUrl } from "@/data/kashmir-hotels";
 import { HUB_PATH, HUB_TOPICS, faqCount, topicUrl } from "@/data/kashmir-faq";
 
 const QUICK_ANSWERS: [string, string, string][] = [
@@ -163,6 +164,10 @@ export async function GET() {
           "",
         ]
       : []),
+    "## Kashmir hotels",
+    `- [Kashmir hotels compared](${u(HOTELS_PATH)}): ${HOTELS.length} hotels by town, with area, rooms and who each suits. No room rates are published.`,
+    ...HOTELS.map((h) => `- [${h.name}](${u(hotelUrl(h.slug))}): ${h.area}${h.rooms ? `; rooms: ${h.rooms}` : ""}; best for: ${h.bestFor.toLowerCase()}`),
+    "",
     "## Travel blog",
     `- [Travel Blog](${u(BLOG_PATH)}): itineraries, honeymoon and family trip plans, best-time guides`,
     ...allPosts().map((p) => `- [${p.title}](${u(postUrl(p.slug))}): ${p.description}`),

@@ -18,6 +18,7 @@ import { isPhoto } from "@/lib/media";
 import { absoluteUrl, PHOTO_QUALITY } from "@/lib/site";
 import { webPageSchema } from "@/lib/schema";
 import { guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
+import { HOTELS_PATH, hotelUrl, hotelsForGuide } from "@/data/kashmir-hotels";
 import { BLOG_PATH, CATEGORY_THEME, getPost, isWinterPost, metaTitle, postUrl, readMinutes, relatedPosts, yatraHubs } from "@/lib/blog";
 import { createLinker, entitiesFor } from "@/lib/entityLinks";
 import { ogImages } from "@/lib/og";
@@ -105,6 +106,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
   const modified = post.updated ? new Date(`${post.updated}T00:00:00+05:30`) : published;
   const minutes = readMinutes(post);
   const related = relatedPosts(post, 6);
+  const hotels = hotelsForGuide(post.slug);
   const theme = CATEGORY_THEME[post.category];
   const target = post.packages ? await resolveTarget(post.destination) : null;
   const live = target && post.packages ? await packagesForGuide(target, post.packages) : null;
@@ -307,6 +309,14 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             </nav>
 
             {body}
+            {hotels.length > 0 && (
+              <Section title="Hotels in detail">
+                <ChipLinks links={hotels.map((h) => ({ label: h.short, href: hotelUrl(h.slug) }))} />
+                <Link href={HOTELS_PATH} className="mt-3 inline-block text-sm font-semibold text-brand hover:underline">
+                  Compare all Kashmir hotels →
+                </Link>
+              </Section>
+            )}
             {post.faqs.length > 0 && (
               <Section title={`${placeName} trip FAQs`}>
                 <Faqs faqs={post.faqs} />

@@ -11,6 +11,7 @@ import { readContent } from "@/lib/locations";
 import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
 import { pageDepthUpdated } from "@/data/page-depth";
 import { HUB_PATH, HUB_TOPICS, topicUrl } from "@/data/kashmir-faq";
+import { HOTELS, HOTELS_CHECKED, HOTELS_PATH, hotelUrl } from "@/data/kashmir-hotels";
 
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
 
@@ -95,6 +96,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           ...HUB_TOPICS.map((t) => ({ url: url(topicUrl(t.slug)), changeFrequency: "monthly" as const, priority: 0.5 })),
         ]
       : []),
+    { url: url(HOTELS_PATH), lastModified: HOTELS_CHECKED, changeFrequency: "monthly", priority: 0.7 },
+    ...HOTELS.map((h) => ({ url: url(hotelUrl(h.slug)), lastModified: HOTELS_CHECKED, changeFrequency: "monthly" as const, priority: 0.5 })),
     { url: url("/leads"), changeFrequency: "hourly", priority: 0.6 },
     { url: url("/agents"), changeFrequency: "daily", priority: 0.5 },
     { url: url("/agent/register"), changeFrequency: "monthly", priority: 0.5 },

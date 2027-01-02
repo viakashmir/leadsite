@@ -908,7 +908,7 @@ export const KASHMIR_DEPTH_DESTINATIONS: Record<string, Partial<GuideContent>> =
           "blocks": [
             {
               "heading": "What a luxury Kashmir package includes",
-              "body": "A luxury Kashmir package combines the valley's finest stays with private, unhurried travel: a palace or lake-view hotel in Srinagar such as The LaLiT Grand Palace or Taj Dal View, a Deluxe houseboat booked for your party, a resort near the Gulmarg Gondola such as Khyber Himalayan Resort and Spa, an upscale riverside hotel in Pahalgam such as Welcomhotel Pine N Peak, and transfers in an Innova Crysta or premium SUV with an experienced driver."
+              "body": "A luxury Kashmir package combines the valley's finest stays with private, unhurried travel: a palace or lake-view hotel in Srinagar such as The LaLiT Grand Palace or Taj Dal View, a Deluxe houseboat booked for your party, a resort near the Gulmarg Gondola such as Khyber Himalayan Resort and Spa, an upscale hotel in Pahalgam such as Welcomhotel Pine N Peak, and transfers in an Innova Crysta or premium SUV with an experienced driver."
             },
             {
               "heading": "Private experiences on a luxury trip",
@@ -2750,7 +2750,7 @@ export const KASHMIR_DEPTH_CITIES: Record<string, Partial<GuideContent>> = {
       },
       {
         "heading": "Where to stay in Pahalgam",
-        "body": "Riverside hotels on the Lidder are the classic choice, with river-view rooms and lawns. Hotels near the main market are convenient for restaurants and the union taxi stand. The Aru and Chandanwari roads have quieter hotels in pine forest. Options include JKTDC huts, mid-range hotels, upscale riverside properties such as Welcomhotel Pine N Peak, and homestays in villages down the valley. Book early for May, June and the yatra months."
+        "body": "Riverside hotels on the Lidder are the classic choice, with river-view rooms and lawns. Hotels near the main market are convenient for restaurants and the union taxi stand. The Aru and Chandanwari roads have quieter hotels in pine forest. Options include JKTDC huts, mid-range hotels, upscale hotels such as Welcomhotel Pine N Peak, and homestays in villages down the valley. Book early for May, June and the yatra months."
       },
       {
         "heading": "Food and shopping in Pahalgam",

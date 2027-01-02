@@ -100,7 +100,7 @@ const BASE_STAYS: BlogPost[] = [
       {
         h: "Well-known stays",
         p: [
-          "Welcomhotel Pine N Peak, run by ITC, is one of Pahalgam's best-known upscale hotels, on the riverside near the town. The Pahalgam Hotel is a long-established family-run hotel in the town. JKTDC runs huts and a tourist complex. Many mid-range hotels line the Lidder and the main road, and there are homestays and riverside camps in summer.",
+          "Welcomhotel Pine N Peak, run by ITC, is one of Pahalgam's best-known upscale hotels, on a pine plateau off Aru Road above the town. The Pahalgam Hotel is a long-established family-run hotel in the town. JKTDC runs huts and a tourist complex. Many mid-range hotels line the Lidder and the main road, and there are homestays and riverside camps in summer.",
         ],
       },
       {
@@ -422,7 +422,7 @@ const BASE_STAYS: BlogPost[] = [
       {
         h: "Pahalgam",
         list: [
-          "Welcomhotel Pine N Peak by ITC: an upscale riverside hotel near the town.",
+          "Welcomhotel Pine N Peak by ITC: an upscale hotel with cottages on a pine plateau above the town.",
           "Riverside upscale hotels along the Lidder, many with mountain-view rooms and good heating.",
         ],
       },
@@ -894,7 +894,7 @@ const MORE_2: Record<string, { sections?: BlogSection[]; faqs?: BlogPost["faqs"]
     sections: [{ h: "How to compare luxury quotes", p: ["Two luxury Kashmir quotes can look similar and be very different. Compare the exact hotel names and room categories in each town, whether rooms face the lake, meadow or river, the vehicle model for transfers, whether a private shikara and Gondola tickets are included, and the meal plan. A quote that says 'or similar' for hotels leaves room for a downgrade, so ask for named hotels with no substitution unless you agree in writing. Also check how winter heating and any festive gala dinner charges at Christmas and New Year are handled."] }],
     faqs: [
       { q: "Can a package include luxury hotels in Kashmir?", a: "Yes. A luxury package names the hotels in each town, private transfers and experiences like a private shikara. Check the hotel names in writing." },
-      { q: "Are there luxury stays near Pahalgam's river?", a: "Yes. Several upscale hotels sit on the Lidder near the town, including Welcomhotel Pine N Peak." },
+      { q: "Are there luxury stays near Pahalgam's river?", a: "Yes. Several upscale hotels sit on the Lidder near the town. Welcomhotel Pine N Peak is upscale too, but it is on a plateau above the river." },
       { q: "What is the best luxury stay for a winter Kashmir trip?", a: "A heated palace or lake-view hotel in Srinagar plus a Gulmarg resort near the Gondola, where you can ski or sledge and return to a warm room." },
     ],
   },

@@ -112,6 +112,7 @@ export const KASHMIR_GUIDES: DirectoryLink[] = [
   { label: "Best time to visit Kashmir", href: guideUrl("kashmir", "best-time-to-visit") },
   { label: "Places to visit in Kashmir", href: guideUrl("kashmir", "places-to-visit") },
   guide("Kashmir trip cost", "kashmir-trip-cost-guide"),
+  { label: "Kashmir hotels compared", href: "/kashmir-hotels" },
   guide("Kashmir distance chart", "kashmir-distance-chart"),
   guide("Kashmir taxi guide", "kashmir-taxi-guide"),
   guide("Which cab to book", "kashmir-cab-types-innova-crysta-ertiga-dzire"),
