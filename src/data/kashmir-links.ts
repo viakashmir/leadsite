@@ -3,13 +3,14 @@
 // reachable from all of them. Links whose page is not indexable are dropped at
 // render, so nothing here can point to a thin or missing page.
 import { ORIGIN_CITIES, THEMES } from "@/data/locations";
+import { fareFrom } from "@/data/kashmir-cab-fares";
 import { postUrl } from "@/lib/blog";
 import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 
 export type DirectoryLink = { label: string; href: string };
 export type DirectoryGroup = { title: string; links: DirectoryLink[] };
 /** One cab route: road distance and a realistic drive time, as in its guide. */
-export type CabRoute = { from: string; to: string; km: string; time: string; href: string };
+export type CabRoute = { from: string; to: string; km: string; time: string; href: string; fare: string | null };
 
 const REGIONS: { title: string; states: string[] }[] = [
   { title: "North India", states: ["Delhi", "Haryana", "Punjab", "Chandigarh", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Jammu and Kashmir"] },
@@ -61,6 +62,7 @@ const cab = (from: string, to: string, km: string, time: string, slug = `${from}
   km,
   time,
   href: postUrl(slug),
+  fare: fareFrom(slug),
 });
 
 export const KASHMIR_CABS: CabRoute[] = [

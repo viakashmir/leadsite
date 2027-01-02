@@ -11,6 +11,7 @@ import { UTTARAKHAND_DEEP, UTTARAKHAND_UPGRADES } from "./uttarakhand-deep";
 import { UTTARAKHAND_DEEP_2 } from "./uttarakhand-deep-2";
 import { YATRA_2027 } from "./yatra-2027";
 import { KASHMIR_CAB_ROUTES } from "./kashmir-cab-routes";
+import { withCabFares } from "@/data/kashmir-cab-fares";
 import { YATRA_QUESTIONS_1 } from "./yatra-questions-1";
 import { YATRA_QUESTIONS_2 } from "./yatra-questions-2";
 import { KASHMIR_GAPS_2027_1 } from "./kashmir-gaps-2027-1";
@@ -262,6 +263,6 @@ const withQuestions = (p: BlogPost): BlogPost =>
 
 export const BLOG_POSTS: BlogPost[] = ALL_POSTS.filter((p) => !(p.slug in SUPERSEDED_POSTS)).map((p) => {
   const u = UPGRADES[p.slug];
-  if (!u) return withQuestions(withAdditions(p));
-  return withQuestions(withAdditions({ ...p, ...u, updated: u.updated && u.updated > p.date ? u.updated : undefined }));
+  if (!u) return withQuestions(withCabFares(withAdditions(p)));
+  return withQuestions(withCabFares(withAdditions({ ...p, ...u, updated: u.updated && u.updated > p.date ? u.updated : undefined })));
 });

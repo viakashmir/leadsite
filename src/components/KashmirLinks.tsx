@@ -56,7 +56,7 @@ export default async function KashmirLinks({ path }: { path?: string }) {
           </div>
         </Part>
 
-        <Part title="Kashmir by cab: distance and drive time">
+        <Part title="Kashmir by cab: distance, drive time and fare">
           <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {cabs.map((c) => (
               <li key={c.href}>
@@ -66,6 +66,7 @@ export default async function KashmirLinks({ path }: { path?: string }) {
                   </span>
                   <span className="mt-0.5 block text-xs text-ink-soft">
                     {c.km} · {c.time}
+                    {c.fare && <span className="font-semibold text-brand"> · from {c.fare}</span>}
                   </span>
                 </a>
               </li>

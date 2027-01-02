@@ -1,3 +1,4 @@
+import { FARE_LINES } from "@/data/kashmir-cab-fares";
 import { prisma } from "@/lib/prisma";
 import { STATUS_CHECKED_LABEL } from "@/data/place-status";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -96,6 +97,9 @@ export async function GET() {
     "## Quick answers: visas for Indian passport holders",
     "Checked on 1 January 2027. Confirm on the official site before booking.",
     ...VISA_ANSWERS.map(([country, a, slug]) => `- ${country}: ${a} Source: ${u(guideUrl(slug))}`),
+    "",
+    "## Quick answers: Kashmir cab fares",
+    ...FARE_LINES.map((l) => `- ${l}. Source: ${u(postUrl("kashmir-taxi-guide"))}`),
     "",
     "## Yatra packages",
     ...YATRA_PACKAGES.map(([name, slug]) => `- [${name} packages](${u(tourPackagesUrl(slug))})`),
