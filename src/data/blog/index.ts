@@ -11,6 +11,8 @@ import { UTTARAKHAND_DEEP, UTTARAKHAND_UPGRADES } from "./uttarakhand-deep";
 import { UTTARAKHAND_DEEP_2 } from "./uttarakhand-deep-2";
 import { YATRA_2027 } from "./yatra-2027";
 import { KASHMIR_CAB_ROUTES } from "./kashmir-cab-routes";
+import { KASHMIR_SIGHTS_1 } from "./kashmir-sights-1";
+import { KASHMIR_RATE_ADDITIONS, KASHMIR_SIGHTS_2 } from "./kashmir-sights-2";
 import { withCabFares } from "@/data/kashmir-cab-fares";
 import { YATRA_QUESTIONS_1 } from "./yatra-questions-1";
 import { YATRA_QUESTIONS_2 } from "./yatra-questions-2";
@@ -131,6 +133,8 @@ const ALL_POSTS: BlogPost[] = [
   ...UTTARAKHAND_DEEP_2,
   ...YATRA_2027,
   ...KASHMIR_CAB_ROUTES,
+  ...KASHMIR_SIGHTS_1,
+  ...KASHMIR_SIGHTS_2,
   ...YATRA_QUESTIONS_1,
   ...YATRA_QUESTIONS_2,
   ...KASHMIR_GAPS_2027_1,
@@ -236,6 +240,7 @@ const ADDITION_BATCHES: [Record<string, Partial<Pick<BlogPost, "sections" | "faq
   [TDI_FAQ_TOPUPS, "2026-12-21"],
   [STAYPATTERN_ADDITIONS, "2026-12-23"],
   [STAYPATTERN_FAQ_TOPUPS, "2026-12-23"],
+  [KASHMIR_RATE_ADDITIONS, "2027-01-02"],
 ];
 
 function withAdditions(p: BlogPost): BlogPost {
