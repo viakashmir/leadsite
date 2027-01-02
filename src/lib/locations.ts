@@ -154,6 +154,24 @@ export async function getMorePackageLinks(t: Target, opts: { themeTag?: string; 
   return (await factsFor(t, opts.themeTag)).slice(opts.skip ?? 24).map(({ slug, title }) => ({ slug, title }));
 }
 
+// Live packages of a place for a guide: by theme tag and by words the title
+// must contain. Cheapest first; "price on request" listings are left out.
+export async function packagesForGuide(t: Target, f: { theme?: string; title?: string[] }, take = 6) {
+  const words = (f.title ?? []).map((w) => w.toLowerCase());
+  const rows = (await factsFor(t, f.theme))
+    .filter((r) => r.price > 0 && !tripPlan(r.slug) && words.every((w) => r.title.toLowerCase().includes(w)))
+    .sort((a, b) => a.price - b.price);
+  if (rows.length === 0) return null;
+  // Spread over the price range, so the cards are not all the cheapest stays.
+  const picked = rows.length <= take ? rows : Array.from({ length: take }, (_, i) => rows[Math.round((i * (rows.length - 1)) / (take - 1))]);
+  const packages = await prisma.package.findMany({
+    where: { slug: { in: picked.map((r) => r.slug) }, published: true },
+    include: { destination: { omit: { content: true } }, city: { omit: { content: true } } },
+    orderBy: { price: "asc" },
+  });
+  return { packages, ...stats(rows.map((r) => r.price)) };
+}
+
 // Live price guide for a packages page, from every published package in
 // scope (not just the cards shown). Prices are per person, as listed.
 export type PriceGuide = {

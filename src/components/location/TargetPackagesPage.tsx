@@ -35,6 +35,7 @@ import {
 import { QuoteTarget } from "@/components/QuoteButton";
 import TrustTicks from "@/components/TrustTicks";
 import { formatINR } from "@/lib/format";
+import { originTripFaqs, originTripPrices, TripPriceTable } from "@/components/location/TripPriceTable";
 import { CIRCUITS, GUIDE_SECTIONS, ORIGIN_CITIES, THEMES } from "@/data/locations";
 import {
   getMorePackageLinks,
@@ -204,8 +205,12 @@ export default async function TargetPackagesPage({
   const baseFaqs = copy?.faqs ?? (!v.theme && !v.origin ? content.faqs : undefined);
   // Live price answers first: the questions people (and AI assistants) ask most.
   const pagePath = packagesPagePath(t, v);
+  // One page per departure city answers honeymoon, family, couple and group
+  // prices, instead of a near-identical page for each.
+  const tripPrices = v.origin && t.type === "destination" && slug === "kashmir" ? await originTripPrices(t) : [];
   const faqs = withDepthFaqs(
     pagePath,
+    tripPrices.length > 0 && v.origin ? [...(baseFaqs ?? []), ...originTripFaqs(name, v.origin.name, tripPrices)] :
     priceGuide && !v.origin ? [...priceFaqs(v.theme ? `${name} ${v.theme.name}` : name, priceGuide), ...(baseFaqs ?? [])] : baseFaqs,
   );
   const isCircuit = t.type === "circuit";
@@ -423,6 +428,15 @@ export default async function TargetPackagesPage({
             {priceGuide && (
               <Section title={`${heading} price guide`} subtitle="Live starting prices per person from the packages listed here.">
                 <PriceGuideBlock name={v.theme ? `${name} ${v.theme.name}` : name} guide={priceGuide} />
+              </Section>
+            )}
+
+            {tripPrices.length > 0 && v.origin && (
+              <Section
+                title={`${name} honeymoon, family and friends packages from ${v.origin.name}`}
+                subtitle={`Live starting prices for the land trip. Your fare from ${v.origin.name} is separate.`}
+              >
+                <TripPriceTable name={name} slug={slug} rows={tripPrices} />
               </Section>
             )}
 

@@ -13,6 +13,7 @@ import { YATRA_2027 } from "./yatra-2027";
 import { KASHMIR_CAB_ROUTES } from "./kashmir-cab-routes";
 import { KASHMIR_SIGHTS_1 } from "./kashmir-sights-1";
 import { KASHMIR_RATE_ADDITIONS, KASHMIR_SIGHTS_2 } from "./kashmir-sights-2";
+import { KASHMIR_TRIP_TYPES } from "./kashmir-trip-types";
 import { withCabFares } from "@/data/kashmir-cab-fares";
 import { YATRA_QUESTIONS_1 } from "./yatra-questions-1";
 import { YATRA_QUESTIONS_2 } from "./yatra-questions-2";
@@ -134,6 +135,7 @@ const ALL_POSTS: BlogPost[] = [
   ...YATRA_2027,
   ...KASHMIR_CAB_ROUTES,
   ...KASHMIR_SIGHTS_1,
+  ...KASHMIR_TRIP_TYPES,
   ...KASHMIR_SIGHTS_2,
   ...YATRA_QUESTIONS_1,
   ...YATRA_QUESTIONS_2,

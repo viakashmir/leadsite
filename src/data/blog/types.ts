@@ -35,6 +35,8 @@ export type BlogPost = {
   keyFacts?: { label: string; value: string }[]; // short answers shown as a table right after the intro
   checked?: string; // YYYY-MM-DD the facts were last checked against the sources
   sources?: { label: string; url: string }[]; // official pages and news reports the facts come from
+  /** Live packages shown after the key facts: by theme tag, or by words the title must contain. `people` adds the total for a group. */
+  packages?: { theme?: string; title?: string[]; people?: number };
   sections: BlogSection[];
   faqs: { q: string; a: string }[];
 };

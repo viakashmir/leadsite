@@ -11,7 +11,9 @@ import { sharedQuery } from "@/lib/shared-cache";
 import JsonLd from "@/components/JsonLd";
 import QuoteButton, { QuoteTarget } from "@/components/QuoteButton";
 import TrustTicks from "@/components/TrustTicks";
-import { Breadcrumbs, Byline, ChipLinks, DayList, Faqs, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
+import { packagesForGuide, resolveTarget } from "@/lib/locations";
+import { formatINR } from "@/lib/format";
+import { Breadcrumbs, Byline, ChipLinks, DayList, Faqs, PackageGrid, QuoteBox, Section, TwoColumn } from "@/components/location/blocks";
 import { isPhoto } from "@/lib/media";
 import { absoluteUrl, PHOTO_QUALITY } from "@/lib/site";
 import { webPageSchema } from "@/lib/schema";
@@ -104,6 +106,9 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
   const minutes = readMinutes(post);
   const related = relatedPosts(post, 6);
   const theme = CATEGORY_THEME[post.category];
+  const target = post.packages ? await resolveTarget(post.destination) : null;
+  const live = target && post.packages ? await packagesForGuide(target, post.packages) : null;
+  const people = post.packages?.people;
 
   const moneyLinks = await onlyIndexable([
     ...(post.destination === "uttarakhand" ? yatraHubs(post.slug).map((h) => ({ label: `${h.name} packages`, href: tourPackagesUrl(h.slug) })) : []),
@@ -255,6 +260,17 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
                   </p>
                 )}
               </section>
+            )}
+
+            {live && destination && (
+              <Section title={people ? `Live ${destination.name} package prices for ${people} persons` : `Live ${destination.name} packages for this trip`}>
+                <p className="mb-4 leading-relaxed text-ink">
+                  {live.count} matching {live.count === 1 ? "package starts" : "packages start"} from {formatINR(live.from)} per person
+                  {people ? `, or ${formatINR(live.from * people)} for ${people} persons at the same rate` : ""}. The middle price is{" "}
+                  {formatINR(live.median)} per person. Prices cover the land part of the trip, with two people sharing a room.
+                </p>
+                <PackageGrid compact packages={live.packages} emptyText="" />
+              </Section>
             )}
 
             {/* Long guides have 30+ sections: show the first few and fold the
