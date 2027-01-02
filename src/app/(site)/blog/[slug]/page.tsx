@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
 import { publicDate } from "@/lib/format";
@@ -354,6 +355,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           />
         }
       />
+      {(post.destination === "kashmir" || post.slug === "srinagar-to-kargil-taxi") && <KashmirLinks path={postUrl(post.slug)} />}
     </article>
   );
 }

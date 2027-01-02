@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import { fitDescription } from "@/lib/search-copy";
 import { formatINR } from "@/lib/format";
 import type { Metadata } from "next";
@@ -241,6 +242,7 @@ export default async function DurationPage({ params }: PageProps<"/tour-packages
           />
         }
       />
+      {dest.slug === "kashmir" && <KashmirLinks path={`${tourPackagesUrl(slug)}/${d.slug}`} />}
     </article>
   );
 }

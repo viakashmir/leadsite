@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import { notFound } from "next/navigation";
@@ -104,6 +105,7 @@ export default async function HubTopicPage({ params }: PageProps<"/kashmir-faq/[
         }
         side={<QuoteBox destinationId={kashmirId} title="Get Kashmir quotes from up to 3 agents" />}
       />
+      <KashmirLinks />
     </article>
   );
 }

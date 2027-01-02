@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import { cache } from "react";
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
@@ -376,6 +377,7 @@ export default async function PackagePage({
           />
         </div>
       </div>
+      {pkg.destination.slug === "kashmir" && <KashmirLinks />}
     </article>
   );
 }

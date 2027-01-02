@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import PlaceNotice from "@/components/PlaceNotice";
 import { fitDescription, leadSentences, nameList, travelYear } from "@/lib/search-copy";
 import type { Metadata } from "next";
@@ -880,6 +881,7 @@ export default async function GuidePage({ route: r }: { route: GuideRoute }) {
           />
         }
       />
+      {d.slug === "kashmir" && <KashmirLinks path={pathOf(r)} />}
     </article>
   );
 }

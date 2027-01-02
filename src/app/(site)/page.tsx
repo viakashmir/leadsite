@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import { tripPlan } from "@/data/packages/trip-plans";
 import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
@@ -588,6 +589,7 @@ export default async function Home() {
           </div>
         </section>
       </div>
+      <KashmirLinks />
     </div>
   );
 }

@@ -107,3 +107,11 @@
     padding: 0 !important;
   }
 }
+
+/* Link directory (KashmirLinks): folded on phones, always open from 640px. */
+.link-group summary::-webkit-details-marker { display: none; }
+.link-group[open] .link-group-mark { rotate: 45deg; }
+@media (min-width: 640px) {
+  .link-group summary { pointer-events: none; }
+  .link-group::details-content { content-visibility: visible; display: block; }
+}

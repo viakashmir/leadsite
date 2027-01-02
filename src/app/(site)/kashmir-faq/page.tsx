@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import JsonLd from "@/components/JsonLd";
@@ -71,6 +72,7 @@ export default async function KashmirFaqHub() {
         }
         side={<QuoteBox destinationId={kashmirId} title="Get Kashmir quotes from up to 3 agents" />}
       />
+      <KashmirLinks />
     </article>
   );
 }

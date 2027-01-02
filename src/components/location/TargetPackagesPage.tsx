@@ -1,3 +1,4 @@
+import KashmirLinks from "@/components/KashmirLinks";
 import PageDepth from "@/components/location/PageDepth";
 import { fitTitle } from "@/lib/seo-title";
 import { withDepthFaqs } from "@/data/page-depth";
@@ -557,6 +558,7 @@ export default async function TargetPackagesPage({
           />
         }
       />
+      {dest.slug === "kashmir" && <KashmirLinks path={pagePath} />}
     </div>
   );
 }
