@@ -118,7 +118,7 @@ export default async function Footer() {
       <nav aria-label="Popular trips" className="border-t border-white/10">
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-8 px-4 py-8 text-sm lg:grid-cols-4">
           {POPULAR.map((g) => (
-            <div key={g.title}>
+            <div key={g.title} className="border-t-2 border-gold/50 pt-3">
               <div className="text-sm font-semibold text-gold-soft">{g.title}</div>
               <ul className="mt-2">
                 {g.links

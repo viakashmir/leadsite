@@ -8,114 +8,100 @@ import { fromToUrl, guideUrl, themeUrl, tourPackagesUrl } from "@/lib/urls";
 
 export type DirectoryLink = { label: string; href: string };
 export type DirectoryGroup = { title: string; links: DirectoryLink[] };
+/** One cab route: road distance and a realistic drive time, as in its guide. */
+export type CabRoute = { from: string; to: string; km: string; time: string; href: string };
 
 const REGIONS: { title: string; states: string[] }[] = [
-  { title: "Kashmir packages from North India", states: ["Delhi", "Haryana", "Punjab", "Chandigarh", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Jammu and Kashmir"] },
-  { title: "Kashmir packages from West and Central India", states: ["Maharashtra", "Gujarat", "Rajasthan", "Goa", "Madhya Pradesh", "Chhattisgarh"] },
-  { title: "Kashmir packages from South India", states: ["Karnataka", "Tamil Nadu", "Telangana", "Andhra Pradesh", "Kerala", "Puducherry"] },
-  { title: "Kashmir packages from East and North-East India", states: ["West Bengal", "Bihar", "Jharkhand", "Odisha", "Assam", "Meghalaya", "Sikkim", "Arunachal Pradesh", "Nagaland", "Manipur", "Mizoram", "Tripura"] },
+  { title: "North India", states: ["Delhi", "Haryana", "Punjab", "Chandigarh", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Jammu and Kashmir"] },
+  { title: "West and Central India", states: ["Maharashtra", "Gujarat", "Rajasthan", "Goa", "Madhya Pradesh", "Chhattisgarh"] },
+  { title: "South India", states: ["Karnataka", "Tamil Nadu", "Telangana", "Andhra Pradesh", "Kerala", "Puducherry"] },
+  { title: "East and North-East India", states: ["West Bengal", "Bihar", "Jharkhand", "Odisha", "Assam", "Meghalaya", "Sikkim", "Arunachal Pradesh", "Nagaland", "Manipur", "Mizoram", "Tripura"] },
 ];
 
-const cab = (label: string, slug: string) => ({ label, href: postUrl(slug) });
-
-const packageGroups: DirectoryGroup[] = [
+export const KASHMIR_TRIPS: DirectoryGroup[] = [
   {
-    title: "Kashmir packages by traveller",
+    title: "Who is travelling?",
     links: [
-      { label: "Kashmir Tour Packages", href: tourPackagesUrl("kashmir") },
-      ...THEMES.map((t) => ({ label: `Kashmir ${t.name} Packages`, href: themeUrl(t.prefix, "kashmir") })),
+      { label: "All Kashmir packages", href: tourPackagesUrl("kashmir") },
+      ...THEMES.map((t) => ({ label: `Kashmir ${t.name.toLowerCase()} packages`, href: themeUrl(t.prefix, "kashmir") })),
     ],
   },
   {
-    title: "Kashmir packages by days",
+    title: "How many days?",
     links: [2, 3, 4, 5, 6, 7, 8].map((n) => ({
-      label: `Kashmir ${n} Nights ${n + 1} Days`,
+      label: `${n + 1} days in Kashmir`,
       href: `${tourPackagesUrl("kashmir")}/${n}-nights-${n + 1}-days`,
     })),
   },
   {
-    title: "Kashmir packages by place",
+    title: "Which place?",
     links: [
       ...[["Srinagar", "srinagar"], ["Gulmarg", "gulmarg"], ["Pahalgam", "pahalgam"], ["Sonamarg", "sonamarg"], ["Gurez", "gurez"], ["Jammu", "jammu"], ["Katra", "katra"]].map(
-        ([name, slug]) => ({ label: `${name} Tour Packages`, href: tourPackagesUrl(slug) }),
+        ([name, slug]) => ({ label: `${name} packages`, href: tourPackagesUrl(slug) }),
       ),
       ...[["Srinagar", "srinagar"], ["Gulmarg", "gulmarg"], ["Pahalgam", "pahalgam"]].map(([name, slug]) => ({
-        label: `${name} Honeymoon Packages`,
+        label: `${name} honeymoon`,
         href: themeUrl("honeymoon-packages", slug),
       })),
     ],
   },
-  ...REGIONS.map((r) => ({
-    title: r.title,
-    links: ORIGIN_CITIES.filter((o) => r.states.includes(o.state)).map((o) => ({
-      label: `Kashmir Packages from ${o.name}`,
-      href: fromToUrl(o.slug, "kashmir"),
-    })),
+];
+
+export const KASHMIR_FROM_CITY: DirectoryGroup[] = REGIONS.map((r) => ({
+  title: r.title,
+  links: ORIGIN_CITIES.filter((o) => r.states.includes(o.state)).map((o) => ({
+    label: `${o.name} to Kashmir`,
+    href: fromToUrl(o.slug, "kashmir"),
   })),
+}));
+
+const cab = (from: string, to: string, km: string, time: string, slug = `${from}-to-${to}-taxi`.toLowerCase().replace(/ /g, "-")): CabRoute => ({
+  from,
+  to,
+  km,
+  time,
+  href: postUrl(slug),
+});
+
+export const KASHMIR_CABS: CabRoute[] = [
+  cab("Srinagar", "Gulmarg", "50 km", "1.5 to 2 hr"),
+  cab("Srinagar", "Pahalgam", "95 km", "2.5 to 3 hr"),
+  cab("Srinagar", "Sonamarg", "81 km", "2.5 to 3 hr"),
+  cab("Srinagar airport", "Dal Lake", "12 to 15 km", "30 to 45 min", "srinagar-airport-taxi"),
+  cab("Srinagar airport", "Gulmarg", "59 km", "1.5 to 2.5 hr"),
+  cab("Srinagar airport", "Pahalgam", "98 km", "2.5 to 3 hr"),
+  cab("Srinagar airport", "Sonamarg", "97 km", "3 to 3.5 hr"),
+  cab("Gulmarg", "Pahalgam", "148 km", "4 to 5 hr"),
+  cab("Gulmarg", "Sonamarg", "121 km", "3.5 to 4.5 hr"),
+  cab("Pahalgam", "Sonamarg", "173 km", "5 to 6 hr"),
+  cab("Jammu", "Srinagar", "235 km", "6 to 8 hr"),
+  cab("Jammu", "Pahalgam", "222 km", "6 to 8 hr"),
+  cab("Jammu", "Gulmarg", "286 km", "8 to 10 hr"),
+  cab("Jammu", "Katra", "41 to 50 km", "1 to 1.5 hr"),
+  cab("Jammu", "Patnitop", "100 to 110 km", "2.5 to 3 hr"),
+  cab("Katra", "Srinagar", "240 km", "6 to 8 hr", "katra-to-srinagar-taxi-or-train"),
+  cab("Katra", "Pahalgam", "200 km", "6 to 7 hr"),
+  cab("Srinagar", "Doodhpathri", "42 km", "1.5 to 2 hr"),
+  cab("Srinagar", "Yusmarg", "48 km", "1.5 to 2 hr"),
+  cab("Srinagar", "Gurez", "125 to 140 km", "5 to 6 hr"),
+  cab("Srinagar", "Verinag and Kokernag", "84 km", "2 to 2.5 hr", "srinagar-to-verinag-kokernag-achabal-taxi"),
+  cab("Srinagar", "Kargil", "201 km", "7 to 8 hr"),
+  cab("Srinagar", "Leh", "420 km", "2 days"),
+  cab("Srinagar", "City sights", "Half or full day", "4 to 9 hr", "srinagar-local-sightseeing-taxi"),
 ];
 
-const cabGroups: DirectoryGroup[] = [
-  {
-    title: "Cab routes from Srinagar",
-    links: [
-      cab("Srinagar to Gulmarg Cab", "srinagar-to-gulmarg-taxi"),
-      cab("Srinagar to Pahalgam Cab", "srinagar-to-pahalgam-taxi"),
-      cab("Srinagar to Sonamarg Cab", "srinagar-to-sonamarg-taxi"),
-      cab("Srinagar to Doodhpathri Cab", "srinagar-to-doodhpathri-taxi"),
-      cab("Srinagar to Yusmarg Cab", "srinagar-to-yusmarg-taxi"),
-      cab("Srinagar to Gurez Cab", "srinagar-to-gurez-taxi"),
-      cab("Srinagar to Verinag, Kokernag and Achabal Cab", "srinagar-to-verinag-kokernag-achabal-taxi"),
-      cab("Srinagar to Kargil Cab", "srinagar-to-kargil-taxi"),
-      cab("Srinagar to Leh Cab", "srinagar-to-leh-taxi"),
-      cab("Srinagar Local Sightseeing Cab", "srinagar-local-sightseeing-taxi"),
-    ],
-  },
-  {
-    title: "Cabs from Srinagar airport",
-    links: [
-      cab("Srinagar Airport Taxi", "srinagar-airport-taxi"),
-      cab("Srinagar Airport to Gulmarg Cab", "srinagar-airport-to-gulmarg-taxi"),
-      cab("Srinagar Airport to Pahalgam Cab", "srinagar-airport-to-pahalgam-taxi"),
-      cab("Srinagar Airport to Sonamarg Cab", "srinagar-airport-to-sonamarg-taxi"),
-    ],
-  },
-  {
-    title: "Cabs between Gulmarg, Pahalgam and Sonamarg",
-    links: [
-      cab("Gulmarg to Pahalgam Cab", "gulmarg-to-pahalgam-taxi"),
-      cab("Gulmarg to Sonamarg Cab", "gulmarg-to-sonamarg-taxi"),
-      cab("Pahalgam to Sonamarg Cab", "pahalgam-to-sonamarg-taxi"),
-    ],
-  },
-  {
-    title: "Cab routes from Jammu and Katra",
-    links: [
-      cab("Jammu to Srinagar Cab", "jammu-to-srinagar-taxi"),
-      cab("Jammu to Pahalgam Cab", "jammu-to-pahalgam-taxi"),
-      cab("Jammu to Gulmarg Cab", "jammu-to-gulmarg-taxi"),
-      cab("Jammu to Katra Cab", "jammu-to-katra-taxi"),
-      cab("Jammu to Patnitop Cab", "jammu-to-patnitop-taxi"),
-      cab("Katra to Pahalgam Cab", "katra-to-pahalgam-taxi"),
-      cab("Katra to Srinagar Cab or Train", "katra-to-srinagar-taxi-or-train"),
-    ],
-  },
+const guide = (label: string, slug: string) => ({ label, href: postUrl(slug) });
+
+export const KASHMIR_GUIDES: DirectoryLink[] = [
+  guide("What is open in Kashmir now", "kashmir-travel-updates"),
+  { label: "Best time to visit Kashmir", href: guideUrl("kashmir", "best-time-to-visit") },
+  { label: "Places to visit in Kashmir", href: guideUrl("kashmir", "places-to-visit") },
+  guide("Kashmir trip cost", "kashmir-trip-cost-guide"),
+  guide("Kashmir distance chart", "kashmir-distance-chart"),
+  guide("Kashmir taxi guide", "kashmir-taxi-guide"),
+  guide("Which cab to book", "kashmir-cab-types-innova-crysta-ertiga-dzire"),
+  guide("Jammu Srinagar highway", "jammu-srinagar-highway-guide"),
+  guide("Gulmarg Gondola", "gulmarg-gondola-guide"),
+  { label: "Kashmir travel FAQs", href: "/kashmir-faq" },
+  { label: "Kashmir travel guide", href: guideUrl("kashmir") },
 ];
-
-const guideGroup: DirectoryGroup = {
-  title: "Plan your Kashmir trip",
-  links: [
-    { label: "Kashmir Travel Guide", href: guideUrl("kashmir") },
-    { label: "Places to Visit in Kashmir", href: guideUrl("kashmir", "places-to-visit") },
-    { label: "Best Time to Visit Kashmir", href: guideUrl("kashmir", "best-time-to-visit") },
-    cab("What Is Open in Kashmir Now", "kashmir-travel-updates"),
-    cab("Kashmir Trip Cost", "kashmir-trip-cost-guide"),
-    cab("Kashmir Distance Chart", "kashmir-distance-chart"),
-    cab("Kashmir Taxi Guide", "kashmir-taxi-guide"),
-    cab("Which Cab to Book in Kashmir", "kashmir-cab-types-innova-crysta-ertiga-dzire"),
-    cab("Jammu Srinagar Highway Guide", "jammu-srinagar-highway-guide"),
-    cab("Gulmarg Gondola Guide", "gulmarg-gondola-guide"),
-    { label: "Kashmir Travel FAQs", href: "/kashmir-faq" },
-  ],
-};
-
-export const KASHMIR_DIRECTORY: DirectoryGroup[] = [...packageGroups, ...cabGroups, guideGroup];
