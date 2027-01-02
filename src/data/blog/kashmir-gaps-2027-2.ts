@@ -247,7 +247,7 @@ export const KASHMIR_GAPS_2027_2: BlogPost[] = [
       { label: "Ask for", value: "A bill that says hand-spun, hand-woven and 100% pashmina" },
     ],
     sources: [
-      { label: "Pashmina testing rises as GI demand grows, 29 October 2026 (Greater Kashmir)", url: "https://www.greaterkashmir.com/business/kashmir-pashmina-testing-rises-sharply-as-gi-certification-demand-grows-12762741" },
+      { label: "Pashmina testing rises as GI demand grows, 29 October (Greater Kashmir)", url: "https://www.greaterkashmir.com/business/kashmir-pashmina-testing-rises-sharply-as-gi-certification-demand-grows-12762741" },
       { label: "GI QR code system for crafts (Kashmir Life)", url: "https://kashmirlife.net/kashmir-handicrafts-department-launches-gi-qr-code-system-for-traditional-crafts-448715/" },
     ],
     sections: [
@@ -257,7 +257,7 @@ export const KASHMIR_GAPS_2027_2: BlogPost[] = [
       ] },
       { h: "How does the GI label work?", p: [
         "Kashmir Pashmina has Geographical Indication protection, so the name belongs to shawls made in Kashmir by a set method. A registered maker sends the finished piece to the testing centre in Srinagar. Experts check the fibre under a microscope and confirm that it was spun and woven by hand. Only then is a label fixed to the shawl.",
-        "Scan the QR code with your phone. It should open a page with details of that piece, such as the weaver and weight. Compare them with what is in your hands. If the code will not scan, type in the number printed on the label. Demand is growing: the centre did 22,351 tests in the year to March 2026 and expected about 42,000 in the next.",
+        "Scan the QR code with your phone. It should open a page with details of that piece, such as the weaver and weight. Compare them with what is in your hands. If the code will not scan, type in the number printed on the label. Demand is growing: the centre did 22,351 tests in its last full financial year and expects about 42,000 in the current one.",
       ] },
       { h: "Which home tests can you trust?", list: [
         "Scan the GI label: the best test for a visitor.",
@@ -460,7 +460,7 @@ export const KASHMIR_GAPS_2027_2: BlogPost[] = [
     date: DATE,
     checked: DATE,
     intro:
-      "Heli-skiing in Gulmarg flies expert skiers to untouched slopes beyond the Gondola, mostly in February and March. It is only for people who can ski steep, deep, ungroomed snow with confidence. It ran again in February 2025, but flights depend each winter on permission, snow and weather, and we found no official confirmation for the 2026-27 season as of 2 January 2027. An avalanche alert was in force that day.",
+      "Heli-skiing in Gulmarg flies expert skiers to untouched slopes beyond the Gondola, mostly in February and March. It is only for people who can ski steep, deep, ungroomed snow with confidence. It ran again in February 2025, but flights depend each winter on permission, snow and weather, and we found no official confirmation for this winter as of 2 January 2027. An avalanche alert was in force that day.",
     keyFacts: [
       { label: "Status this winter", value: "No official confirmation found on 2 January 2027" },
       { label: "Usual weeks", value: "Early February to mid-March" },

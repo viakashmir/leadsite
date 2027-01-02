@@ -1595,7 +1595,7 @@ export const KASHMIR_DEPTH_ADDITIONS: Record<string, Addition> = {
       { q: "What is Verinag known for?", a: "Its Mughal-era spring pool built by Jahangir, traditionally regarded as the source of the Jhelum." },
       { q: "How far is Gurez from Srinagar?", a: "About 120 to 130 km over Razdan Pass, usually closed from December to April." },
       { q: "What is Lolab valley known for?", a: "Orchards, rice fields, forests and the Kalaroos caves in Kupwara district." },
-      { q: "Are Doodhpathri and Yusmarg open in winter?", a: "Not at present. Both have been shut to tourists since 4 September 2026. When they reopen, winter visits depend on snow clearance." },
+      { q: "Are Doodhpathri and Yusmarg open in winter?", a: "Not at present. Both have been shut to tourists since 4 September. When they reopen, winter visits depend on snow clearance." },
       { q: "Which offbeat place is closest to Srinagar?", a: "Doodhpathri, about 42 km away, followed by Yusmarg at about 47 km." },
       { q: "Is Daksum good for a night stay?", a: "Yes, it has a few simple hotels and huts in a quiet pine forest by the Bringi river." },
     ],
@@ -1919,7 +1919,7 @@ export const KASHMIR_DEPTH_ADDITIONS: Record<string, Addition> = {
       { h: "Doodhpathri taxi with Yusmarg", p: ["Doodhpathri and Yusmarg lie on different roads from Srinagar, so most visitors see them on separate days. If you want both in one day, start very early and accept limited time at each. A full-day taxi from Srinagar can cover both with an experienced driver."] },
     ],
     faqs: [
-      { q: "Is Doodhpathri open in winter?", a: "Not at present. It has been shut to tourists since 4 September 2026. When it reopens, cars may need chains after snowfall." },
+      { q: "Is Doodhpathri open in winter?", a: "Not at present. It has been shut to tourists since 4 September. When it reopens, cars may need chains after snowfall." },
       { q: "Can I visit Doodhpathri and Yusmarg in one taxi day?", a: "Not now, as both are shut to tourists. Once they reopen it is possible with a very early start." },
       { q: "How long is the drive to Doodhpathri?", a: "About 1.5 to 2 hours from Srinagar." },
     ],
@@ -2174,7 +2174,7 @@ export const KASHMIR_DEPTH_ADDITIONS: Record<string, Addition> = {
       { h: "Yusmarg for families", p: ["Families enjoy Yusmarg's open meadow, which is safe for children to run around, the short pony ride to Nilnag lake and picnics by the Doodh Ganga. Carry warm layers, snacks and water, since facilities are limited, and keep children away from the fast-flowing river."] },
     ],
     faqs: [
-      { q: "What is Tosa Maidan?", a: "A vast meadow beyond Yusmarg, once an army firing range. It is on the official closed list dated 7 July 2026." },
+      { q: "What is Tosa Maidan?", a: "A vast meadow beyond Yusmarg, once an army firing range. It is on the official closed list dated 7 July last year." },
       { q: "Is there a river near Yusmarg?", a: "Yes, the Doodh Ganga, a short walk from the meadow." },
       { q: "Are there hotels in Yusmarg?", a: "A few J&K Tourism huts and simple hotels; most visitors come on a day trip." },
       { q: "How long is the drive from Srinagar to Yusmarg?", a: "About 1.5 to 2 hours for 47 km via Budgam and Charar-e-Sharif." },

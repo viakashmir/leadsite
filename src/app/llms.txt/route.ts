@@ -8,16 +8,16 @@ import { BLOG_PATH, allPosts, postUrl } from "@/lib/blog";
 import { HUB_PATH, HUB_TOPICS, faqCount, topicUrl } from "@/data/kashmir-faq";
 
 const QUICK_ANSWERS: [string, string, string][] = [
-  ["Is Kashmir open for tourists?", "Yes, but heavy snow has brought curbs. On 31 December 2026 police barred tourists from Sonamarg until further notice, Gurez is out of bounds, and the Gulmarg Gondola was shut on 1 January 2027 over avalanche risk. Flights and the Jammu to Srinagar highway run with limits. Check before you travel.", "kashmir-travel-updates"],
-  ["Which places in Kashmir are closed?", "Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top and Tosamaidan are on the official list dated 7 July 2026. That order ran to 31 December 2026, and no renewal or reopening notice had been found by 1 January 2027. Doodhpathri and Yusmarg have been shut since 4 September 2026.", "kashmir-travel-updates"],
+  ["Is Kashmir open for tourists?", "Yes, but heavy snow has brought curbs. On 31 December police barred tourists from Sonamarg until further notice, Gurez is out of bounds, and the Gulmarg Gondola was shut on 1 January 2027 over avalanche risk. Flights and the Jammu to Srinagar highway run with limits. Check before you travel.", "kashmir-travel-updates"],
+  ["Which places in Kashmir are closed?", "Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top and Tosamaidan are on the official list dated 7 July last year. That order ran to 31 December, and no renewal or reopening notice had been found by 1 January 2027. Doodhpathri and Yusmarg have been shut since 4 September.", "kashmir-travel-updates"],
   ["What is the emergency number in Kashmir?", "112. The Tourist Police in Srinagar is on 0194-2477224 and the national tourist helpline is 1363.", "emergency-numbers-kashmir-tourists"],
   ["Is alcohol allowed in Kashmir?", "Yes. It is legal but sold only in licensed shops and some hotel bars. One person may hold up to 12 bottles of 750 ml of spirits.", "alcohol-in-kashmir-rules"],
-  ["How long are power cuts in Srinagar in winter?", "About half an hour to 3 hours a day under the October 2026 plan. Some rural areas face 6 to 8 hours.", "power-cuts-and-heating-in-kashmir"],
+  ["How long are power cuts in Srinagar in winter?", "About half an hour to 3 hours a day under the October plan. Some rural areas face 6 to 8 hours.", "power-cuts-and-heating-in-kashmir"],
   ["Can unmarried couples stay together in Kashmir?", "Yes. No law prevents it. Both need original photo ID, and some small properties have their own rules.", "unmarried-couples-in-kashmir"],
   ["When is Ramadan 2027 in Kashmir?", "About 9 February to 9 March 2027, subject to the moon. Hotels and main sights stay open.", "kashmir-during-ramadan"],
   ["When is trout season in Kashmir?", "April to September, with a one-day online permit, six fish a day and artificial fly only.", "trout-fishing-in-kashmir"],
-  ["Is there a direct train from Delhi to Srinagar?", "No, as of December 2026. Change at Jammu Tawi or Katra, where three Vande Bharat pairs run to Srinagar.", "kashmir-by-train-from-delhi"],
-  ["How common are tourist scams in Kashmir?", "J&K tourism enforcement received 241 complaints from 1 January to 1 October 2026, against about 15.6 lakh visitors.", "kashmir-tourist-scams"],
+  ["Is there a direct train from Delhi to Srinagar?", "No, as of December. Change at Jammu Tawi or Katra, where three Vande Bharat pairs run to Srinagar.", "kashmir-by-train-from-delhi"],
+  ["How common are tourist scams in Kashmir?", "J&K tourism enforcement received 241 complaints from 1 January to 1 October, against about 15.6 lakh visitors.", "kashmir-tourist-scams"],
 ];
 
 // llms.txt (llmstxt.org): a plain-markdown map of the site for AI assistants.
@@ -25,9 +25,9 @@ const QUICK_ANSWERS: [string, string, string][] = [
 export const revalidate = 86400; // daily: each rebuild is a billed ISR write
 
 const VISA_ANSWERS = [
-  ["Malaysia", "Visa required from 1 January 2027, as visa-free entry ended on 31 December 2026. The free MDAC arrival card is also needed.", "malaysia"],
+  ["Malaysia", "Visa required from 1 January 2027, as visa-free entry ended on 31 December. The free MDAC arrival card is also needed.", "malaysia"],
   ["Vietnam", "E-visa before travel, valid up to 90 days, single or multiple entry.", "vietnam"],
-  ["Sri Lanka", "ETA before travel. The 30-day tourist ETA has been free for Indians since 25 May 2026.", "sri-lanka"],
+  ["Sri Lanka", "ETA before travel. The 30-day tourist ETA has been free for Indians since 25 May last year.", "sri-lanka"],
   ["Azerbaijan", "E-visa before travel, single entry, stay of up to 30 days.", "azerbaijan"],
   ["Cambodia", "30-day tourist e-visa or visa on arrival, plus the free e-Arrival Card for air passengers.", "cambodia"],
 ] as const;

@@ -598,7 +598,7 @@ export const KASHMIR_PLACES_1: Record<string, Partial<GuideContent>> = {
       },
       {
         heading: "When does the Tulip Garden open each year?",
-        body: "The opening date depends on the weather that spring, so it moves by a week or two from year to year. In recent seasons the garden has opened between mid and late March: on 26 March in 2025 and on 16 March in 2026. It usually stays open until about the third week of April, when the last late-flowering varieties fade. The Floriculture Department and J&K Tourism announce the date a few days in advance, so if your trip depends on the tulips, follow their announcements and keep your dates flexible by a few days.",
+        body: "The opening date depends on the weather that spring, so it moves by a week or two from year to year. In recent seasons the garden has opened between mid and late March: on 26 March in 2025 and on 16 March last year. It usually stays open until about the third week of April, when the last late-flowering varieties fade. The Floriculture Department and J&K Tourism announce the date a few days in advance, so if your trip depends on the tulips, follow their announcements and keep your dates flexible by a few days.",
       },
       {
         heading: "When is the best time to see the tulips?",

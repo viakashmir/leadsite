@@ -34,7 +34,7 @@ export const STAYPATTERN_FAQ_TOPUPS: Record<string, Partial<Pick<BlogPost, "sect
   },
   "sinthan-top-travel-guide": {
     faqs: [
-      { q: "Is Sinthan Top open in December?", a: "No in most years. Movement on the Kishtwar to Anantnag road over Sinthan was suspended by order from 4 December 2026. It usually reopens in spring after snow clearance." },
+      { q: "Is Sinthan Top open in December?", a: "No in most years. Movement on the Kishtwar to Anantnag road over Sinthan was suspended by order from 4 December. It usually reopens in spring after snow clearance." },
       { q: "Can I reach Sinthan Top in a hatchback?", a: "In dry summer weather many do. After rain or late snow take a vehicle with more clearance and good tyres." },
       { q: "Is there fuel or food at Sinthan Top?", a: "No fuel and very little food. Fill the tank in Anantnag or Kokernag and carry water and snacks." },
       { q: "Can I go from Srinagar to Kishtwar over Sinthan Top?", a: "Yes when the pass is open, usually from about May to November. Check the traffic police plan, as it changes with the weather." },

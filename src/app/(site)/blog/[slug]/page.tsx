@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { fitTitle } from "@/lib/seo-title";
-import { formatDate } from "@/lib/format";
+import { publicDate } from "@/lib/format";
 import PlaceNotice from "@/components/PlaceNotice";
 import Link from "@/components/SiteLink";
 import Image from "next/image";
@@ -250,7 +250,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
                 </table>
                 {post.checked && (
                   <p className="border-t border-zinc-200 px-4 py-2 text-xs text-ink-soft">
-                    Facts last checked on <time dateTime={post.checked}>{formatDate(post.checked)}</time>
+                    Facts last checked on <time dateTime={post.checked}>{publicDate(post.checked)}</time>
                   </p>
                 )}
               </section>

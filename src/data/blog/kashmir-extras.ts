@@ -220,7 +220,7 @@ export const KASHMIR_EXTRAS: Record<string, Extra> = {
         list: [
           "Myth: tourists are targeted everywhere. Fact: attacks on tourists have been rare. The 2025 Baisaran attack was a shocking exception, and the main circuit has run with heavy security since.",
           "Myth: you cannot move around because of curfews. Fact: occasional local shutdowns happen, but tourists usually continue sightseeing, and agents reroute plans when needed.",
-          "Myth: everything is closed. Fact: most destinations have reopened in phases since 2025. Only some sites, including Baisaran, were still closed in late 2026.",
+          "Myth: everything is closed. Fact: most destinations have reopened in phases since 2025. Only some sites, including Baisaran, were still closed late last year.",
           "Myth: Kashmir is unsafe for women. Fact: many women travel comfortably in Kashmir. Normal precautions and modest dress are enough for most.",
           "Myth: phones do not work. Fact: postpaid SIMs work; prepaid SIMs from outside J&K generally do not, so buy a local one if needed.",
         ],
@@ -232,7 +232,7 @@ export const KASHMIR_EXTRAS: Record<string, Extra> = {
           "Gulmarg: one of the most protected tourist areas. Risks are cold, altitude and icy roads.",
           "Sonamarg: popular day trip with a visible security presence. Risks are weather and road closures in winter.",
           "Pahalgam: town, Betaab and Aru are open with heavy security. Baisaran is closed. Stay on the routes open to visitors.",
-          "Doodhpathri and Yusmarg: shut to tourists since 4 September 2026. Wait for a published reopening order.",
+          "Doodhpathri and Yusmarg: shut to tourists since 4 September. Wait for a published reopening order.",
           "Gurez and border areas: permits needed. Go only with an operator who arranges permits and knows the area.",
         ],
       },

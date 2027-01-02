@@ -29,7 +29,7 @@ export const LAYER_3: Record<string, PageDepthEntry> = {
       {
         h: "Places near Doodhpathri",
         list: [
-          "Tosamaidan: a high meadow in Budgam district, once an army firing range. It is on the official closed list dated 7 July 2026.",
+          "Tosamaidan: a high meadow in Budgam district, once an army firing range. It is on the official closed list dated 7 July last year.",
           "Yusmarg: about 47 km from Srinagar, a pine-ringed meadow with a walk to Nilnag Lake.",
           "Charar-e-Sharief: the shrine of Sheikh Noor-ud-din Noorani, Kashmir's patron saint, on the Yusmarg road.",
           "Budgam town: on the way, with orchards and paddy fields on either side of the road.",

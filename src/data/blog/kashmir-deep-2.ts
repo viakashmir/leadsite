@@ -210,7 +210,7 @@ export const KASHMIR_UPGRADES_2: Record<string, Pick<BlogPost, "intro" | "sectio
       {
         h: "When does the tulip garden open?",
         p: [
-          "The garden opens in mid to late March (16 March in 2026, 26 March in 2025) and stays open for about three to four weeks, while the tulips bloom. Peak bloom typically falls in the first two weeks of April, though a cold or warm spring can move it by a week or more. Plan your Srinagar days around early April for the best chance, and check the announced dates before booking.",
+          "The garden opens in mid to late March (16 March last year, 26 March in 2025) and stays open for about three to four weeks, while the tulips bloom. Peak bloom typically falls in the first two weeks of April, though a cold or warm spring can move it by a week or more. Plan your Srinagar days around early April for the best chance, and check the announced dates before booking.",
         ],
       },
       {
@@ -386,7 +386,7 @@ export const KASHMIR_UPGRADES_2: Record<string, Pick<BlogPost, "intro" | "sectio
       { q: "Can I see the Chenab Bridge from the train?", a: "Yes. The Katra to Srinagar train crosses the bridge high above the Chenab gorge. Daytime trains give the best views, and the crossing takes only a few minutes." },
       { q: "Which station is best for Pahalgam?", a: "Anantnag, which is closer to Pahalgam than Srinagar. Arrange a cab from the station for the drive up the Lidder valley." },
       { q: "Do trains to Srinagar run in winter?", a: "Yes, they are planned to run through the year and offer an alternative to the highway, but services can be adjusted in severe weather. Check the running status on the day." },
-      { q: "Is there a direct train from Delhi to Srinagar?", a: "No, as of December 2026. Take a train from Delhi to Jammu Tawi or Katra, then one of the three Vande Bharat trains that run from Jammu Tawi through Katra to Srinagar. Check IRCTC for current services." },
+      { q: "Is there a direct train from Delhi to Srinagar?", a: "No, as of December. Take a train from Delhi to Jammu Tawi or Katra, then one of the three Vande Bharat trains that run from Jammu Tawi through Katra to Srinagar. Check IRCTC for current services." },
       { q: "How long is the Katra to Srinagar train journey?", a: "About three hours on the Vande Bharat, through tunnels and across the Chenab Bridge." },
       { q: "Is the train better than flying to Kashmir?", a: "Flying is faster. The train is more scenic, avoids the highway, and suits travellers combining Kashmir with Vaishno Devi." },
       { q: "Where is the Chenab Bridge?", a: "On the Katra to Srinagar line in the Reasi district, crossing the Chenab river gorge. It is the world's highest railway arch bridge." },

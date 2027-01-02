@@ -1,5 +1,5 @@
 import Link from "@/components/SiteLink";
-import { formatDate } from "@/lib/format";
+import { publicDate } from "@/lib/format";
 import { properCase, sentenceCase } from "@/lib/text";
 import { buyersLeft, SoldOutBadge } from "@/components/LeadContact";
 
@@ -70,12 +70,12 @@ export default function LeadCard({ lead }: { lead: LeadCardData }) {
           {booked && (
             <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-[11px] font-medium text-zinc-500">Booked</span>
           )}
-          <span className="text-[11px] text-ink-soft">{formatDate(lead.createdAt)}</span>
+          <span className="text-[11px] text-ink-soft">{publicDate(lead.createdAt)}</span>
         </div>
       </div>
 
       <div className="mt-2 flex flex-wrap gap-1.5">
-        <Chip icon="calendar">{lead.travelDate ? formatDate(lead.travelDate) : "Flexible Dates"}</Chip>
+        <Chip icon="calendar">{lead.travelDate ? publicDate(lead.travelDate) : "Flexible Dates"}</Chip>
         {lead.durationDays ? <Chip icon="clock">{plural(lead.durationDays, "Day", "Days")}</Chip> : null}
         <Chip icon="users">{travellers}</Chip>
         {lead.budgetBand && <Chip icon="wallet">{lead.budgetBand}</Chip>}
@@ -186,12 +186,12 @@ export function LeadCardShell({
           {lead.status === "BOOKED" && (
             <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-[11px] font-medium text-zinc-500">Booked</span>
           )}
-          <span className="text-[11px] text-ink-soft">{formatDate(lead.createdAt)}</span>
+          <span className="text-[11px] text-ink-soft">{publicDate(lead.createdAt)}</span>
         </div>
       </div>
 
       <div className="mt-2 flex flex-wrap gap-1.5">
-        <Chip icon="calendar">{lead.travelDate ? formatDate(lead.travelDate) : "Flexible Dates"}</Chip>
+        <Chip icon="calendar">{lead.travelDate ? publicDate(lead.travelDate) : "Flexible Dates"}</Chip>
         {lead.durationDays ? <Chip icon="clock">{plural(lead.durationDays, "Day", "Days")}</Chip> : null}
         <Chip icon="users">{travellers}</Chip>
         {lead.budgetBand && <Chip icon="wallet">{lead.budgetBand}</Chip>}

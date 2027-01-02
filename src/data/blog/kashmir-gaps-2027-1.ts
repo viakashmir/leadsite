@@ -7,7 +7,7 @@ import type { BlogPost } from "./types";
 // em dashes, no other travel company's name.
 
 const DATE = "2027-01-02";
-const NARANAG_OPEN = { label: "Naranag reopened, 20 June 2026 (PTI, Kashmir Observer)", url: "https://kashmirobserver.net/2026/06/20/naranag-tourist-spot-in-ganderbal-reopened-after-14-months/" };
+const NARANAG_OPEN = { label: "Naranag reopened, 20 June last year (PTI, Kashmir Observer)", url: "https://kashmirobserver.net/2026/06/20/naranag-tourist-spot-in-ganderbal-reopened-after-14-months/" };
 const LAKES_SHUT = { label: "Call to reopen the Great Lakes routes (Kashmir Life)", url: "https://kashmirlife.net/reopen-great-lakes-routes-trekking-community-raises-livelihood-concerns-438790/" };
 
 export const KASHMIR_GAPS_2027_1: BlogPost[] = [
@@ -20,10 +20,10 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
     date: DATE,
     checked: DATE,
     intro:
-      "Naranag is a village about 50 km from Srinagar in Ganderbal district, known for a group of ruined stone temples to Lord Shiva from around the 8th century. It reopened to visitors on 20 June 2026 after almost 14 months of closure. Go for half a day between April and October: the ruins, the spring and the pine forest need about two hours, and the drive takes around two hours each way.",
+      "Naranag is a village about 50 km from Srinagar in Ganderbal district, known for a group of ruined stone temples to Lord Shiva from around the 8th century. It reopened to visitors on 20 June last year after almost 14 months of closure. Go for half a day between April and October: the ruins, the spring and the pine forest need about two hours, and the drive takes around two hours each way.",
     keyFacts: [
       { label: "Distance from Srinagar", value: "About 50 km, around 2 hours by Ganderbal, Kangan and Wangath" },
-      { label: "Status", value: "Reopened on 20 June 2026. Snow can block the road from December to March" },
+      { label: "Status", value: "Reopened on 20 June last year. Snow can block the road from December to March" },
       { label: "Time needed", value: "2 hours at the site, half a day with the drive" },
       { label: "Best months", value: "April to October" },
       { label: "Height", value: "About 2,100 m" },
@@ -53,7 +53,7 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
         "December to March: snow. The road can close without notice, so skip it unless a local driver confirms it is clear.",
       ] },
       { h: "Can you trek from Naranag to Gangbal now?", p: [
-        "Do not assume so. The temple site is open, but the high trek is a separate matter. Reports from 2026 disagree: one said the Gangbal route was ordered open at the end of August, while later reports said permission was still being refused and the Great Lakes area remained restricted. We found no clear public order as of 2 January 2027.",
+        "Do not assume so. The temple site is open, but the high trek is a separate matter. Reports from last year disagree: one said the Gangbal route was ordered open at the end of August, while later reports said permission was still being refused and the Great Lakes area remained restricted. We found no clear public order as of 2 January 2027.",
         "Ask the Deputy Commissioner's office in Ganderbal, or the police post on the way, and get the answer in writing before you pay an operator. Our Gangbal Lake guide explains the route for when it opens.",
       ] },
       { h: "A one-day Naranag plan from Srinagar", days: [
@@ -76,7 +76,7 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
       ] },
     ],
     faqs: [
-      { q: "Is Naranag open for tourists in 2027?", a: "The temple site reopened on 20 June 2026 and we found no later closure as of 2 January 2027. Snow can block the road in winter, so check with your driver on the day." },
+      { q: "Is Naranag open for tourists in 2027?", a: "The temple site reopened on 20 June last year and we found no later closure as of 2 January 2027. Snow can block the road in winter, so check with your driver on the day." },
       { q: "How old are the Naranag temples?", a: "Most historians date the main shrines to around the 8th century, with later repairs under other kings." },
       { q: "Is there an entry fee at Naranag?", a: "Visitors have not normally been charged for the ruins. Carry some cash in case a parking or village fee is collected." },
       { q: "Can we stay overnight at Naranag?", a: "There are a few basic guest houses and homestays in season. Most people stay in Srinagar or Sonamarg and visit by day." },
@@ -93,7 +93,7 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
     date: DATE,
     checked: DATE,
     intro:
-      "Gangbal is an alpine lake at about 3,570 m below Mount Harmukh, reached by a steep two to three-day trek from Naranag. Before anything else, check permission: most high treks in Kashmir were shut after April 2025, reports on Gangbal in 2026 disagree, and we found no clear public order reopening it as of 2 January 2027. In a normal year the season is July to September.",
+      "Gangbal is an alpine lake at about 3,570 m below Mount Harmukh, reached by a steep two to three-day trek from Naranag. Before anything else, check permission: most high treks in Kashmir were shut after April 2025, reports on Gangbal last year disagree, and we found no clear public order reopening it as of 2 January 2027. In a normal year the season is July to September.",
     keyFacts: [
       { label: "Permission", value: "Not confirmed on 2 January 2027. Ask the Ganderbal administration first" },
       { label: "Start and finish", value: "Naranag, about 50 km from Srinagar" },
@@ -105,7 +105,7 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
     sources: [NARANAG_OPEN, LAKES_SHUT],
     sections: [
       { h: "Is the Gangbal Lake trek open?", p: [
-        "Treat it as not confirmed. After the attack at Baisaran in April 2025, dozens of tourist sites and nearly all high routes in Kashmir were closed for a security review. Naranag village reopened in June 2026. For the lake itself, one newspaper reported an order at the end of August 2026, while other reports in the following weeks described permission being refused and the Great Lakes area still restricted.",
+        "Treat it as not confirmed. After the attack at Baisaran in April 2025, dozens of tourist sites and nearly all high routes in Kashmir were closed for a security review. Naranag village reopened in June last year. For the lake itself, one newspaper reported an order at the end of August last year, while other reports in the following weeks described permission being refused and the Great Lakes area still restricted.",
         "A company taking bookings is not proof that the trail is open. Ask for a copy of the written permission with the dates on it, and read the refund terms before you pay.",
       ] },
       { h: "Who gives permission?", list: [
@@ -163,7 +163,7 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
     date: DATE,
     checked: DATE,
     intro:
-      "Wular is the largest freshwater lake in Kashmir and one of the largest in Asia, spread across Bandipora and Baramulla districts about 60 to 75 km from Srinagar. See it from the hill shrine at Watlab, not from the shore, because the edge is marsh in most places. It reopened to tourists in early 2026 after nearly ten months. Come in spring or autumn, and allow a full day.",
+      "Wular is the largest freshwater lake in Kashmir and one of the largest in Asia, spread across Bandipora and Baramulla districts about 60 to 75 km from Srinagar. See it from the hill shrine at Watlab, not from the shore, because the edge is marsh in most places. It reopened to tourists early last year after nearly ten months. Come in spring or autumn, and allow a full day.",
     keyFacts: [
       { label: "Distance from Srinagar", value: "60 to 75 km, about 2 hours, depending on the side" },
       { label: "Best viewpoint", value: "Baba Shukurdin shrine hill at Watlab" },
@@ -220,7 +220,7 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
       { h: "Why Wular matters to Kashmir", p: ["Wular works like a sponge. It takes in floodwater from the Jhelum in spring and lets it out slowly in the dry months, which protects towns downstream. Thousands of families live from its fish, water chestnut, lotus stem and fodder.", "Silt and willow plantations shrank the lake over many decades. Dredging has opened up parts of it again, and the return of lotus is the sign local people talk about most. When you buy fish, nadru or singhara at a roadside stall here, the money goes straight to these families."] },
     ],
     faqs: [
-      { q: "Is Wular Lake open to tourists now?", a: "Yes, it reopened in early 2026 after being closed for nearly ten months, and we found no later closure as of 2 January 2027. Boats may not run in winter." },
+      { q: "Is Wular Lake open to tourists now?", a: "Yes, it reopened early last year after being closed for nearly ten months, and we found no later closure as of 2 January 2027. Boats may not run in winter." },
       { q: "Is Wular the largest freshwater lake in Asia?", a: "It is often called one of the largest in Asia, and it is the largest in Kashmir. Its area changes widely between spring floods and late autumn." },
       { q: "Are there houseboats on Wular Lake?", a: "No tourist houseboats like those on Dal and Nigeen. Stay in Srinagar, or in a simple guest house in Bandipora." },
       { q: "How far is Wular Lake from Srinagar airport?", a: "About 65 to 80 km depending on the side you visit, or two to two and a half hours by road." },
@@ -238,14 +238,14 @@ export const KASHMIR_GAPS_2027_1: BlogPost[] = [
     date: DATE,
     checked: DATE,
     intro:
-      "Tulail is the upper part of Gurez, a wide farming valley along the Kishanganga river beyond Dawar. The road from Dawar takes about two hours to the main villages, and the best months are mid-June to September. In winter it is cut off by snow: Gurez was declared out of bounds to tourists on 10 November 2026, so plan this for summer 2027.",
+      "Tulail is the upper part of Gurez, a wide farming valley along the Kishanganga river beyond Dawar. The road from Dawar takes about two hours to the main villages, and the best months are mid-June to September. In winter it is cut off by snow: Gurez was declared out of bounds to tourists on 10 November, so plan this for summer 2027.",
     keyFacts: [
       { label: "Where", value: "Beyond Dawar in Gurez, Bandipora district" },
       { label: "Drive", value: "About 2 hours from Dawar, and 5 to 6 hours from Srinagar to Dawar" },
       { label: "Best months", value: "Mid-June to September" },
       { label: "Stays", value: "A few homestays and summer camps, booked ahead" },
       { label: "Network and cash", value: "Very weak signal and no ATM" },
-      { label: "Status", value: "Shut by snow and out of bounds since 10 November 2026" },
+      { label: "Status", value: "Shut by snow and out of bounds since 10 November" },
     ],
     sources: [
       { label: "Gurez out of bounds, Bandipora advisory (Rising Kashmir)", url: "https://risingkashmir.com/jammu-and-kashmir-news/kashmir/district-admin-bandipora-issues-weather-advisory-12799257" },

@@ -67,7 +67,7 @@ export const LAYER_7: Record<string, PageDepthEntry> = {
       { q: "Is yatra registration included in a Katra package?", a: "Registration is free and done in the pilgrim's own name, online or at counters in Katra. An agent can only help you fill it in." },
       { q: "Can a Katra package include Shiv Khori and Patnitop?", a: "Yes. Add one day for Shiv Khori, about 80 km away, and one night for Patnitop. The full plan takes five nights." },
       { q: "Which hotels in Katra are best for elderly pilgrims?", a: "Those close to the main bus stand or the Banganga road, with a lift, hot water at all hours and early breakfast. Ask how the hotel handles a return after midnight." },
-      { q: "What time do Vande Bharat trains leave Katra for Srinagar?", a: "8.05 am, 12.10 pm and 2.50 pm in the December 2026 timetable. The first is off on Tuesday, the other two on Wednesday. Check IRCTC for your date." },
+      { q: "What time do Vande Bharat trains leave Katra for Srinagar?", a: "8.05 am, 12.10 pm and 2.50 pm in the December timetable. The first is off on Tuesday, the other two on Wednesday. Check IRCTC for your date." },
       { q: "Is meat or alcohol available in Katra?", a: "No. Katra is a vegetarian town and alcohol is not sold there." },
     ],
   },

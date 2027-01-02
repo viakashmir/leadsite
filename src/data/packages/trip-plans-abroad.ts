@@ -133,7 +133,7 @@ export const ABROAD_PLANS: TripPlan[] = [
     suits: "Couples and friends. Families can choose Kata beach and a larger boat to Phi Phi.",
     extra: ["Phi Phi and Four Islands tours with lunch", "Breakfast and airport transfers"],
     notIncluded: ["National park fees", "Krabi to Bangkok flight unless named", "Entry to the Grand Palace"],
-    know: ["Entry rules for Indians changed more than once in 2026. Check the Royal Thai Embassy before booking and fill the digital arrival card.", "Maya Bay closes for part of the year, usually August and September.", "Cover shoulders and knees at the Grand Palace."],
+    know: ["Entry rules for Indians changed more than once last year. Check the Royal Thai Embassy before booking and fill the digital arrival card.", "Maya Bay closes for part of the year, usually August and September.", "Cover shoulders and knees at the Grand Palace."],
     faqs: [
       { q: "Is Phuket or Krabi better for a Thailand honeymoon?", a: "Krabi is quieter with better scenery from the beach. Phuket has more hotels and nightlife. Two nights in each is a fair answer." },
       { q: "What is the best time for the Phi Phi Islands?", a: "November to April, with the calmest water from December to March." },
@@ -210,9 +210,9 @@ export const ABROAD_PLANS: TripPlan[] = [
     suits: "Families with children, couples and groups who want easy Indian food.",
     extra: ["Genting cable car and Batu Caves trip", "Breakfast and transfers"],
     notIncluded: ["Theme park and KL Tower tickets", "Langkawi flights unless named", "Tourism tax paid at hotels"],
-    know: ["Malaysia's visa-free entry for Indians was announced only up to 31 December 2026. We found no extension on 1 January 2027, so confirm the rule with the Malaysian immigration department before you pay.", "Fill the digital arrival card before landing.", "The Sky Bridge closes in strong wind and for maintenance."],
+    know: ["Malaysia's visa-free entry for Indians was announced only up to 31 December. We found no extension on 1 January 2027, so confirm the rule with the Malaysian immigration department before you pay.", "Fill the digital arrival card before landing.", "The Sky Bridge closes in strong wind and for maintenance."],
     faqs: [
-      { q: "Do Indians need a visa for Malaysia in 2027?", a: "Check before booking. The visa-free period was announced until 31 December 2026 and we had not found an official extension on 1 January 2027." },
+      { q: "Do Indians need a visa for Malaysia in 2027?", a: "Check before booking. The visa-free period was announced until 31 December and we had not found an official extension on 1 January 2027." },
       { q: "Is Langkawi better than Penang for a family trip?", a: "Langkawi for beaches, the cable car and boat trips. Penang for food, old streets and temples. Either fits the two nights in this plan." },
       { q: "Can we visit Genting Highlands and Batu Caves in one day?", a: "Yes. Batu Caves is on the way. Go there by 8 am and reach Genting before noon." },
     ],
@@ -262,7 +262,7 @@ export const ABROAD_PLANS: TripPlan[] = [
     suits: "Families and groups who want two countries on one holiday.",
     extra: ["Coach tickets between the two cities", "Breakfast daily"],
     notIncluded: ["Visas and entry charges", "Theme park tickets unless named", "International flights"],
-    know: ["Entry rules differ for the two countries. Malaysia's visa-free period for Indians was announced only up to 31 December 2026, so confirm the current rule.", "Book flights into Singapore and out of Kuala Lumpur.", "Keep fruit, gum and cigarettes out of your bags at the Singapore border."],
+    know: ["Entry rules differ for the two countries. Malaysia's visa-free period for Indians was announced only up to 31 December, so confirm the current rule.", "Book flights into Singapore and out of Kuala Lumpur.", "Keep fruit, gum and cigarettes out of your bags at the Singapore border."],
     faqs: [
       { q: "Should we start in Singapore or Kuala Lumpur?", a: "Start in Singapore. It costs more, so you do it fresh and efficiently, then relax and shop in Kuala Lumpur." },
       { q: "How long is the Singapore to Kuala Lumpur coach?", a: "Five to six hours on a normal day including immigration, and longer on holiday weekends." },
@@ -368,7 +368,7 @@ export const ABROAD_PLANS: TripPlan[] = [
     suits: "Families, parents and groups on a spiritual trip who would also like some sightseeing.",
     extra: ["Private car with driver-guide", "Breakfast and vegetarian dinner"],
     notIncluded: ["Entry permission or ETA charges, if any apply", "Sigiriya, train and boat tickets", "Flights"],
-    know: ["Sri Lanka gave Indians a free 30-day tourist ETA during 2026. Check the official ETA site for the rule on your dates.", "Hill train seats sell out early, so the car follows as a back-up.", "These sites are honoured by tradition. Guides tell the stories differently from place to place."],
+    know: ["Sri Lanka gave Indians a free 30-day tourist ETA last year. Check the official ETA site for the rule on your dates.", "Hill train seats sell out early, so the car follows as a back-up.", "These sites are honoured by tradition. Guides tell the stories differently from place to place."],
     faqs: [
       { q: "Which Ramayana places does this Sri Lanka tour cover?", a: "Munneswaram, Manavari, Koneswaram, Ramboda Hanuman temple, Seetha Amman temple, Divurumpola, Ravana Falls and Kelaniya." },
       { q: "Is 7 days enough for the Ramayana circuit in Sri Lanka?", a: "Yes, with two long drives on Day 1 and Day 5. Elders will be more comfortable with eight days and a night in Ella." },

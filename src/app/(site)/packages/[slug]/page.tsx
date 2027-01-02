@@ -10,7 +10,7 @@ import { quotePlaces } from "@/lib/locations";
 import { fitDescription, leadSentences } from "@/lib/search-copy";
 import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
-import { formatDate, formatINR } from "@/lib/format";
+import { publicDate, formatINR } from "@/lib/format";
 import { EDITORIAL_TEAM, SITE_URL, PHOTO_QUALITY } from "@/lib/site";
 import { ORG_ID, webPageSchema } from "@/lib/schema";
 import TrustTicks from "@/components/TrustTicks";
@@ -232,7 +232,7 @@ export default async function PackagePage({
           <p className="mt-2 text-xs text-ink-soft">
             Listed by <span className="font-semibold text-ink">{pkg.agent?.companyName ?? EDITORIAL_TEAM}</span>
             <span className="mx-1.5 text-zinc-300">·</span>
-            Updated <time dateTime={pkg.updatedAt.toISOString()}>{formatDate(pkg.updatedAt)}</time>
+            Updated <time dateTime={pkg.updatedAt.toISOString()}>{publicDate(pkg.updatedAt)}</time>
           </p>
           <nav aria-label="Breadcrumb" className="mt-2.5 text-xs text-ink-soft">
             <Link href="/" className="hover:text-brand">Home</Link>

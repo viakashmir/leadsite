@@ -397,7 +397,7 @@ export const INTERNATIONAL_ASIA: BlogPost[] = [
       },
       {
         h: "Travelling between them",
-        list: ["Flight: about 1 hour.", "Coach: about 5 to 6 hours with border checks.", "Plan visas for both countries. Malaysia's visa-free entry for Indians ended on 31 December 2026, so a visa is needed from 1 January 2027."],
+        list: ["Flight: about 1 hour.", "Coach: about 5 to 6 hours with border checks.", "Plan visas for both countries. Malaysia's visa-free entry for Indians ended on 31 December, so a visa is needed from 1 January 2027."],
       },
       {
         h: "Best time",

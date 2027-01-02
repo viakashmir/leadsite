@@ -16,7 +16,7 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
     date: D,
     checked: D,
     intro:
-      "Yes, Kashmir has scheduled power cuts in winter. Under the plan in force since 17 October 2026, Srinagar city faces about half an hour to 3 hours a day, and rural areas with high losses face 6 to 8 hours. Good hotels run a generator or have central heating, so most guests barely notice. Small guest houses and houseboats vary a lot, so ask two questions before you book: what heats the room, and does it work when the power is out?",
+      "Yes, Kashmir has scheduled power cuts in winter. Under the plan in force since 17 October, Srinagar city faces about half an hour to 3 hours a day, and rural areas with high losses face 6 to 8 hours. Good hotels run a generator or have central heating, so most guests barely notice. Small guest houses and houseboats vary a lot, so ask two questions before you book: what heats the room, and does it work when the power is out?",
     keyFacts: [
       { label: "Srinagar city", value: "About 0.5 to 3 hours of scheduled cuts a day" },
       { label: "Rural areas", value: "Up to 6 to 8 hours a day on unmetered or high-loss lines" },
@@ -25,14 +25,14 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
       { label: "Ask your hotel", value: "Heating type, generator hours and electric blankets" },
     ],
     sources: [
-      { label: "Rising Kashmir: revised power-cut schedule, 18 October 2026", url: "https://risingkashmir.com/top-stories/revised-power-cut-schedule-for-kashmir-12686148" },
-      { label: "Kashmir Convener: Fire and Emergency Services winter advisory, 11 November 2026", url: "https://kashmirconvener.com/bukharis-gas-heaters-can-turn-deadly-winter-advisory/" },
+      { label: "Rising Kashmir: revised power-cut schedule, 18 October", url: "https://risingkashmir.com/top-stories/revised-power-cut-schedule-for-kashmir-12686148" },
+      { label: "Kashmir Convener: Fire and Emergency Services winter advisory, 11 November", url: "https://kashmirconvener.com/bukharis-gas-heaters-can-turn-deadly-winter-advisory/" },
     ],
     sections: [
       {
         h: "How long are power cuts in Kashmir in winter?",
         p: [
-          "The Kashmir power company, KPDCL, sets the hours line by line. The deciding factor is how much electricity is lost or unpaid for on that line, so two neighbourhoods a kilometre apart can have very different days. The plan published in October 2026 works like this.",
+          "The Kashmir power company, KPDCL, sets the hours line by line. The deciding factor is how much electricity is lost or unpaid for on that line, so two neighbourhoods a kilometre apart can have very different days. The plan published in October works like this.",
         ],
         list: [
           "Losses up to 15 per cent: about half an hour a day.",
@@ -81,7 +81,7 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
       {
         h: "Is a bukhari or gas heater safe to sleep with?",
         p: [
-          "Do not sleep with a gas heater or a bukhari burning in a closed room. The Fire and Emergency Services department warned on 10 November 2026 that heaters burning fuel in poorly ventilated rooms can cause carbon monoxide poisoning, a gas you cannot see or smell. Keep a window slightly open while it burns, have staff put it out before you sleep, and use quilts and an electric blanket for the night. Headache, dizziness and nausea are the warning signs: get everyone outside and call 112.",
+          "Do not sleep with a gas heater or a bukhari burning in a closed room. The Fire and Emergency Services department warned on 10 November that heaters burning fuel in poorly ventilated rooms can cause carbon monoxide poisoning, a gas you cannot see or smell. Keep a window slightly open while it burns, have staff put it out before you sleep, and use quilts and an electric blanket for the night. Headache, dizziness and nausea are the warning signs: get everyone outside and call 112.",
         ],
       },
       {
@@ -136,7 +136,7 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
       {
         h: "Is alcohol banned in Kashmir?",
         p: [
-          "No. Jammu and Kashmir licenses its sale under the J&K Excise Act, and the government sets a new policy each financial year. The current one runs from 1 April 2026 to 31 March 2027. A ban is debated often in local politics, so rules and shop numbers can change. What you will notice as a visitor is social rather than legal: Kashmir is a Muslim-majority valley, most families do not drink, and alcohol is kept out of sight.",
+          "No. Jammu and Kashmir licenses its sale under the J&K Excise Act, and the government sets a new policy each financial year. The current one runs from 1 April last year to 31 March 2027. A ban is debated often in local politics, so rules and shop numbers can change. What you will notice as a visitor is social rather than legal: Kashmir is a Muslim-majority valley, most families do not drink, and alcohol is kept out of sight.",
         ],
       },
       {
@@ -327,9 +327,9 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
     date: D,
     checked: D,
     intro:
-      "Most Kashmir trips go smoothly, and serious fraud is rare. J&K's tourism enforcement wing received 241 complaints between 1 January and 1 October 2026, against about 15.6 lakh visitors. The usual problems are a hotel or houseboat that is not the one you were shown, fake Gondola tickets, inflated fares for ponies and local cabs, and fake booking pages. You avoid nearly all of them by checking the agent's registration and paying only part of the money in advance.",
+      "Most Kashmir trips go smoothly, and serious fraud is rare. J&K's tourism enforcement wing received 241 complaints between 1 January and 1 October, against about 15.6 lakh visitors. The usual problems are a hotel or houseboat that is not the one you were shown, fake Gondola tickets, inflated fares for ponies and local cabs, and fake booking pages. You avoid nearly all of them by checking the agent's registration and paying only part of the money in advance.",
     keyFacts: [
-      { label: "Complaints, Jan to 1 Oct 2026", value: "241 received, 140 settled, 101 pending" },
+      { label: "Complaints, 1 January to 1 October", value: "241 received, 140 settled, 101 pending" },
       { label: "Refunds arranged", value: "Rs 36.43 lakh returned to tourists" },
       { label: "Fines on businesses", value: "Rs 16.96 lakh" },
       { label: "Visitors in that period", value: "15,45,347 Indian and 16,020 foreign" },
@@ -337,7 +337,7 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
       { label: "Online fraud", value: "1930" },
     ],
     sources: [
-      { label: "Kashmir Observer: 241 tourist complaints, 3 October 2026", url: "https://kashmirobserver.net/2026/10/03/jk-receives-241-tourist-complaints-%E2%82%B953-lakh-fines-refunds/" },
+      { label: "Kashmir Observer: 241 tourist complaints, 3 October", url: "https://kashmirobserver.net/2026/10/03/jk-receives-241-tourist-complaints-%E2%82%B953-lakh-fines-refunds/" },
       { label: "J&K Police: safety tips for tourists", url: "https://www.jkpolice.gov.in/Safety-Tips-for-Tourists" },
     ],
     sections: [
@@ -405,7 +405,7 @@ export const KASHMIR_ANSWERS_1: BlogPost[] = [
       { q: "How do I verify a J&K Tourism registration number?", a: "Ask for the certificate, match the business name, and confirm it with the Tourist Reception Centre in Srinagar if anything looks wrong." },
       { q: "Can I buy Gulmarg Gondola tickets from an agent?", a: "Tickets are issued online by the J&K Cable Car Corporation against your ID. An agent can help you book, but refuse any ticket that is not in your own name." },
       { q: "Are Kashmiri shopkeepers pushy?", a: "Some are persistent, especially on Dal Lake and in tourist markets. A friendly but firm no is understood, and you owe nobody a purchase for a cup of kahwa." },
-      { q: "Do tourists in Kashmir get refunds after complaining?", a: "Some do. The enforcement wing reported arranging Rs 36.43 lakh in refunds between 1 January and 1 October 2026." },
+      { q: "Do tourists in Kashmir get refunds after complaining?", a: "Some do. The enforcement wing reported arranging Rs 36.43 lakh in refunds between 1 January and 1 October." },
     ],
   },
 ];

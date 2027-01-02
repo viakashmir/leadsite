@@ -89,7 +89,7 @@ export const KASHMIR_PACKAGES_DESTINATION: Record<string, Partial<GuideContent>>
         },
         {
           heading: "Places open and closed now",
-          body: "Srinagar, Gulmarg, Sonamarg, Pahalgam town, Betaab Valley and Aru Valley are open. Doodhpathri and Yusmarg reopened in February 2026 but have been shut again since 4 September 2026. Chandanwari, Aharbal, Bangus and Sinthan Top are on the official closed list, and Baisaran meadow above Pahalgam has been closed since April 2025. The Tulip Garden opens only in spring. Agents confirm the status of each place a few days before your trip.",
+          body: "Srinagar, Gulmarg, Sonamarg, Pahalgam town, Betaab Valley and Aru Valley are open. Doodhpathri and Yusmarg reopened in February last year but have been shut again since 4 September. Chandanwari, Aharbal, Bangus and Sinthan Top are on the official closed list, and Baisaran meadow above Pahalgam has been closed since April 2025. The Tulip Garden opens only in spring. Agents confirm the status of each place a few days before your trip.",
         },
         {
           heading: "How to compare Kashmir package quotes",

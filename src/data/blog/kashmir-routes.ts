@@ -379,7 +379,7 @@ const BASE_ROUTES: BlogPost[] = [
       {
         h: "The Vande Bharat from Katra",
         p: [
-          "Trains leave from Shri Mata Vaishno Devi Katra station at 8.05 am, 12.10 pm and 2.50 pm in the December 2026 timetable. They start from Jammu Tawi. The first does not run on Tuesday and the other two do not run on Wednesday, so check IRCTC for your date. The line crosses the Chenab bridge, the world's highest railway arch bridge, and the Anji Khad cable-stayed bridge, then runs through long tunnels under the Pir Panjal to Banihal and down the valley to Srinagar. Book on IRCTC; in peak months and around Navratri seats sell out weeks ahead.",
+          "Trains leave from Shri Mata Vaishno Devi Katra station at 8.05 am, 12.10 pm and 2.50 pm in the December timetable. They start from Jammu Tawi. The first does not run on Tuesday and the other two do not run on Wednesday, so check IRCTC for your date. The line crosses the Chenab bridge, the world's highest railway arch bridge, and the Anji Khad cable-stayed bridge, then runs through long tunnels under the Pir Panjal to Banihal and down the valley to Srinagar. Book on IRCTC; in peak months and around Navratri seats sell out weeks ahead.",
           "There is airport-style security screening at Katra station, so arrive at least 45 minutes before departure. Srinagar station is in Nowgam on the south side of the city, about 20 to 30 minutes by taxi from Dal Lake.",
         ],
       },

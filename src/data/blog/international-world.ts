@@ -43,7 +43,7 @@ export const INTERNATIONAL_WORLD: BlogPost[] = [
       },
     ],
     faqs: [
-      { q: "Do Indians need a visa for Sri Lanka?", a: "Yes, an ETA is required before arrival. The 30-day tourist ETA has been free for Indian citizens since 25 May 2026. Apply on eta.gov.lk." },
+      { q: "Do Indians need a visa for Sri Lanka?", a: "Yes, an ETA is required before arrival. The 30-day tourist ETA has been free for Indian citizens since 25 May last year. Apply on eta.gov.lk." },
       { q: "Is 7 days enough for Sri Lanka?", a: "Yes for the cultural triangle, hill country and south coast at a brisk pace." },
       { q: "Is the Kandy to Ella train worth it?", a: "Yes, it is one of the most scenic train rides in Asia." },
     ],

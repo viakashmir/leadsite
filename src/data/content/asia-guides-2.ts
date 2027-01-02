@@ -10,7 +10,7 @@ import { monthTable } from "./asia-guides-1";
 
 export const MALAYSIA: GuideContent = {
   intro:
-    "Malaysia joins a modern capital, hill resorts, rainforest and islands in one easy trip, with Tamil widely spoken and Indian food on almost every street. Kuala Lumpur, Genting Highlands and Langkawi make the most popular first route from India, and Penang adds heritage and food.\n\nThe entry rule has just changed. Visa-free entry for Indian passport holders ended on 31 December 2026, so Indians arriving from 1 January 2027 need a visa before they travel. Apply through Malaysia's official visa site, and complete the free arrival card in the three days before you land.",
+    "Malaysia joins a modern capital, hill resorts, rainforest and islands in one easy trip, with Tamil widely spoken and Indian food on almost every street. Kuala Lumpur, Genting Highlands and Langkawi make the most popular first route from India, and Penang adds heritage and food.\n\nThe entry rule has just changed. Visa-free entry for Indian passport holders ended on 31 December, so Indians arriving from 1 January 2027 need a visa before they travel. Apply through Malaysia's official visa site, and complete the free arrival card in the three days before you land.",
   highlights: [
     "The Petronas Twin Towers and Bukit Bintang in Kuala Lumpur",
     "Batu Caves, with 272 steps beside a 42.7 m statue of Lord Murugan",
@@ -70,7 +70,7 @@ export const MALAYSIA: GuideContent = {
     { from: "Kuala Lumpur", to: "Langkawi", distanceKm: "by air", time: "about 1 hour", how: "Fly. The road and ferry route takes most of a day." },
   ],
   thingsToKnow: [
-    "Get your visa before you fly. Visa-free entry for Indians ended on 31 December 2026, and the date you land is what counts.",
+    "Get your visa before you fly. Visa-free entry for Indians ended on 31 December, and the date you land is what counts.",
     "The official visa site is malaysiavisa.imi.gov.my. Reports say tourist eVisas allow stays of up to 30 days and take about 2 to 7 working days; confirm both on the site.",
     "The arrival card is separate from the visa. It is free at imigresen-online.imi.gov.my/mdac/main.",
     "Declare cash worth more than 10,000 US dollars.",
@@ -101,7 +101,7 @@ export const MALAYSIA: GuideContent = {
     },
   ],
   faqs: [
-    { q: "Is Malaysia visa-free for Indians in 2027?", a: "No. Visa-free entry for Indian citizens ended on 31 December 2026. Indians arriving from 1 January 2027 need a visa before travel. We found no extension when we checked on 1 January 2027, so confirm on malaysiavisa.imi.gov.my before you book." },
+    { q: "Is Malaysia visa-free for Indians in 2027?", a: "No. Visa-free entry for Indian citizens ended on 31 December. Indians arriving from 1 January 2027 need a visa before travel. We found no extension when we checked on 1 January 2027, so confirm on malaysiavisa.imi.gov.my before you book." },
     { q: "Do Indians need the MDAC as well as a visa?", a: "Yes. The Malaysia Digital Arrival Card is separate from the visa. It is free and is filled in online within three days before arrival." },
     { q: "How many days are enough for Malaysia?", a: "Five days cover Kuala Lumpur, Batu Caves, Genting Highlands and a short Langkawi stay. Take seven to add Penang." },
     { q: "Which is the best month for Langkawi?", a: "January or February, which are the driest months. December and March are also good." },

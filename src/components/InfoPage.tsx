@@ -1,7 +1,7 @@
 import JsonLd from "@/components/JsonLd";
 import { Breadcrumbs, QuoteBox } from "@/components/location/blocks";
 import { webPageSchema } from "@/lib/schema";
-import { formatDate } from "@/lib/format";
+import { publicDate } from "@/lib/format";
 
 // Shell for the trust pages (About, Contact, Editorial Policy): one H1,
 // breadcrumb, page schema and readable prose width.
@@ -33,7 +33,7 @@ export default function InfoPage({
         <p className="mt-2 text-ink-soft">{description}</p>
         {updated && (
           <p className="mt-2 text-xs text-ink-soft">
-            Last updated <time dateTime={updated}>{formatDate(updated)}</time>
+            Last updated <time dateTime={updated}>{publicDate(updated)}</time>
           </p>
         )}
         <div className="mt-8 space-y-8 text-[15px] leading-7 text-ink [&_h2]:font-display [&_h2]:text-xl [&_h2]:font-extrabold [&_h2]:tracking-tight [&_li]:ml-5 [&_li]:list-disc [&_a]:text-brand [&_a]:underline">

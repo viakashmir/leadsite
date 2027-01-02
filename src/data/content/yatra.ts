@@ -24,7 +24,7 @@ export const YATRA_CIRCUITS: Record<string, GuideContent> = {
       intro:
         "A Char Dham Yatra package covers the drive, stays and planning for all four shrines: Yamunotri, Gangotri, Kedarnath and Badrinath. By road it takes 10 to 12 days from Haridwar or Rishikesh, and 12 to 13 from Delhi. Two shrines need a walk: about 6 km to Yamunotri from Janki Chatti, and 16 to 17 km to Kedarnath from Gaurikund. Gangotri and Badrinath are reached by road.\n\n" +
         DATES_2027 +
-        " In 2026 the season opened earlier, with Yamunotri and Gangotri on 19 April, Kedarnath on 22 April and Badrinath on 23 April. Ask for flexible terms if you book before the dates are out.\n\nThe packages are planned to order by verified agents. Send your month, group size, the age of the oldest traveller and whether anyone needs a pony, palki or helicopter, and compare up to 3 free quotes.",
+        " Last year the season opened earlier, with Yamunotri and Gangotri on 19 April, Kedarnath on 22 April and Badrinath on 23 April. Ask for flexible terms if you book before the dates are out.\n\nThe packages are planned to order by verified agents. Send your month, group size, the age of the oldest traveller and whether anyone needs a pony, palki or helicopter, and compare up to 3 free quotes.",
       itineraries: [
         {
           title: "11-day Char Dham Yatra itinerary from Haridwar",
@@ -100,7 +100,7 @@ export const YATRA_CIRCUITS: Record<string, GuideContent> = {
           items: [
             REGISTRATION,
             "The registration is checked on the route and at the shrines, so keep a printed copy as well as the phone copy.",
-            "In the 2026 season, phones were banned inside the Kedarnath temple premises and vehicles were stopped on hill roads from 10 pm to 4 am. Check the 2027 rules before you leave.",
+            "Last season, phones were banned inside the Kedarnath temple premises and vehicles were stopped on hill roads from 10 pm to 4 am. Check the 2027 rules before you leave.",
             "Uttarakhand Tourism's toll-free helpline is 1364.",
           ],
         },
@@ -304,7 +304,7 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
     thingsToKnow: [
       REGISTRATION,
       "Start the walk early in the morning. Entry at Gaurikund is stopped for the day once it gets late, and the cut-off can change with the weather.",
-      "In 2026, phones were banned inside the temple premises, with lockers nearby. Check the current rule before you queue.",
+      "Last year, phones were banned inside the temple premises, with lockers nearby. Check the current rule before you queue.",
       "Carry a warm jacket, gloves, a rain poncho, shoes with grip, your own medicines and some cash.",
       "Spend a night around Guptkashi or Sonprayag before you climb. If you have a severe headache, vomiting or trouble breathing, stop and go down.",
       "Never pay for a helicopter ticket by phone, WhatsApp or any site other than heliyatra.irctc.co.in.",
@@ -312,7 +312,7 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
     faqs: [
       { q: "What is the height of Kedarnath temple?", a: "About 3,586 m above sea level, according to the Rudraprayag district administration." },
       { q: "How long is the Kedarnath trek?", a: "16 to 17 km each way from Gaurikund. Most fit walkers take 6 to 8 hours up and 4 to 6 hours down." },
-      { q: "When does Kedarnath open in 2027?", a: "The date had not been declared as of 1 January 2027. It is normally declared on Maha Shivratri, 6 March 2027. In 2026 the temple opened on 22 April." },
+      { q: "When does Kedarnath open in 2027?", a: "The date had not been declared as of 1 January 2027. It is normally declared on Maha Shivratri, 6 March 2027. Last year the temple opened on 22 April." },
       { q: "Can I go to Kedarnath by car?", a: "Only as far as Sonprayag. A shuttle takes you to Gaurikund, and the rest is on foot, by pony, by palki or by helicopter." },
       { q: "Is Kedarnath one of the Char Dham?", a: "Yes. It is the third shrine of Uttarakhand's Char Dham, after Yamunotri and Gangotri and before Badrinath." },
       { q: "Where is Kedarnath worshipped in winter?", a: "At the Omkareshwar temple in Ukhimath, Rudraprayag district." },
@@ -333,7 +333,7 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
         },
       },
       intro:
-        "A Kedarnath Yatra package takes 4 to 5 days from Haridwar or Rishikesh and 5 to 6 from Delhi. It covers the drive to Guptkashi or Sonprayag, hotels before and after the climb, and a night near the temple. The last 16 to 17 km from Gaurikund are on foot, by pony, by palki or by helicopter.\n\nThe 2027 opening date had not been declared as of 1 January 2027. It is normally declared on Maha Shivratri, 6 March 2027, and the temple opened on 22 April in 2026. Rooms near the temple for the first weeks go quickly once the date is out.\n\nTell us your month, group size and how each person plans to go up. Up to 3 verified agents send written quotes you can compare.",
+        "A Kedarnath Yatra package takes 4 to 5 days from Haridwar or Rishikesh and 5 to 6 from Delhi. It covers the drive to Guptkashi or Sonprayag, hotels before and after the climb, and a night near the temple. The last 16 to 17 km from Gaurikund are on foot, by pony, by palki or by helicopter.\n\nThe 2027 opening date had not been declared as of 1 January 2027. It is normally declared on Maha Shivratri, 6 March 2027, and the temple opened on 22 April last year. Rooms near the temple for the first weeks go quickly once the date is out.\n\nTell us your month, group size and how each person plans to go up. Up to 3 verified agents send written quotes you can compare.",
       itineraries: [
         {
           title: "5-day Kedarnath Yatra itinerary from Haridwar",
@@ -383,7 +383,7 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
         },
         {
           heading: "Registration and temple rules",
-          items: [REGISTRATION, "Keep the QR letter and ID ready at Sonprayag and at the temple.", "Phones were not allowed inside the temple premises in 2026, so leave them in a locker."],
+          items: [REGISTRATION, "Keep the QR letter and ID ready at Sonprayag and at the temple.", "Phones were not allowed inside the temple premises last year, so leave them in a locker."],
         },
       ],
       faqs: [
@@ -458,13 +458,13 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
       REGISTRATION,
       "Bathe at Tapt Kund before darshan if you wish. Test the water first, as it is hot.",
       "Carry warm clothes even in June.",
-      "Do not plan to drive at night. Hill roads were closed to vehicles from 10 pm to 4 am in the 2026 season.",
+      "Do not plan to drive at night. Hill roads were closed to vehicles from 10 pm to 4 am last season.",
       "Phones and cameras are restricted around the temple. Read the notice at the gate.",
       "Keep one spare day in July, August and early September.",
     ],
     faqs: [
       { q: "Is there a trek to Badrinath?", a: "No. The road goes up to the town, and the temple is a short walk from the parking area." },
-      { q: "When will Badrinath open in 2027?", a: "The date had not been declared as of 1 January 2027. It is normally declared on Basant Panchami, 11 February 2027. In 2026 it opened on 23 April." },
+      { q: "When will Badrinath open in 2027?", a: "The date had not been declared as of 1 January 2027. It is normally declared on Basant Panchami, 11 February 2027. Last year it opened on 23 April." },
       { q: "How far is Badrinath from Haridwar?", a: "About 320 km. Allow 10 to 12 hours of driving, best split over two days." },
       { q: "What is Mana village known for?", a: "It is the last village before the border on this road, 3 km from Badrinath, with Vyas Gufa, Ganesh Gufa and Bhim Pul on the Saraswati river." },
       { q: "Is Badrinath suitable for senior citizens?", a: "It is the easiest of the four dhams along with Gangotri, since there is no climb. Break the drive and rest on arrival, as the town is above 3,000 m." },
@@ -485,7 +485,7 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
         },
       },
       intro:
-        "A Badrinath Yatra package takes about 4 days from Haridwar or Rishikesh. The road goes all the way, so it is the simplest of the four dhams for parents and young children. Most plans stop at Joshimath or Pipalkoti on the way up, stay one night in Badrinath, and include Mana village.\n\nThe 2027 opening date had not been declared as of 1 January 2027. It is normally declared on Basant Panchami, 11 February 2027, and the temple opened on 23 April in 2026.\n\nAdd Kedarnath for a 7-day Do Dham trip, or Auli or the Valley of Flowers if you have more time. Share your dates to compare up to 3 free quotes.",
+        "A Badrinath Yatra package takes about 4 days from Haridwar or Rishikesh. The road goes all the way, so it is the simplest of the four dhams for parents and young children. Most plans stop at Joshimath or Pipalkoti on the way up, stay one night in Badrinath, and include Mana village.\n\nThe 2027 opening date had not been declared as of 1 January 2027. It is normally declared on Basant Panchami, 11 February 2027, and the temple opened on 23 April last year.\n\nAdd Kedarnath for a 7-day Do Dham trip, or Auli or the Valley of Flowers if you have more time. Share your dates to compare up to 3 free quotes.",
       itineraries: [
         {
           title: "4-day Badrinath Yatra itinerary from Haridwar",
@@ -533,6 +533,153 @@ export const YATRA_CITIES: Record<string, GuideContent> = {
         { q: "How many days are needed for Badrinath?", a: "About 4 days from Haridwar or Rishikesh, and 5 to 6 from Delhi." },
         { q: "Can I visit Badrinath without Kedarnath?", a: "Yes. Many families visit Badrinath alone because it needs no climb." },
         { q: "What does a Badrinath package include?", a: "Usually a vehicle with driver, hotels, breakfast and dinner. Puja, lunches and side trips are extra unless the quote says so." },
+      ],
+    },
+  },
+};
+
+// Second pass for the three main package pages (2 January 2027): questions the
+// pages did not answer. Added to the live rows by scripts/sync-yatra-hubs.ts.
+export const YATRA_HUB_MORE: { "char-dham": GuideContent; "do-dham": GuideContent; kedarnath: GuideContent } = {
+  "char-dham": {
+    packages: {
+      blocks: [
+        {
+          heading: "The four shrines at a glance",
+          items: [
+            "Yamunotri, about 3,290 m: source of the Yamuna. A 6 km walk from Janki Chatti, hot springs, and rice cooked in Surya Kund as prasad.",
+            "Gangotri, about 3,050 m: where the Ganga came to earth in the story of King Bhagirath. The road reaches the town, and pilgrims fill bottles with Ganga water here.",
+            "Kedarnath, about 3,586 m: a Jyotirlinga of Lord Shiva, 16 to 17 km on foot from Gaurikund.",
+            "Badrinath, about 3,130 m: the seat of Lord Vishnu beside the Alaknanda, with the Tapt Kund hot spring and Mana village 3 km further.",
+          ],
+        },
+        {
+          heading: "Best month for your Char Dham Yatra",
+          items: [
+            "Mid-May to mid-June: mild days and every service open, with the longest queues and the highest hotel rates.",
+            "Mid-June to mid-September: monsoon. Landslides close roads, and the yatra is halted on the worst days.",
+            "Late September and October: clear views, short queues and cold nights. Our first choice for most adults.",
+            "The last week before closing: quiet and very cold, and some hotels have already shut.",
+          ],
+        },
+        {
+          heading: "Budget, standard or premium: what really differs",
+          items: [
+            "Budget: shared coach or tempo traveller, triple rooms or dharamshalas, and a tent at Kedarnath.",
+            "Standard: private car or a small group, clean hotels with attached bathrooms in the base towns, and a simple room at Kedarnath.",
+            "Premium: an Innova-type car for four people, the best available hotels, slower days, and help with a helicopter for Kedarnath.",
+          ],
+          body: "No plan can offer luxury at the shrines themselves. Extra money buys space in the car, better nights in Uttarkashi, Guptkashi and Joshimath, and spare days.",
+        },
+        {
+          heading: "Who should think twice about the full yatra",
+          body: "Officials in Uttarakhand have asked that pilgrims above 60, families with very young children and people who are ill be advised to avoid the yatra. Many older people still go and return happy, but only with a doctor's clearance and a slower plan. If you have doubts, choose Badrinath by road. Pregnant women, and anyone with recent heart, lung or joint surgery, should wait for another year.",
+        },
+        {
+          heading: "Booking timeline for Char Dham 2027",
+          items: [
+            "January and February: fix the month, compare quotes and ask for terms that let you move the date.",
+            "11 February and 6 March: the days on which the Badrinath and Kedarnath dates are normally declared.",
+            "March: confirm the plan, register every traveller and pay the advance.",
+            "April: book the Kedarnath helicopter when the official window opens, start walking daily, and see a doctor.",
+            "One week before: print the registration letters, check road news and reconfirm the Kedarnath room.",
+          ],
+        },
+        {
+          heading: "Food, toilets and hotels on the route",
+          body: "All food near the temples is vegetarian: dal, rice, roti, rajma, aloo paratha and tea. Jain meals are possible in larger towns if you ask a day ahead. Public toilets have improved but are basic, so carry paper and soap. Hotels give hot water by the bucket in many places, often only in the morning. Power cuts are common, and heaters are usually charged extra.",
+        },
+      ],
+      faqs: [
+        { q: "What should I ask before paying the advance for Char Dham?", a: "Ask for hotel names, the vehicle type, the Kedarnath stay, meals, who pays if a road closes, and the refund for each date. Get all of it in writing with the company's GST number." },
+        { q: "Can we visit Hemkund Sahib or the Valley of Flowers with Char Dham?", a: "Yes, from Govindghat on the Badrinath road. Add three days, and travel from July to early September for the flowers, when rain is a risk." },
+      ],
+    },
+  },
+  "do-dham": {
+    packages: {
+      blocks: [
+        {
+          heading: "Kedarnath and Badrinath compared",
+          items: [
+            "Deity: Kedarnath is a Jyotirlinga of Lord Shiva. Badrinath is one of the holiest temples of Lord Vishnu.",
+            "Height: Kedarnath about 3,586 m, Badrinath about 3,130 m.",
+            "Access: 16 to 17 km on foot, pony, palki or by helicopter for Kedarnath. Road to the town for Badrinath.",
+            "Stay: simple rooms and tents at Kedarnath. Proper hotels at Badrinath.",
+            "Time: two days for Kedarnath, one for Badrinath, and a day on the road between them.",
+          ],
+        },
+        {
+          heading: "The road between the two shrines",
+          body: "After the walk down you drive back through Sonprayag to Guptkashi. From there two roads lead to Badrinath. The higher one goes by Ukhimath and Chopta to Chamoli, with forest and snow views, and is best in dry weather. The lower one goes by Rudraprayag and Karnaprayag and is wider and safer in rain. Both meet before Joshimath. Leave by 7 am, as the last part to Badrinath is controlled and closes in the evening.",
+        },
+        {
+          heading: "Best time for Do Dham",
+          items: [
+            "Mid-May to mid-June: reliable weather, heavy crowds and the earliest sell-out of Kedarnath rooms.",
+            "July and August: the riskiest weeks. Both roads cross slide zones.",
+            "Mid-September to October: our first choice. Clear peaks, short queues and freezing nights.",
+            "November: Kedarnath closes on Bhai Dooj and Badrinath a little later, so check both dates.",
+          ],
+        },
+        {
+          heading: "Do Dham with parents or children",
+          body: "Take nine days and not seven. Put a rest day after Kedarnath and avoid a climb and a long drive on the same date. Officials advise very young children, people above 60 and anyone who is ill against the yatra, so ask your doctor first. If one parent cannot go up to Kedarnath, they can rest at Guptkashi with a companion and join the family for Badrinath.",
+        },
+        {
+          heading: "What to see on the way",
+          items: [
+            "Devprayag: the meeting of the Alaknanda and the Bhagirathi, where the river takes the name Ganga.",
+            "Dhari Devi temple near Srinagar (Garhwal), on a platform above the river.",
+            "Triyuginarayan: where Shiva and Parvati are said to have married.",
+            "Ukhimath: the winter seat of Kedarnath.",
+            "Joshimath: the Narsingh temple and the monastery founded by Shankaracharya.",
+            "Mana: Vyas Cave, Bhim Pul and the start of the Vasudhara Falls walk.",
+          ],
+        },
+      ],
+      faqs: [
+        { q: "Is Do Dham enough, or should I do all four?", a: "Do Dham is complete in itself for many families. Choose all four if you have 10 to 12 days and want the traditional order from Yamunotri to Badrinath." },
+        { q: "How hard is Do Dham for a beginner?", a: "The only hard part is Kedarnath. Walk daily for a month before you go, or take a pony or palki. Badrinath needs just a short walk from the car park." },
+      ],
+    },
+  },
+  kedarnath: {
+    packages: {
+      blocks: [
+        {
+          heading: "Which Kedarnath package suits you",
+          items: [
+            "Walkers: five days from Haridwar, with a night at Sitapur and a night near the temple.",
+            "Families with elders: six days, with a palki or helicopter and two nights at Guptkashi.",
+            "Short of time: four days from Haridwar in dry months only, with no spare day.",
+            "With Badrinath: take the seven-day Do Dham plan. Two separate trips cost far more.",
+            "With Chopta and Tungnath: six days, for people who enjoy walking.",
+          ],
+        },
+        {
+          heading: "Weather and crowds through the season",
+          items: [
+            "Opening to mid-June: the busiest weeks. Queues can take hours, and nights are near freezing.",
+            "July and August: rain, landslides and cancelled flights.",
+            "Mid-September to October: short queues, clear peaks and hard frost at night.",
+            "Around Bhai Dooj: the closing ceremony draws crowds for two or three days.",
+          ],
+        },
+        {
+          heading: "What you need to arrange yourself",
+          items: [
+            "A medical check-up, and four weeks of daily walking.",
+            "Pony, palki or porter, hired at the official counter on the day.",
+            "Poojas, booked on the temple committee's own site.",
+            "Cash, since UPI often fails above Gaurikund.",
+            "Shoes with grip, a padded jacket and a full rain poncho.",
+          ],
+        },
+      ],
+      faqs: [
+        { q: "What is included in a Kedarnath package from Haridwar?", a: "Usually the vehicle, hotels, one night at Kedarnath, breakfast and dinner, and help with registration. Ponies, helicopter tickets, poojas and lunches are normally extra." },
+        { q: "Can elderly parents join a Kedarnath package?", a: "With a doctor's clearance, and by helicopter or palki. Officials advise people above 60 to think carefully before the yatra, so plan an extra rest day or choose Badrinath." },
       ],
     },
   },

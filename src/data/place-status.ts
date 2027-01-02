@@ -37,13 +37,13 @@ export type PlaceStatus = {
   headline?: string;
 };
 
-const LISTED = "is on the official list of closed tourist destinations dated 7 July 2026";
+const LISTED = "is on the official list of closed tourist destinations dated 7 July last year";
 
 export const PLACE_STATUS: PlaceStatus[] = [
   {
     name: "Sonamarg",
     match: /sonamarg|sonmarg/,
-    text: "On 31 December 2026 Ganderbal Police barred tourists from going towards Sonamarg until further notice, because of heavy snow and snow clearance.",
+    text: "On 31 December Ganderbal Police barred tourists from going towards Sonamarg until further notice, because of heavy snow and snow clearance.",
     instead: "This is a snow measure, not a permanent closure. You can still plan later dates: check again in the week you travel.",
     snow: true,
   },
@@ -51,33 +51,33 @@ export const PLACE_STATUS: PlaceStatus[] = [
     name: "Kashmir Great Lakes and Gangbal treks",
     headline: "access not confirmed",
     match: /great-lakes|gangbal/,
-    text: "We found no official order confirming that these treks are open to tourists. The high routes were shut after April 2025, and reports through November 2026 still described the Great Lakes area as restricted.",
-    instead: "Ask the Ganderbal administration, and see the written permission before you pay an operator. Naranag village itself reopened in June 2026.",
+    text: "We found no official order confirming that these treks are open to tourists. The high routes were shut after April 2025, and reports through November still described the Great Lakes area as restricted.",
+    instead: "Ask the Ganderbal administration, and see the written permission before you pay an operator. Naranag village itself reopened in June last year.",
     snow: true,
   },
   {
     name: "Gurez Valley",
     match: /gurez|tulail/,
-    text: "The Bandipora administration declared Gurez out of bounds for tourists on 10 November 2026, and the valley has had deadly avalanches since. The road over Razdan Pass is shut by snow.",
+    text: "The Bandipora administration declared Gurez out of bounds for tourists on 10 November, and the valley has had deadly avalanches since. The road over Razdan Pass is shut by snow.",
     instead: "Plan Gurez for summer, after the road reopens.",
     snow: true,
   },
   {
     name: "Doodhpathri",
     match: /doodhpathri/,
-    text: "Visitors were asked to stay away from 4 September 2026 until further orders, and it was still reported closed in December 2026. We found no reopening order.",
+    text: "Visitors were asked to stay away from 4 September until further orders, and it was still reported closed in December. We found no reopening order.",
     instead: "For snow, plan Gulmarg instead and check the weather alert first.",
   },
   {
     name: "Yusmarg",
     match: /yusmarg/,
-    text: "It has been shut to tourists since 4 September 2026 and was still reported closed in December 2026. We found no reopening order.",
+    text: "It has been shut to tourists since 4 September and was still reported closed in December. We found no reopening order.",
     instead: "Pahalgam town and Betaab Valley, which are not on the closed list, offer similar meadows and forest.",
   },
   {
     name: "Chandanwari",
     match: /chandanwari/,
-    text: `Chandanwari ${LISTED}. That order ran to 31 December 2026. On 1 January 2027 we found no renewal and no reopening notice, so treat it as closed.`,
+    text: `Chandanwari ${LISTED}. That order ran to 31 December. On 1 January 2027 we found no renewal and no reopening notice, so treat it as closed.`,
     instead: "Betaab Valley and Aru Valley, both by Pahalgam union taxi, are not on the list.",
   },
   {
@@ -119,7 +119,7 @@ export const PLACE_STATUS: PlaceStatus[] = [
   {
     name: "Daksum",
     match: /daksum/,
-    text: `Daksum ${LISTED}. That order ran to 31 December 2026. On 1 January 2027 we found no renewal and no reopening notice, so treat it as closed.`,
+    text: `Daksum ${LISTED}. That order ran to 31 December. On 1 January 2027 we found no renewal and no reopening notice, so treat it as closed.`,
     instead: "Kokernag, Verinag and Achabal gardens in south Kashmir are not on the list.",
   },
 ];

@@ -157,13 +157,13 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
     destination: "kashmir",
     date: "2026-11-03",
     intro:
-      "The main tourist circuit of Kashmir, Srinagar, Gulmarg, Sonamarg and Pahalgam town, is open and receiving visitors, with a heavy and visible security presence. Most trips are uneventful, and day-to-day risks are the same as in any mountain region: roads, weather, altitude and overcharging. But Kashmir is not risk free, and an honest answer has to include the 22 April 2025 attack at Baisaran meadow near Pahalgam, in which 26 people, mostly tourists, were killed. After it, about half of the valley's tourist destinations were closed for a security review and have reopened in phases. Some, including Baisaran itself, were still closed in late 2026. This guide explains what is open, what is not, and how to plan a trip sensibly.",
+      "The main tourist circuit of Kashmir, Srinagar, Gulmarg, Sonamarg and Pahalgam town, is open and receiving visitors, with a heavy and visible security presence. Most trips are uneventful, and day-to-day risks are the same as in any mountain region: roads, weather, altitude and overcharging. But Kashmir is not risk free, and an honest answer has to include the 22 April 2025 attack at Baisaran meadow near Pahalgam, in which 26 people, mostly tourists, were killed. After it, about half of the valley's tourist destinations were closed for a security review and have reopened in phases. Some, including Baisaran itself, were still closed late last year. This guide explains what is open, what is not, and how to plan a trip sensibly.",
     sections: [
       {
         h: "The short answer",
         list: [
           "Srinagar, Gulmarg, Sonamarg and Pahalgam town: open, busy with domestic tourists, and heavily guarded.",
-          "Many smaller destinations that closed after April 2025 have reopened, including Aru Valley, Betaab Valley, Kokernag, Verinag and the Tulip Garden. Doodhpathri and Yusmarg reopened in February 2026 but have been shut again since 4 September.",
+          "Many smaller destinations that closed after April 2025 have reopened, including Aru Valley, Betaab Valley, Kokernag, Verinag and the Tulip Garden. Doodhpathri and Yusmarg reopened in February last year but have been shut again since 4 September.",
           "Some sites remain closed, including Baisaran meadow above Pahalgam. Status changes, so check before you go.",
           "Most visitors face the same practical risks as anywhere in the Himalaya: icy roads, landslides, flight delays and touts.",
           "Several foreign governments, including the US and the UK, advise against travel to parts or all of Jammu and Kashmir. Foreign visitors should read their own government's advice, which can also affect travel insurance.",
@@ -173,7 +173,7 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
         h: "What happened in April 2025, and what changed",
         p: [
           "On 22 April 2025, militants attacked tourists at Baisaran, a meadow above Pahalgam reached by pony or on foot. Twenty-six people were killed. It was the deadliest attack on civilians in the valley in many years, and it hit tourism hard in the months that followed.",
-          "The administration responded by closing around 48 tourist destinations, mostly smaller meadows and trekking areas, while it reviewed security. They were reopened in phases from mid 2025. In February 2026, another 14 sites were reopened, bringing the reported total of reopened destinations to 42, and the Chief Minister said the remaining sites would reopen by May 2026. That target was not fully met: Baisaran was still on the Anantnag district list of closed destinations in July 2026.",
+          "The administration responded by closing around 48 tourist destinations, mostly smaller meadows and trekking areas, while it reviewed security. They were reopened in phases from mid 2025. In February last year, another 14 sites were reopened, bringing the reported total of reopened destinations to 42, and the Chief Minister said the remaining sites would reopen by May last year. That target was not fully met: Baisaran was still on the Anantnag district list of closed destinations in July last year.",
           "On the ground, the change you will notice is more security: checkpoints on highways, armed personnel at major tourist spots and stricter checks at entry points. Most travellers find this reassuring rather than intrusive.",
         ],
       },
@@ -184,9 +184,9 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
         ],
         list: [
           "Open (main circuit): Srinagar and all its gardens, Dal and Nigeen lakes, Gulmarg and the Gondola, Sonamarg and Thajiwas, Pahalgam town, Betaab Valley and Aru Valley.",
-          "Reopened in 2025 and 2026: Aru Valley, Betaab Valley, Kokernag, Verinag, the Tulip Garden in Srinagar and a number of smaller parks and meadows.",
+          "Reopened since mid 2025: Aru Valley, Betaab Valley, Kokernag, Verinag, the Tulip Garden in Srinagar and a number of smaller parks and meadows.",
           "Seasonal: Gurez reopens after snow clearance on Razdan Pass, usually in spring.",
-          "Closed in late 2026: Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top, Tosamaidan, Doodhpathri and Yusmarg. Some trek routes also need permission or are restricted.",
+          "Closed late last year: Baisaran, Chandanwari, Aharbal, Bangus, Daksum, Sinthan Top, Tosamaidan, Doodhpathri and Yusmarg. Some trek routes also need permission or are restricted.",
           "Always restricted: areas close to the Line of Control need permits or are off limits, whatever the security situation.",
         ],
       },
@@ -247,11 +247,11 @@ export const KASHMIR_PLANNING_DEEP: BlogPost[] = [
       },
       {
         q: "Is Pahalgam safe after the 2025 attack?",
-        a: "Pahalgam town, Betaab Valley and Aru Valley are open to tourists with heavy security. Baisaran meadow, where the attack happened, was still closed in late 2026.",
+        a: "Pahalgam town, Betaab Valley and Aru Valley are open to tourists with heavy security. Baisaran meadow, where the attack happened, was still closed late last year.",
       },
       {
         q: "Is Baisaran Valley open?",
-        a: "No. Baisaran was on the Anantnag district list of closed tourist destinations in July 2026, and no reopening order had been reported by late 2026. Ask locally for the current status.",
+        a: "No. Baisaran was on the Anantnag district list of closed tourist destinations in July last year, and no reopening order had been reported by late last year. Ask locally for the current status.",
       },
       {
         q: "Is Gulmarg safe?",

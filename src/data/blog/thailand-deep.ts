@@ -119,7 +119,7 @@ export const THAILAND_UPGRADES: Record<string, Pick<BlogPost, "intro" | "section
       p("Thailand", "Bangkok and Pattaya, or Phuket and Krabi, are about 3 to 4.5 hours from Indian metros. Indians have had visa-free entry in recent years, with arrivals completing the Thailand Digital Arrival Card online. Good for beaches, temples, shopping and nightlife."),
       p("Dubai (UAE)", "Dubai is about 3 to 4 hours from most Indian cities, with the Burj Khalifa, desert safaris, malls and theme parks. Indians usually need a pre-arranged visa, with visa on arrival for some travellers holding certain other visas or residence permits. Best from November to March."),
       p("Singapore", "Singapore, about 4 to 5.5 hours away, suits families with Sentosa, Universal Studios, Gardens by the Bay and the Night Safari. Indians need a visa, usually applied for through authorised agents."),
-      p("Malaysia", "Kuala Lumpur, Langkawi and Penang are about 4 to 5 hours away. Visa-free entry for Indians ended on 31 December 2026, so a visa is needed before travel from 1 January 2027, along with a free online arrival card."),
+      p("Malaysia", "Kuala Lumpur, Langkawi and Penang are about 4 to 5 hours away. Visa-free entry for Indians ended on 31 December, so a visa is needed before travel from 1 January 2027, along with a free online arrival card."),
       p("Bali, Indonesia", "Bali, about 6 to 8 hours with connections, offers temples, rice terraces, beaches and villas. Indians can use visa on arrival or an e-visa on arrival."),
       p("Sri Lanka", "Sri Lanka is a short flight from Chennai, Bengaluru and other cities, with beaches, tea country and the Ramayana trail. Indians apply for an Electronic Travel Authorisation, which has been free in some periods."),
       p("Vietnam", "Vietnam, with direct flights to Hanoi and Ho Chi Minh City, offers Ha Long Bay, Hoi An and great food. Indians apply for an e-visa online."),
@@ -135,7 +135,7 @@ export const THAILAND_UPGRADES: Record<string, Pick<BlogPost, "intro" | "section
       { h: "Getting quotes", p: [QUOTE] },
     ],
     faqs: [
-      { q: "Which countries can Indians visit without a visa?", a: "Nepal and Bhutan need no visa. Thailand has allowed short visa-free stays in recent years; check the current rule. Malaysia's visa-free entry for Indians ended on 31 December 2026." },
+      { q: "Which countries can Indians visit without a visa?", a: "Nepal and Bhutan need no visa. Thailand has allowed short visa-free stays in recent years; check the current rule. Malaysia's visa-free entry for Indians ended on 31 December." },
       { q: "Which is the cheapest international trip from India?", a: "Nepal, Thailand and Vietnam usually offer good value." },
       { q: "Which country is best for a 5-day trip from India?", a: "Thailand, Dubai or Singapore, depending on your interests." },
       { q: "Do Indians get visa on arrival in the Maldives?", a: "Yes, a free visa on arrival with a confirmed booking." },

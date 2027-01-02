@@ -139,7 +139,7 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
       ] },
       { h: "Where are the saffron fields?", p: ["Around Pampore, Dussu, Khrew and Lethpora, on the raised, dry plateaus called karewas. In the flowering weeks you can see purple patches from the highway. Fields bloom unevenly, and a flower opens for only a day or so before it is picked, so ask locally which village is in flower that morning."] },
       { h: "What time of day should you go?", p: ["Early. Families begin to pick soon after sunrise, before the flowers wilt. By noon much of the day's bloom is in baskets. If you reach Pampore by 8 am you see the field, the picking and later the separation of the red threads by hand in the houses."] },
-      { h: "A fair warning about recent seasons", p: ["Saffron growers reported very poor flowering in both 2025 and 2026, and blame dry weather. In a weak year you may find only a few flowers in a large brown field. Go for the farming and the story, not for a carpet of purple, and do not let anyone promise you one."] },
+      { h: "A fair warning about recent seasons", p: ["Saffron growers reported very poor flowering in the last two autumns, and blame dry weather. In a weak year you may find only a few flowers in a large brown field. Go for the farming and the story, not for a carpet of purple, and do not let anyone promise you one."] },
       { h: "Where to see apple orchards", list: [
         "Shopian: the best-known apple district in the south, about 50 km from Srinagar.",
         "Pulwama and Anantnag: orchards beside the road to Pahalgam.",
@@ -184,7 +184,7 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
     destination: "kashmir",
     date: DATE,
     intro:
-      "Winter is the main season for bird watching in Kashmir. From about November to February, hundreds of thousands of ducks, geese and coots rest on the valley's wetlands, and Hokersar near Srinagar held an estimated 2 lakh birds in December 2026. Hygam, Shallabugh and Wular Lake are the other big sites. From May to July attention shifts to the forests of Dachigam and Pahalgam, for breeding songbirds. Early morning, with binoculars and a local guide, is the way to do either.",
+      "Winter is the main season for bird watching in Kashmir. From about November to February, hundreds of thousands of ducks, geese and coots rest on the valley's wetlands, and Hokersar near Srinagar held an estimated 2 lakh birds in December. Hygam, Shallabugh and Wular Lake are the other big sites. From May to July attention shifts to the forests of Dachigam and Pahalgam, for breeding songbirds. Early morning, with binoculars and a local guide, is the way to do either.",
     sections: [
       { h: "Best places for winter birds", list: [
         "Hokersar: about 10 km from Srinagar, the easiest to reach.",
@@ -225,7 +225,7 @@ export const STAYPATTERN_GAPS_3: BlogPost[] = [
         "ID, as wetlands and forests have checks.",
         "A field guide or an offline bird app, since phone signals can be weak at the wetlands.",
       ] },
-      { h: "Watching without harm", p: ["Stay on the bunds and paths, keep your voice low and never ask a boatman to make a flock fly for a photograph. Each take-off costs the birds energy they need in freezing weather. Shooting waterfowl is illegal, and wildlife officials seized punt guns at Wular in December 2026. If you hear shots or see nets, tell the wildlife department."] },
+      { h: "Watching without harm", p: ["Stay on the bunds and paths, keep your voice low and never ask a boatman to make a flock fly for a photograph. Each take-off costs the birds energy they need in freezing weather. Shooting waterfowl is illegal, and wildlife officials seized punt guns at Wular in December. If you hear shots or see nets, tell the wildlife department."] },
     ],
     faqs: [
       { q: "What is the best time for bird watching in Kashmir?", a: "December to mid-February for waterfowl on the wetlands, and May to July for forest birds." },

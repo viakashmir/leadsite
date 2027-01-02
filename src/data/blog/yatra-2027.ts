@@ -10,11 +10,11 @@ const PORTAL = { label: "Uttarakhand Tourist Care: yatra registration portal", u
 const BKTC = { label: "Badrinath Kedarnath Temple Committee", url: "https://badrinath-kedarnath.gov.in/" };
 const RUDRAPRAYAG = { label: "Rudraprayag district administration: Kedarnath Yatra", url: "https://rudraprayag.gov.in/kedarnath-yatra-2/" };
 const ETV = {
-  label: "ETV Bharat: Char Dham Yatra 2026 begins, phone ban at Kedarnath, 21 April 2026",
+  label: "ETV Bharat: Char Dham Yatra begins, phone ban at Kedarnath, 21 April",
   url: "https://www.etvbharat.com/en/bharat/char-dham-yatra-2026-begins-complete-ban-on-mobile-phones-in-kedarnath-smart-monitoring-and-tight-security-in-place-enn26042103861",
 };
 const OUTLOOK = {
-  label: "Outlook Traveller: Char Dham Yatra 2026 rules, registration and safety, 21 April 2026",
+  label: "Outlook Traveller: Char Dham Yatra rules, registration and safety, 21 April",
   url: "https://www.outlooktraveller.com/News/char-dham-yatra-2026-new-rules-registration-and-safety-guidelines-explained",
 };
 
@@ -30,20 +30,20 @@ export const YATRA_2027: BlogPost[] = [
     checked: CHECKED,
     sources: [BKTC, PORTAL, ETV, OUTLOOK],
     intro:
-      "No official Char Dham opening date for 2027 had been announced as of 1 January 2027. Gangotri and Yamunotri traditionally open on Akshaya Tritiya, which falls on 9 May 2027. Badrinath's date is normally declared on Basant Panchami, 11 February 2027, and Kedarnath's on Maha Shivratri, 6 March 2027. Expect all four temples to be open by about mid-May, which is later than in 2026.",
+      "No official Char Dham opening date for 2027 had been announced as of 1 January 2027. Gangotri and Yamunotri traditionally open on Akshaya Tritiya, which falls on 9 May 2027. Badrinath's date is normally declared on Basant Panchami, 11 February 2027, and Kedarnath's on Maha Shivratri, 6 March 2027. Expect all four temples to be open by about mid-May, which is later than last year.",
     keyFacts: [
       { label: "Yamunotri and Gangotri", value: "Expected 9 May 2027 (Akshaya Tritiya)" },
       { label: "Kedarnath", value: "Date normally declared on 6 March 2027 (Maha Shivratri)" },
       { label: "Badrinath", value: "Date normally declared on 11 February 2027 (Basant Panchami)" },
-      { label: "2026 openings", value: "19 April, 22 April and 23 April" },
+      { label: "Last year's openings", value: "19 April, 22 April and 23 April" },
       { label: "Closing", value: "Around Diwali and Bhai Dooj; Badrinath a few days later" },
     ],
     sections: [
       {
-        h: "Why the 2027 season is likely to start later than 2026",
+        h: "Why the 2027 season is likely to start later than last year",
         p: [
-          "The temples follow the Hindu lunar calendar, so the opening moves by up to about three weeks each year. In 2026 Akshaya Tritiya fell on 19 April, and Yamunotri and Gangotri opened that day. In 2027 it falls on 9 May.",
-          "That matters for your leave. A family that travelled in the last week of April in 2026 would find the temples closed in the same week of 2027. If your school holidays start in mid-May, the 2027 calendar suits you well.",
+          "The temples follow the Hindu lunar calendar, so the opening moves by up to about three weeks each year. Last year Akshaya Tritiya fell on 19 April, and Yamunotri and Gangotri opened that day. In 2027 it falls on 9 May.",
+          "That matters for your leave. A family that travelled in the last week of April last year would find the temples closed in the same week of 2027. If your school holidays start in mid-May, the 2027 calendar suits you well.",
         ],
       },
       {
@@ -56,9 +56,9 @@ export const YATRA_2027: BlogPost[] = [
         ],
       },
       {
-        h: "What happened in 2026",
+        h: "What happened last year",
         p: [
-          "Yamunotri and Gangotri opened on 19 April 2026. Kedarnath followed on 22 April at 8 am, and Badrinath on 23 April at 6.15 am. More than 19,000 people visited the first two shrines in the first two days, which shows how busy the opening week gets.",
+          "Yamunotri and Gangotri opened on 19 April last year. Kedarnath followed on 22 April at 8 am, and Badrinath on 23 April at 6.15 am. More than 19,000 people visited the first two shrines in the first two days, which shows how busy the opening week gets.",
           "The temple committee's website now marks both Kedarnath and Badrinath as closed for the winter.",
         ],
       },
@@ -75,7 +75,7 @@ export const YATRA_2027: BlogPost[] = [
           "January and February: choose your month, your group and your starting city. Compare quotes, but keep dates flexible.",
           "After 11 February: Badrinath's date should be known.",
           "After 6 March: Kedarnath's date should be known. This is the time to fix hotels near the temple, which are few.",
-          "Once registration opens: register every traveller. In 2026 it was reported to have opened in early March.",
+          "Once registration opens: register every traveller. Last year it was reported to have opened in early March.",
           "Before you pay any advance: ask what happens if the opening date moves or the road closes.",
         ],
       },
@@ -104,7 +104,7 @@ export const YATRA_2027: BlogPost[] = [
     ],
     faqs: [
       { q: "What is the opening date of Kedarnath in 2027?", a: "It had not been announced as of 1 January 2027. The date is normally declared on Maha Shivratri, which is 6 March 2027." },
-      { q: "What is the opening date of Badrinath in 2027?", a: "It is normally declared on Basant Panchami, 11 February 2027. In 2026 the temple opened on 23 April." },
+      { q: "What is the opening date of Badrinath in 2027?", a: "It is normally declared on Basant Panchami, 11 February 2027. Last year the temple opened on 23 April." },
       { q: "When is Akshaya Tritiya in 2027?", a: "On 9 May 2027. Yamunotri and Gangotri traditionally open on this day." },
       { q: "Can I do the Char Dham Yatra in April 2027?", a: "It is unlikely. With Akshaya Tritiya on 9 May, all four temples are expected to be closed in April." },
       { q: "When does the Char Dham Yatra end in 2027?", a: "Around Diwali and Bhai Dooj at the end of October for Gangotri, Yamunotri and Kedarnath. Badrinath usually closes around mid-November." },
@@ -155,7 +155,7 @@ export const YATRA_2027: BlogPost[] = [
       {
         h: "When registration opens for 2027",
         p: [
-          "No opening day for 2027 registration had been published when we checked on 1 January 2027. In 2026 it was reported to have opened in early March, about six weeks before the first temples. In 2027 the temples are expected to open later, so watch the portal from the start of March.",
+          "No opening day for 2027 registration had been published when we checked on 1 January 2027. Last year it was reported to have opened in early March, about six weeks before the first temples. In 2027 the temples are expected to open later, so watch the portal from the start of March.",
           "Register as soon as your dates are firm. Pilgrim numbers are managed each day, and popular days in May and June are the first to fill.",
         ],
       },
@@ -305,7 +305,7 @@ export const YATRA_2027: BlogPost[] = [
           "Register every traveller for both shrines on the official portal. It is free.",
           "Book the Kedarnath night first. It is the hardest room to find.",
           "Keep one spare day from July to mid-September.",
-          "Do not plan any night driving. In 2026, vehicles were stopped on hill roads from 10 pm to 4 am.",
+          "Do not plan any night driving. Last year, vehicles were stopped on hill roads from 10 pm to 4 am.",
           "Carry cash, as card machines and ATMs are unreliable beyond Guptkashi and Joshimath.",
         ],
       },
@@ -480,7 +480,7 @@ export const YATRA_2027: BlogPost[] = [
         h: "Rules on ID, seats and weight",
         list: [
           "The name and ID on the ticket must match the person who flies. Tickets cannot be passed to someone else.",
-          "In 2026, guides reported a limit of two tickets for each account, with up to six passengers on each. Check the current limit when you book.",
+          "Last year, guides reported a limit of two tickets for each account, with up to six passengers on each. Check the current limit when you book.",
           "Every passenger is weighed. Heavier passengers may pay extra, and the pilot decides how people are seated.",
           "Carry only a small bag. Large luggage stays at your hotel.",
           "Tell the staff about pregnancy, recent surgery, or heart and lung conditions, and ask your doctor before you book.",
@@ -514,7 +514,7 @@ export const YATRA_2027: BlogPost[] = [
         h: "After you land at Kedarnath",
         p: [
           "You land at about 3,586 m within minutes, without the slow climb that helps the body adjust. Walk slowly, drink water and sit down if you feel dizzy. People who flew up sometimes feel the height more than those who walked.",
-          "The temple is a short walk from the helipad. If your return slot is the same day, keep enough time for the queue. Phones were banned inside the temple premises in 2026, so use the lockers.",
+          "The temple is a short walk from the helipad. If your return slot is the same day, keep enough time for the queue. Phones were banned inside the temple premises last year, so use the lockers.",
         ],
       },
       {
@@ -667,7 +667,7 @@ export const YATRA_2027: BlogPost[] = [
       {
         h: "Start with a doctor, not a travel plan",
         p: [
-          "The temple committee warns that pilgrims can face extreme cold, low humidity, strong sunlight, and reduced air and oxygen pressure. These affect older people more. Book a check-up four to six weeks ahead, and ask directly whether your parent should sleep above 3,000 m.",
+          "In May last year Uttarakhand's Chief Secretary said that pilgrims above 60, and people who are ill, should be advised to avoid the yatra. Take that seriously before you decide. The temple committee also warns that pilgrims can face extreme cold, low humidity, strong sunlight, and reduced air and oxygen pressure. These affect older people more. Book a check-up four to six weeks ahead, and ask directly whether your parent should sleep above 3,000 m.",
           "Ask about heart disease, high blood pressure, asthma, diabetes, kidney trouble, recent surgery and blood thinners. If the doctor advises against Kedarnath, accept it and plan Badrinath or Haridwar. They are real pilgrimages too.",
         ],
       },
@@ -835,7 +835,7 @@ export const YATRA_2027: BlogPost[] = [
       {
         h: "Why hill distances take so long",
         p: [
-          "A map may show 200 km, but hill traffic moves at 20 to 30 km an hour. Add tea stops, road work, convoys and police checks. In 2026, vehicles were stopped on the yatra roads from 10 pm to 4 am, so a late start can leave you short of your hotel.",
+          "A map may show 200 km, but hill traffic moves at 20 to 30 km an hour. Add tea stops, road work, convoys and police checks. Last year, vehicles were stopped on the yatra roads from 10 pm to 4 am, so a late start can leave you short of your hotel.",
           "As a rule, plan no more than 200 km a day, and arrive by 5 pm.",
         ],
       },

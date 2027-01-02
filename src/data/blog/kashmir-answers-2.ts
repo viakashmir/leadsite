@@ -168,7 +168,7 @@ export const KASHMIR_ANSWERS_2: BlogPost[] = [
       {
         h: "Which beats should you avoid for now?",
         p: [
-          "Some trout waters lie in areas closed to tourists. Aharbal is on Kulgam district's closed list, and the Dachigam area is on the official list of closed destinations dated 7 July 2026. The Doodhganga and the streams above it start near Yusmarg, which has been shut since September 2026. A fishing permit does not override a closure, so ask the department about the exact beat before you pay.",
+          "Some trout waters lie in areas closed to tourists. Aharbal is on Kulgam district's closed list, and the Dachigam area is on the official list of closed destinations dated 7 July last year. The Doodhganga and the streams above it start near Yusmarg, which has been shut since September. A fishing permit does not override a closure, so ask the department about the exact beat before you pay.",
         ],
       },
       {
@@ -302,7 +302,7 @@ export const KASHMIR_ANSWERS_2: BlogPost[] = [
       {
         h: "Litter and plastic rules",
         p: [
-          "Polythene bags are banned at the resorts. In February 2026 the Pahalgam authority declared its riverbanks, forests, markets and tourist spots polythene-free, with a fine of Rs 2,000 for littering or dumping banned plastic. Carry a cloth bag and a refillable bottle, and take wrappers back to the hotel. Ponies, dogs and trout live with whatever is left behind.",
+          "Polythene bags are banned at the resorts. In February last year the Pahalgam authority declared its riverbanks, forests, markets and tourist spots polythene-free, with a fine of Rs 2,000 for littering or dumping banned plastic. Carry a cloth bag and a refillable bottle, and take wrappers back to the hotel. Ponies, dogs and trout live with whatever is left behind.",
         ],
       },
       {
@@ -454,11 +454,11 @@ export const KASHMIR_ANSWERS_2: BlogPost[] = [
       { label: "Easiest stop", value: "Awantipora temples, on the Srinagar to Pahalgam road, 9th century" },
       { label: "Best setting", value: "Naranag, Ganderbal district, below the Harmukh range" },
       { label: "Living shrines", value: "Kheer Bhawani, Shankaracharya and Mattan" },
-      { label: "Closed for now", value: "Burzahom and the Harwan Buddhist site (official list, 7 July 2026)" },
+      { label: "Closed for now", value: "Burzahom and the Harwan Buddhist site (official list, 7 July last year)" },
     ],
     sources: [
       { label: "Incredible India: Martand Sun Temple", url: "https://incredibleindia.gov.in/en/jammu-and-kashmir/anantnag/martand-sun-temple" },
-      { label: "Anantnag district: closed tourist destinations as on 7 July 2026", url: "https://anantnag.nic.in/notice/details-of-closed-tourist-destinations-in-district-anantnag-as-on-07-07-2026/" },
+      { label: "Anantnag district: closed tourist destinations as on 7 July last year", url: "https://anantnag.nic.in/notice/details-of-closed-tourist-destinations-in-district-anantnag-as-on-07-07-2026/" },
     ],
     sections: [
       {
@@ -504,7 +504,7 @@ export const KASHMIR_ANSWERS_2: BlogPost[] = [
       {
         h: "Which sites are closed at the moment?",
         p: [
-          "The official list of closed tourist destinations dated 7 July 2026 includes the prehistoric site at Burzahom and the Buddhist monastery at Harwan, both on the edge of Srinagar. Martand, Awantipora, Naranag and Parihaspora are not on that list. The Anantnag notice ran to 31 December 2026, and we found no reopening notice on 1 January 2027, so ask your driver or the Tourist Reception Centre before a special trip.",
+          "The official list of closed tourist destinations dated 7 July last year includes the prehistoric site at Burzahom and the Buddhist monastery at Harwan, both on the edge of Srinagar. Martand, Awantipora, Naranag and Parihaspora are not on that list. The Anantnag notice ran to 31 December, and we found no reopening notice on 1 January 2027, so ask your driver or the Tourist Reception Centre before a special trip.",
         ],
       },
       {
@@ -533,7 +533,7 @@ export const KASHMIR_ANSWERS_2: BlogPost[] = [
     faqs: [
       { q: "Who built the Martand Sun Temple?", a: "King Lalitaditya Muktapida of the Karkota dynasty, in the 8th century." },
       { q: "How far is the Martand Sun Temple from Srinagar?", a: "About 65 km, roughly two hours by road through Awantipora and Anantnag. It is a short detour from the road to Pahalgam." },
-      { q: "Is the Martand temple open to visitors?", a: "Yes, it was not on the official list of closed destinations dated 7 July 2026. Visit in daylight and check locally before a special trip." },
+      { q: "Is the Martand temple open to visitors?", a: "Yes, it was not on the official list of closed destinations dated 7 July last year. Visit in daylight and check locally before a special trip." },
       { q: "Which temple is on the way from Srinagar to Pahalgam?", a: "The Awantipora temples stand beside the main road about 30 km from Srinagar. Martand is a short detour near Anantnag." },
       { q: "When does the fair at Kheer Bhawani take place?", a: "On Zyeth Ashtami, which falls in May or June. Thousands of Kashmiri Pandits gather at Tulmulla in Ganderbal district." },
     ],

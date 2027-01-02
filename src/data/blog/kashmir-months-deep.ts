@@ -19,7 +19,7 @@ export const KASHMIR_MONTHS_DEEP: BlogPost[] = [
     destination: "kashmir",
     date: "2026-11-08",
     intro:
-      "March is the month Kashmir turns from winter to spring. Srinagar warms to about 12 to 16°C by day with cold nights around 2 to 5°C and frequent showers, while Gulmarg still has a thick snow cover and fresh snowfall is possible early in the month. The almond trees of Badamwari blossom in the first half of March, and the Indira Gandhi Memorial Tulip Garden opens in mid to late March: it opened on 16 March in 2026 and on 26 March in 2025. March gives you snow and spring in a single trip, with fewer crowds and lower hotel rates than April and May.",
+      "March is the month Kashmir turns from winter to spring. Srinagar warms to about 12 to 16°C by day with cold nights around 2 to 5°C and frequent showers, while Gulmarg still has a thick snow cover and fresh snowfall is possible early in the month. The almond trees of Badamwari blossom in the first half of March, and the Indira Gandhi Memorial Tulip Garden opens in mid to late March: it opened on 16 March last year and on 26 March in 2025. March gives you snow and spring in a single trip, with fewer crowds and lower hotel rates than April and May.",
     sections: [
       {
         h: "Kashmir weather and temperature in March",
@@ -82,7 +82,7 @@ export const KASHMIR_MONTHS_DEEP: BlogPost[] = [
       { q: "Is March a good month to visit Kashmir?", a: "Yes. You get snow in Gulmarg, almond blossom and the start of tulip season in Srinagar, with fewer crowds than April and May." },
       { q: "What is the temperature in Kashmir in March?", a: "Srinagar is about 12 to 16°C by day and 2 to 5°C at night; Gulmarg stays below 8°C by day with sub-zero nights." },
       { q: "Is there snowfall in Kashmir in March?", a: "Fresh snowfall is possible in Gulmarg and the high valleys early in March; Srinagar rarely gets snow this late." },
-      { q: "When does the Tulip Garden open in March?", a: "In mid to late March: 16 March in 2026 and 26 March in 2025. The exact date is announced each year by the Floriculture Department." },
+      { q: "When does the Tulip Garden open in March?", a: "In mid to late March: 16 March last year and 26 March in 2025. The exact date is announced each year by the Floriculture Department." },
       { q: "Which places to visit in Kashmir in March?", a: "Gulmarg for snow, Srinagar's Badamwari and Mughal gardens, the Tulip Garden once open, and Pahalgam's Betaab Valley." },
     ],
   },

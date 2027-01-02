@@ -1,6 +1,8 @@
 // Corrections to written copy that lives in the database, applied when it is
 // read. A fact that changes can be fixed here with a normal deploy, without
 // touching production data. The matching seed files carry the same new text.
+import { withoutPastYear } from "@/lib/past-year";
+
 export const CONTENT_CORRECTIONS: [from: string, to: string][] = [
   ["Places open and closed in 2026", "Places open and closed now"],
   [
@@ -29,7 +31,7 @@ export function correctContent<T>(value: T): T {
   if (typeof value === "string") {
     let s: string = value;
     for (const [from, to] of CONTENT_CORRECTIONS) if (s.includes(from)) s = s.replaceAll(from, to);
-    return s as T;
+    return withoutPastYear(s) as T;
   }
   if (Array.isArray(value)) return value.map(correctContent) as T;
   if (value && typeof value === "object")

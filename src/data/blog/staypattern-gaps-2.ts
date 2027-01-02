@@ -26,7 +26,7 @@ export const STAYPATTERN_GAPS_2: BlogPost[] = [
           "26407 at 10.30 am, arrives 3.10 pm: best after an overnight train. Time for a sunset shikara in summer. Not on Wednesday.",
           "26403 at 1.20 pm, arrives 6.05 pm: best after a morning flight to Jammu. You arrive after dark in winter. Not on Wednesday.",
         ],
-        p: ["If your travel day is a Wednesday, only the 6.20 am train runs from Jammu. Timings are from the December 2026 timetable, so confirm them on IRCTC or NTES."],
+        p: ["If your travel day is a Wednesday, only the 6.20 am train runs from Jammu. Timings are from the December timetable, so confirm them on IRCTC or NTES."],
       },
       {
         h: "5 day Kashmir plan by train",

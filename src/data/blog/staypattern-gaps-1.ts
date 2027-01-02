@@ -108,7 +108,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     ],
     faqs: [
       { q: "What does Chillai Kalan mean?", a: "Chillai Kalan is the harshest 40-day stretch of the Kashmir winter. It starts on 21 December and ends around 30 January. The name is Persian and means the big forty." },
-      { q: "When does Chillai Kalan 2026-27 end?", a: "It began on 21 December 2026 and ends around 30 January 2027. Some calendars count to 31 January. Chillai Khurd, the 20-day phase, follows it." },
+      { q: "When does Chillai Kalan end this winter?", a: "It began on 21 December and ends around 30 January 2027. Some calendars count to 31 January. Chillai Khurd, the 20-day phase, follows it." },
       { q: "What is the difference between Chillai Kalan, Chillai Khurd and Chillai Bachha?", a: "Chillai Kalan is the first 40 days and the coldest. Chillai Khurd is the next 20 days, a little milder. Chillai Bachha is the last 10 days, ending around 1 March." },
       { q: "Is it safe to travel to Kashmir during Chillai Kalan?", a: "The cold itself is manageable with proper layers and a heated hotel. The practical risks are icy roads, flight delays and unsafe room heaters. Use a car with chains, keep a spare day and do not sleep with a kangri or gas heater burning." },
       { q: "Is Chillai Kalan a good time for a honeymoon?", a: "Yes for couples who want snow and quiet. Book two nights in Gulmarg and a centrally heated room, and take the shikara ride in the early afternoon." },
@@ -129,7 +129,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     city: "gulmarg",
     date: DATE,
     intro:
-      "A chained car in Kashmir is a normal taxi with anti-skid chains fitted on its driving wheels so it can grip snow and ice. You need one mainly for the last 13 km from Tangmarg to Gulmarg. When it snows, the Sub-Divisional Magistrate of Gulmarg orders chains for all vehicles on that road, and police at Tangmarg turn back cars without them. Orders of this kind were issued on 30 December 2025 and 16 January 2026. Srinagar city and the road up to Tangmarg rarely need chains except during heavy snowfall.",
+      "A chained car in Kashmir is a normal taxi with anti-skid chains fitted on its driving wheels so it can grip snow and ice. You need one mainly for the last 13 km from Tangmarg to Gulmarg. When it snows, the Sub-Divisional Magistrate of Gulmarg orders chains for all vehicles on that road, and police at Tangmarg turn back cars without them. Orders of this kind were issued on 30 December 2025 and 16 January last year. Srinagar city and the road up to Tangmarg rarely need chains except during heavy snowfall.",
     sections: [
       {
         h: "When are anti-skid snow chains compulsory for Gulmarg?",
@@ -204,7 +204,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     faqs: [
       { q: "What is a chained car in Kashmir?", a: "It is a taxi or private car with metal anti-skid chains fitted on the driving wheels. The links bite into snow and ice where rubber slips. Local drivers use the phrase for any car ready for the Gulmarg road." },
       { q: "Do I need a chained car for Srinagar sightseeing?", a: "Usually not. City roads and the Boulevard are cleared first. Chains matter in Srinagar only during heavy snowfall and for a few hours after it." },
-      { q: "Is a 4x4 allowed to Gulmarg without chains?", a: "It depends on the order in force. The December 2023 order accepted either a 4x4 or chains. The January 2026 order asked for chains on all vehicles. Carry chains even in a 4x4." },
+      { q: "Is a 4x4 allowed to Gulmarg without chains?", a: "It depends on the order in force. The December 2023 order accepted either a 4x4 or chains. The order of January last year asked for chains on all vehicles. Carry chains even in a 4x4." },
       { q: "Can a tempo traveller go to Gulmarg in snow?", a: "Often not. Past winter orders limited the road to light vehicles with up to 10 seats or stopped heavy vehicles. Groups usually leave the tempo at Tangmarg and go up in smaller chained cars." },
       { q: "Does my Kashmir package include snow chains?", a: "Not always. Ask for a line in the quote that says chains or a local transfer from Tangmarg are included. If it is missing, treat it as an extra you may have to pay on the day." },
       { q: "How long does it take to fit snow chains?", a: "About 10 to 15 minutes for a pair when the driver has done it before. Removing them is quicker." },
@@ -222,7 +222,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     destination: "kashmir",
     date: DATE,
     intro:
-      "Check the Jammu to Srinagar highway (NH-44) the evening before you travel and again on the morning itself. J&K Traffic Police publish a plan every evening for the next day on their X and Facebook pages, and the traffic helpline is 103. The plan for 23 December 2026 allowed cars in both directions, subject to weather. The stretch that causes most delays is Ramban to Banihal. Police advise travelling it in daylight only, because of falling stones, landslides and construction. If you cannot risk a delay, the Vande Bharat train now runs from Jammu Tawi to Srinagar in under five hours.",
+      "Check the Jammu to Srinagar highway (NH-44) the evening before you travel and again on the morning itself. J&K Traffic Police publish a plan every evening for the next day on their X and Facebook pages, and the traffic helpline is 103. The plan for 23 December allowed cars in both directions, subject to weather. The stretch that causes most delays is Ramban to Banihal. Police advise travelling it in daylight only, because of falling stones, landslides and construction. If you cannot risk a delay, the Vande Bharat train now runs from Jammu Tawi to Srinagar in under five hours.",
     sections: [
       {
         h: "How to check NH-44 status in five minutes",
@@ -250,7 +250,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
         h: "Where does the Jammu Srinagar highway get blocked?",
         p: [
           "The road is about 250 km long, and the trouble is concentrated in one part of it. From Jammu to Udhampur it is a four-lane road. After the Chenani to Nashri tunnel, which is about 9 km long, it drops to the Chenab at Ramban and climbs to Banihal through steep, loose slopes. This is where landslides and shooting stones stop traffic.",
-          "In December 2026 police reported slow movement at a single-lane stretch with construction between Marog and Kishtwari Pather, in the Ramban sector. Past Banihal, the 8.5 km tunnel to Qazigund avoids the old Jawahar Tunnel climb, and the valley side is usually clear.",
+          "In December police reported slow movement at a single-lane stretch with construction between Marog and Kishtwari Pather, in the Ramban sector. Past Banihal, the 8.5 km tunnel to Qazigund avoids the old Jawahar Tunnel climb, and the valley side is usually clear.",
         ],
       },
       {
@@ -278,7 +278,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
           "Fly from Jammu to Srinagar: about 40 minutes in the air, though winter fog can affect both airports.",
           "Wait in a town with hotels: Udhampur, Patnitop or Katra on the Jammu side, Qazigund or Anantnag on the valley side.",
           "Mughal Road via Shopian and Poonch: a summer alternative. Snow and frost at Peer Ki Gali close it or restrict it in winter.",
-          "Sinthan Top via Kishtwar: closed in winter. Movement was suspended by order from 4 December 2026.",
+          "Sinthan Top via Kishtwar: closed in winter. Movement was suspended by order from 4 December.",
         ],
       },
       {
@@ -300,7 +300,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       },
     ],
     faqs: [
-      { q: "Is the Jammu Srinagar national highway open or closed today?", a: "Check the plan with today's date on the J&K Traffic Police pages on X or Facebook, or call 103. On 23 December 2026 the plan allowed cars from both sides, subject to fair weather. This page cannot show live status." },
+      { q: "Is the Jammu Srinagar national highway open or closed today?", a: "Check the plan with today's date on the J&K Traffic Police pages on X or Facebook, or call 103. On 23 December the plan allowed cars from both sides, subject to fair weather. This page cannot show live status." },
       { q: "What is the helpline number for NH-44 status?", a: "The J&K traffic police helpline is 103. For any emergency on the road, dial 112." },
       { q: "Is NH-44 open at night?", a: "It may be open, but traffic police advise against night travel between Ramban and Banihal because of falling stones, landslides and construction. Plan to cross that part in daylight." },
       { q: "Which is the most dangerous part of the Jammu Srinagar highway?", a: "Ramban to Banihal, about 35 km. The slopes above the road are loose, and rain sends stones and mud down." },
@@ -322,12 +322,12 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     city: "srinagar",
     date: DATE,
     intro:
-      "Srinagar railway station (code SINA) is at Nowgam, on the southern side of the city, 20 to 30 minutes by taxi from Dal Lake. Three Vande Bharat trains now run each way between Jammu Tawi and Srinagar. They take about 4 hours 40 minutes to 4 hours 50 minutes, and all of them stop at Katra. The third train, 26407/26408, began regular service on 19 December 2026. There is no direct train from Delhi or any other city outside Jammu and Kashmir, so you change at Jammu Tawi or Katra.",
+      "Srinagar railway station (code SINA) is at Nowgam, on the southern side of the city, 20 to 30 minutes by taxi from Dal Lake. Three Vande Bharat trains now run each way between Jammu Tawi and Srinagar. They take about 4 hours 40 minutes to 4 hours 50 minutes, and all of them stop at Katra. The third train, 26407/26408, began regular service on 19 December. There is no direct train from Delhi or any other city outside Jammu and Kashmir, so you change at Jammu Tawi or Katra.",
     sections: [
       {
         h: "Jammu to Srinagar Vande Bharat timings",
         p: [
-          "This is the timetable as published in December 2026. Railways change timings, so confirm on IRCTC or the NTES app before you book.",
+          "This is the timetable as published in December. Railways change timings, so confirm on IRCTC or the NTES app before you book.",
         ],
         list: [
           "26401: leaves Jammu Tawi 6.20 am, Katra 8.05 am, Banihal 9.56 am, reaches Srinagar 11.10 am. No train on Tuesday.",
@@ -410,9 +410,9 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     faqs: [
       { q: "What is the railway station code for Srinagar?", a: "SINA. Do not confuse it with SXR, which is the code for Srinagar airport." },
       { q: "Where is Srinagar railway station located?", a: "At Nowgam on the southern edge of the city, about 10 km from Lal Chowk and 12 to 15 km from Dal Lake." },
-      { q: "How many Vande Bharat trains go to Srinagar?", a: "Three pairs since 19 December 2026: 26401/26402, 26403/26404 and 26407/26408. Each runs six days a week between Jammu Tawi and Srinagar." },
+      { q: "How many Vande Bharat trains go to Srinagar?", a: "Three pairs since 19 December: 26401/26402, 26403/26404 and 26407/26408. Each runs six days a week between Jammu Tawi and Srinagar." },
       { q: "On which day does the Srinagar Vande Bharat not run?", a: "26401 and 26402 do not run on Tuesday. 26403, 26404, 26407 and 26408 do not run on Wednesday. At least one train runs each way every day." },
-      { q: "Has a direct Delhi to Srinagar train started?", a: "No, as of December 2026. Change at Jammu Tawi or Shri Mata Vaishno Devi Katra." },
+      { q: "Has a direct Delhi to Srinagar train started?", a: "No, as of December. Change at Jammu Tawi or Shri Mata Vaishno Devi Katra." },
       { q: "Does the Vande Bharat to Srinagar stop at Katra?", a: "Yes, all three do. From Katra to Srinagar takes about 3 hours. Only 26401 to 26404 also stop at Banihal." },
       { q: "Which station is nearest to Gulmarg?", a: "Srinagar is the practical choice, about 55 km and 1.5 to 2 hours by road, with the most trains and taxis." },
       { q: "Which station is nearest to Pahalgam?", a: "Anantnag, about 45 km away, but only local trains stop there. Travellers from Jammu or Katra should get down at Srinagar and drive about 90 km." },
@@ -425,7 +425,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
   {
     slug: "gulmarg-ski-course-guide",
     title: "Gulmarg Ski Course: IISM Fees, Dates and Private Lessons",
-    description: "Gulmarg ski courses compared: the 14-day IISM course with fees, age limits and 2026-27 batches, short private lessons, and how to pick the right one.",
+    description: "Gulmarg ski courses compared: the 14-day IISM course with fees, age limits and this winter's batches, short private lessons, and how to pick the right one.",
     category: "Adventure",
     destination: "kashmir",
     city: "gulmarg",
@@ -447,12 +447,12 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
         ],
       },
       {
-        h: "IISM Gulmarg batches for winter 2026-27",
+        h: "IISM Gulmarg batches this winter",
         p: [
-          "These are the dates published before the season, when bookings opened on 12 November 2026. Many batches fill within days, so check for open seats or cancellations with the institute before you book any travel.",
+          "These are the dates published before the season, when bookings opened on 12 November. Many batches fill within days, so check for open seats or cancellations with the institute before you book any travel.",
         ],
         list: [
-          "Batch 1: 20 December 2026 to 2 January 2027.",
+          "Batch 1: 20 December to 2 January 2027.",
           "Batch 2: 3 to 16 January 2027.",
           "Batch 3: 17 to 30 January 2027.",
           "Batch 4: 31 January to 13 February 2027. The only batch with snowboarding seats.",
@@ -499,7 +499,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       {
         h: "Free ski courses for J&K students",
         p: [
-          "The Department of Youth Services and Sports and the Tourism Department run ski training for local students at Gulmarg and other sites most winters. In January 2026 a 14-day programme was launched at Gulmarg, Sonamarg and Doodhpathri for 500 to 600 students aged 12 to 18. Selection goes through schools and district offices, and it is not open to tourists.",
+          "The Department of Youth Services and Sports and the Tourism Department run ski training for local students at Gulmarg and other sites most winters. In January last year a 14-day programme was launched at Gulmarg, Sonamarg and Doodhpathri for 500 to 600 students aged 12 to 18. Selection goes through schools and district offices, and it is not open to tourists.",
         ],
       },
       {
@@ -532,7 +532,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       { q: "Can I join the IISM course if I am over 40?", a: "No. The age limit is 10 to 40 for the ski courses. Private lessons have no upper age limit, though you should be fit enough to stand and fall safely." },
       { q: "How many days does it take to learn skiing in Gulmarg?", a: "About three days to turn and stop on easy slopes. The 14-day course takes most beginners to confident linked turns on longer runs." },
       { q: "Can I learn skiing in one day in Gulmarg?", a: "You can learn to glide, stop and fall safely in one day, which makes a good first taste. You will not be ready to come down from the Gondola stations." },
-      { q: "Does IISM Gulmarg teach snowboarding?", a: "Yes, on a small scale. For 2026-27 the snowboarding seats were placed in the batch of 31 January to 13 February 2027." },
+      { q: "Does IISM Gulmarg teach snowboarding?", a: "Yes, on a small scale. This winter the snowboarding seats were placed in the batch of 31 January to 13 February 2027." },
       { q: "Is ski equipment included in private lessons?", a: "Usually not. Skis, boots and poles are rented by the day from ski shops in Gulmarg. Check boot size and bindings before you walk away from the shop." },
       { q: "Can children learn to ski in Gulmarg?", a: "Yes. IISM takes participants from age 10. Younger children can take short private lessons, best kept to an hour or two in the late morning." },
       { q: "Do I get a certificate after a ski course?", a: "IISM gives a certificate with a grade, and an A grade is needed for the next level. Private lessons normally do not come with a recognised certificate." },
@@ -549,7 +549,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
     city: "srinagar",
     date: DATE,
     intro:
-      "If your Srinagar flight is cancelled for fog or snow, do three things in this order. Take the airline's free rebooking or full refund in its app before you join the counter queue. Book a seat on the Vande Bharat to Jammu for the same day as a backup. Then extend your hotel by a night. When the airline cancels, you can choose between a refund and another flight, but cash compensation is generally not paid for weather. Disruption is normal in winter: on 1 December 2026, 22 of about 60 flights were cancelled at Srinagar for low visibility.",
+      "If your Srinagar flight is cancelled for fog or snow, do three things in this order. Take the airline's free rebooking or full refund in its app before you join the counter queue. Book a seat on the Vande Bharat to Jammu for the same day as a backup. Then extend your hotel by a night. When the airline cancels, you can choose between a refund and another flight, but cash compensation is generally not paid for weather. Disruption is normal in winter: on 1 December, 22 of about 60 flights were cancelled at Srinagar for low visibility.",
     sections: [
       {
         h: "What to do in the first hour",
@@ -571,7 +571,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
           "Booked through a travel site: the airline approves the refund and the agent passes it on, so raise it with both.",
           "Two separate tickets: the second airline owes you nothing if the first flight is late. This is the most expensive mistake on winter trips.",
         ],
-        p: ["The rules are set by the DGCA and were revised for refunds in 2026. Read the current passenger charter on the DGCA site or your airline's site before you argue a claim."],
+        p: ["The rules are set by the DGCA and were revised for refunds last year. Read the current passenger charter on the DGCA site or your airline's site before you argue a claim."],
       },
       {
         h: "Leaving Kashmir without a flight",
@@ -584,7 +584,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
         h: "Why Srinagar flights get cancelled in winter",
         list: [
           "Fog and smoke haze: cold air sits in the valley on still nights. Visibility is lowest from dawn to about 11 am and is worst from late November to January.",
-          "Snow on the runway: the airport closes for an hour or more while it is cleared. On 17 December 2026 nine flights were cancelled this way, though the runway reopened at 8 am.",
+          "Snow on the runway: the airport closes for an hour or more while it is cleared. On 17 December nine flights were cancelled this way, though the runway reopened at 8 am.",
           "Fog in Delhi: your aircraft may be stuck there while Srinagar is in sunshine.",
           "Daylight limits: most flights operate in daytime, so a long morning delay leaves less room to recover.",
         ],
@@ -621,7 +621,7 @@ export const STAYPATTERN_GAPS_1: BlogPost[] = [
       { q: "Do airlines pay compensation for weather cancellations?", a: "Generally no. Cash compensation does not usually apply to weather, air traffic control or security. Your right to a refund or another flight stays." },
       { q: "At what time is fog worst at Srinagar airport?", a: "From dawn to about 11 am, mostly between late November and January. Flights that land between 11 am and 2 pm are the safer choice." },
       { q: "Is there a train from Srinagar if my flight is cancelled?", a: "Yes. Vande Bharat trains leave for Jammu Tawi at 8 am, 2 pm and 4 pm on most days. The 2 pm train is off on Tuesday, and the 8 am and 4 pm trains are off on Wednesday." },
-      { q: "How often are Srinagar flights cancelled in winter?", a: "Most winter days run close to normal. Bad spells come in clusters of a few days: 22 flights were cancelled on 1 December 2026 and nine on 17 December 2026." },
+      { q: "How often are Srinagar flights cancelled in winter?", a: "Most winter days run close to normal. Bad spells come in clusters of a few days: 22 flights were cancelled on 1 December and nine on 17 December." },
       { q: "Should I go to the airport if my flight is delayed?", a: "Yes, unless the airline has confirmed a cancellation or a new time in writing. Delayed flights can be moved up when the weather clears." },
       { q: "Can I reach Delhi the same day without flying from Srinagar?", a: "Usually not until the next morning. Take the 8 am or 2 pm train to Jammu Tawi, then an overnight train or an evening flight from Jammu." },
       { q: "Does snow in Srinagar always cancel flights?", a: "No. Light snow causes short delays while the runway is cleared. Continuous snowfall with low visibility is what leads to cancellations." },

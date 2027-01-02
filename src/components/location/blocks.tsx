@@ -5,7 +5,7 @@ import TripCard from "@/components/TripCard";
 import TrustTicks from "@/components/TrustTicks";
 import QuoteButton from "@/components/QuoteButton";
 import { EDITORIAL_TEAM, SITE_URL } from "@/lib/site";
-import { formatDate } from "@/lib/format";
+import { publicDate } from "@/lib/format";
 import { packagePhoto } from "@/lib/media";
 import { titleCase } from "@/lib/text";
 import {
@@ -107,7 +107,7 @@ export function Byline({ updated }: { updated: Date }) {
         {EDITORIAL_TEAM}
       </Link>
       <span className="mx-1.5 text-zinc-300">·</span>
-      Updated <time dateTime={updated.toISOString()}>{formatDate(updated)}</time>
+      Updated <time dateTime={updated.toISOString()}>{publicDate(updated)}</time>
       <span className="mx-1.5 text-zinc-300">·</span>
       <Link href="/editorial-policy" className="hover:text-brand">
         How we research

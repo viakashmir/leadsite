@@ -274,7 +274,7 @@ const BASE: BlogPost[] = [
       },
       {
         h: "How far is Zero Point from Srinagar and Sonamarg?",
-        p: ["Zero Point is about 104 km from Srinagar and 24 km past Sonamarg, on the far side of Zojila. Allow 4 to 5 hours one way from Srinagar. Only local union cabs take visitors from Sonamarg, and the road shuts in winter when Zojila closes. In December 2026 it is closed by snow."],
+        p: ["Zero Point is about 104 km from Srinagar and 24 km past Sonamarg, on the far side of Zojila. Allow 4 to 5 hours one way from Srinagar. Only local union cabs take visitors from Sonamarg, and the road shuts in winter when Zojila closes. It is closed by snow now."],
       },
       {
         h: "From Srinagar: the main tourist places",

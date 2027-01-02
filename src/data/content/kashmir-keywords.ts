@@ -46,7 +46,7 @@ export const KASHMIR_KW_DESTINATION: Record<string, Partial<GuideContent>> = {
         month: "March",
         tempC: "Srinagar day 12 to 16°C, night 2 to 5°C",
         weather: C("Spring arrives in Srinagar: almond blossom at Badamwari in the first half of the month, rain showers and cool evenings. Gulmarg and Sonamarg keep their snow, and fresh snowfall is still possible in the hills."),
-        goodFor: C("Snow in Gulmarg plus blossom in Srinagar on the same trip; the Tulip Garden opens in mid to late March (16 March in 2026, 26 March in 2025)."),
+        goodFor: C("Snow in Gulmarg plus blossom in Srinagar on the same trip; the Tulip Garden opens in mid to late March (16 March last year, 26 March in 2025)."),
       },
       {
         month: "April",

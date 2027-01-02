@@ -86,7 +86,7 @@ export const VIETNAM: GuideContent = {
     "Apply for the e-visa on the official site, evisa.gov.vn, and allow at least a week. Processing normally takes 3 to 5 working days, longer around public holidays.",
     "Name, passport number and birth date must match your passport exactly. A small mistake can stop you at check-in.",
     "Enter through the airport or border gate you chose on the e-visa form.",
-    "A free online arrival form was introduced in April 2026 at prearrival.immigration.gov.vn. Reports in November 2026 described it as voluntary at the main airports, and the rule may change. Fill it in within three days before you land, and keep a screenshot.",
+    "A free online arrival form was introduced in April last year at prearrival.immigration.gov.vn. Reports in November described it as voluntary at the main airports, and the rule may change. Fill it in within three days before you land, and keep a screenshot.",
     "Declare cash above 5,000 US dollars, or 15 million dong, at customs.",
     "Many dishes use fish sauce. Say \"an chay\" for vegetarian food, and look for restaurants with the word \"chay\".",
     "Cross city roads slowly and steadily, and let the scooters move around you.",
@@ -270,7 +270,7 @@ export const VIETNAM: GuideContent = {
 
 export const SRI_LANKA: GuideContent = {
   intro:
-    "Sri Lanka is an island just off the southern tip of India, with ancient rock fortresses, tea hills, Buddhist temples, wildlife parks and long beaches within a few hours of each other. Flights from south India take about an hour to an hour and a half. Indian citizens need an Electronic Travel Authorisation, and the tourist ETA has been free for Indians since 25 May 2026.\n\nMost trips make a loop from Colombo: Sigiriya and Dambulla, Kandy, Nuwara Eliya, then the south coast at Bentota or Galle. Families also come for the Ramayana trail, which links places tied to Sita, Hanuman and Ravana.",
+    "Sri Lanka is an island just off the southern tip of India, with ancient rock fortresses, tea hills, Buddhist temples, wildlife parks and long beaches within a few hours of each other. Flights from south India take about an hour to an hour and a half. Indian citizens need an Electronic Travel Authorisation, and the tourist ETA has been free for Indians since 25 May last year.\n\nMost trips make a loop from Colombo: Sigiriya and Dambulla, Kandy, Nuwara Eliya, then the south coast at Bentota or Galle. Families also come for the Ramayana trail, which links places tied to Sita, Hanuman and Ravana.",
   highlights: [
     "Sigiriya, a rock fortress that rises about 180 m above the plain",
     "The Temple of the Sacred Tooth Relic in Kandy",
@@ -361,7 +361,7 @@ export const SRI_LANKA: GuideContent = {
     },
   ],
   faqs: [
-    { q: "Do Indians need a visa for Sri Lanka?", a: "Yes, an Electronic Travel Authorisation before travel. Since 25 May 2026, the 30-day tourist ETA has been free for Indian citizens. Apply on eta.gov.lk, and check there that the scheme is still running before you book." },
+    { q: "Do Indians need a visa for Sri Lanka?", a: "Yes, an Electronic Travel Authorisation before travel. Since 25 May last year, the 30-day tourist ETA has been free for Indian citizens. Apply on eta.gov.lk, and check there that the scheme is still running before you book." },
     { q: "How many days are enough for Sri Lanka?", a: "Six days cover Sigiriya, Kandy, Nuwara Eliya and one beach. Take eight to add a safari or Ella." },
     { q: "Which month is best for Sri Lanka?", a: "January and February for the classic loop, and June to August for the east coast." },
     { q: "Is the Ramayana trail suitable for elderly travellers?", a: "Yes. Most temples are reached by car with only a few steps. Plan 5 to 6 days and skip the Sigiriya climb." },
